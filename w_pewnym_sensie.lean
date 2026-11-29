@@ -404,8 +404,8 @@ class Group (α : Type) extends Monoid α where
   op_inv : ∀ g : α, g * (inv g) = unit
 
 -- Liczby naturalne *nie* są grupą ze względu na dodawanie czy mnożenie, bo ani liczby ujemne (czyli
--- odwrotności liczb ze względu na dodawanie), ani ułamki (którymi są odwrotności liczb ze względu
--- na mnożenie) nie są liczbami naturalnymi.
+-- odwrotności liczb ze względu na dodawanie), ani ułamki (którymi są odwrotności liczb naturalnych
+-- ze względu na mnożenie) nie są liczbami naturalnymi.
 
 -- Wydaje mi się, że pora na przerwę (i może kilka rozłożonych w czasie powtórek), prawda?
 
