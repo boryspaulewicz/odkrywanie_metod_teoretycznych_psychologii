@@ -36,6 +36,8 @@ A to nie jest skrypt: [(de)motywator](./(de)motywator.md)
 
 [Logika zdań i logika predykatów w zadaniach](./rachunki_zdan_i_predykatow_w_zadaniach.lean)
 
+[W pewnym sensie](./w_pewnym_sensie.lean)
+
 <hr>
 
 TODO
