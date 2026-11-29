@@ -212,7 +212,7 @@ bycia specjalizacją (albo równoważnie bycia uogólnieniem) między pojęciami
 jako bycie szczególnym przypadkiem albo podkategorią). To już jest sporo, ale ważniejsze jest to:
 
 Po pierwsze, jeżeli udowodnimy jakieś twierdzenie dotyczące preorderów, to dzięki mechanizmowi
-dziedziczenia, to twierdzenie będzie *automatycznie* działało dla każdego posetu. Wystarczy je
+dziedziczenia to twierdzenie będzie *automatycznie* działało dla każdego posetu. Wystarczy je
 udowodnić *raz*, na najwyższym możliwym poziomie ogólności.
 
 Po drugie, możemy teraz udowadniać twierdzenia dotyczące posetów *zanim* skonstruujemy jakiekolwiek
@@ -220,7 +220,7 @@ instancje tej klasy. Na przykład, twierdzenie `init_is_unique` mówi, że każd
 każdy z osobna, są "w relacji posetowej" do każdego innego termu, są równe (przypomniał Ci się może
 obiekt początkowy?). Dowód wymaga tylko skorzystania z antysymetryczności, bo skoro `x` jest w
 relacji posetowej względem każdego termu, i `y` tak samo, to `x` i `y` są w takiej relacji wobec
-siebie, na oba możliwe sposoby, a wobec tego `x` i `y` spełniają oba poprzedniki implikacji
+siebie nawzajem, na oba możliwe sposoby, a wobec tego `x` i `y` spełniają oba poprzedniki implikacji
 wyrażającej wlasność antysymetryczności (czasami warto spróbować sobie samemu objaśnić dowód w
 języku naturalnym):
 -/
