@@ -368,6 +368,10 @@ class Monoid (M : Type) extends Semigroup M where
 -- obie własności (`unit_op` i `op_unit`) są potrzebne, bo działanie monoidalne *nie* musi być
 -- *przemienne*
 
+-- (Nawiasem mówiąc, czy to nie zabawne, że od pewnego czasu piszę do Ciebie zdaniami w rodzaju
+-- "stworzyliśmy instancje parametrycznej magmy dla notacji infiksowych `+` i `*`". Ciekawe, co by
+-- na to powiedziała Twoja babcia.)
+
 -- Składowa `unit` zachowuje się jak `0` w dodawaniu albo `1` w mnożeniu (albo `False` w
 -- alternatywie albo `True` w koniunkcji), czyli to jest *element neutralny* (ze względu na dane
 -- działanie monoidalne).
