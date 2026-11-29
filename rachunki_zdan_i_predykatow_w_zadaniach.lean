@@ -86,9 +86,9 @@ example : p ∨ (q ∧ r) → (p ∨ q) ∧ (p ∨ r) := sorry
 example : p ∧ q → p ∨ q := sorry
 
 -- Nasz zdaniowy final boss to prawa De Morgana (w których używamy wszystkich spójników):
-example : ¬(p ∧ q) ↔ ¬p ∨ ¬q := sorry
-
 example : ¬(p ∨ q) ↔ ¬p ∧ ¬q := sorry
+
+example : ¬(p ∧ q) ↔ ¬p ∨ ¬q := sorry
 
 ----------------------------------------------------------------------------------------------------
 -- RACHUNEK PREDYKATÓW
