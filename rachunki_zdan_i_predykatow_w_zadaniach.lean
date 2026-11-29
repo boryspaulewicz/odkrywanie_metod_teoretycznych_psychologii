@@ -37,7 +37,7 @@ example : (p ∧ q) ↔ (q ∧ p) := ⟨some_theo p q, some_theo q p⟩
 example : p ∧ ¬p → q := sorry
 
 -- Kontrapozycja:
-example : p → q → (¬q → ¬p) := sorry
+example : (p → q) → (¬q → ¬p) := sorry
 
 example : q → p ∨ q := sorry
 
@@ -69,7 +69,10 @@ example : (¬p → q) → p ∨ q := fun h => by
   sorry
 
 -- (Nawiasem mówiąc, uogólnienie używanej przez nas do tej pory logiki konstruktywnej do logiki
--- *klasycznej* sprowadza się do dopuszczenia możliwości korzystania z aksjomatu `em`)
+-- *klasycznej* sprowadza się do dopuszczenia możliwości korzystania z aksjomatu `em` albo
+-- równoważnej (w kontekście pozostałych aksjomatów) zasady podwójnej negacji, czyli:
+
+axiom dn : ∀ p : Prop, ¬¬p → p
 
 -- Również w tym przypadku dowód implikacji w drugą stronę wymaga zastosowania aksjomatu wyłączonego
 -- środka (czyli logiki klasycznej).
