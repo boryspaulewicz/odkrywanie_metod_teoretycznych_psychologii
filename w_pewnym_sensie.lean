@@ -360,17 +360,17 @@ instance (α : Type) [m : Magma α] : Mul α where mul := m.op
 -- elementem neutralnym:
 class Monoid (M : Type) extends Semigroup M where
   unit : M
-  -- ponieważ stworzyliśmy instancje parametrycznej magmy dla notacji infiksowych `+` (`Add`) i `*`
-  -- (`Mul`), to możemy stosować obie te notacje zamiennie dla wszelkich magm, a więc też półgrup i
-  -- monoidów.
+  -- ponieważ stworzyliśmy instancje klas notacji infiksowych `+` (`Add`) i `*` (`Mul`) dla
+  -- (parametrycznej) magmy, to możemy stosować obie te notacje zamiennie dla wszelkich magm, a więc
+  -- też półgrup i monoidów.
   unit_op : ∀ m : M, unit + m = m
   op_unit : ∀ m : M, m * unit = m -- `+` i `*` to tutaj *ta sama* operacja
 -- obie własności (`unit_op` i `op_unit`) są potrzebne, bo działanie monoidalne *nie* musi być
 -- *przemienne*
 
 -- (Nawiasem mówiąc, czy to nie zabawne, że od pewnego czasu piszę do Ciebie zdaniami w rodzaju
--- "stworzyliśmy instancje parametrycznej magmy dla notacji infiksowych `+` i `*`". Ciekawe, co by
--- na to powiedziała Twoja babcia.)
+-- "stworzyliśmy instancje klas notacji infiksowych `+` (`Add`) i `*` (`Mul`) dla (parametrycznej)
+-- magmy". Ciekawe, co by na to powiedziała Twoja babcia.)
 
 -- Składowa `unit` zachowuje się jak `0` w dodawaniu albo `1` w mnożeniu (albo `False` w
 -- alternatywie albo `True` w koniunkcji), czyli to jest *element neutralny* (ze względu na dane
