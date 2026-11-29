@@ -242,7 +242,7 @@ theorem init_is_unique (typ : Type) [p : Poset typ] : -- to są parametry tego t
 
 -- ... czytamy jako: Lean, znajdź mi *ostatnio zdefiniowaną* instancję `p` klasy `Poset` dla typu
 -- `typ`, *gdy zajdzie taka potrzeba*, a tymczasem ja będę tu teraz odkrywał(a) rozmaite prawdy na
--- temat *jakiegoś* posetu określonego na typie `typ`.
+-- temat *jakiegoś* posetu określonego na bliżej nieokreślonym typie `typ`.
 
 -- To może znowu kilka przykładów?
 
