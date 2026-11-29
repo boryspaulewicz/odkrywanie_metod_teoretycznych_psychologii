@@ -192,46 +192,48 @@ instance : Preorder Prop where
 -- Widzimy wyżej, po raz kolejny, że z relacji dowiedlności można zrobić praporządek na co najmniej
 -- dwa sposoby.
 
--- Gdyby mechanizm klas i instancji pozwalał tylko na takie rzeczy, nie byłoby w tym nic szczególnie
--- ciekawego. Ale tak się składa, że pozwala też na takie rzeczy:
+-- Gdyby mechanizm działania klas typów i ich instancji pozwalał tylko na takie rzeczy, nie byłoby w
+-- tym nic szczególnie ciekawego. Ale tak się składa, że pozwala też na takie rzeczy:
 
 class Poset (typ : Type) extends Preorder typ where
   antisymm : ∀ x y : typ, R x y → R y x → x = y
 
 /-
-*Częściowy porządek*, nazywany też zwykle po prostu *porządkiem*, bo to jest najczęściej występujący
-porządek w matematyce, to każda relacja praporządku, która jest dodatkowo antysymetryczna. Widzisz,
-jak bardzo formalizm pasuje tu do objaśnienia w języku naturalnym? Fragment `extends Preorder` mówi,
-że klasa `Poset` (to skrót od "partially ordered set") ma wszystkie pola klasy `Preorder`, czyli
-*dziedziczy* po tej klasie, czyli wszystkie posety są szczególnymi przypadkami preorderów. Jedyne,
-czym preorder *jako pojęcie* różni się od posetu *jako pojęcia* to obecność dodatkowego wymagania
-antysymetryczności.
+*Częściowy porządek* ─ nazywany też zwykle po prostu *porządkiem*, bo to jest najczęściej
+występujący porządek w matematyce ─ to każda relacja praporządku, która jest dodatkowo
+antysymetryczna. Widzisz, jak bardzo formalizm pasuje tu do objaśnienia w języku naturalnym?
+Fragment `extends Preorder` mówi, że klasa `Poset` (to skrót od "partially ordered set") ma
+wszystkie pola klasy `Preorder`, czyli *dziedziczy* po tej klasie, czyli wszystkie posety są
+szczególnymi przypadkami preorderów. Preorder *jako pojęcie* różni się od posetu *jako pojęcia*
+tylko dodatkowym wymaganiem antysymetryczności.
 
-Na razie widzimy tylko pewną *oszczędność w pisaniu definicji* (tutaj `Poset`-u) i jawne kodowanie
-relacji między pojęciami (`extends` jako bycie szczególnym przypadkiem albo podkategorią). To już
-sporo, ale ważniejsze jest to:
+Na razie widzimy pewną *oszczędność w pisaniu definicji* (tutaj `Poset`-u) i jawne kodowanie relacji
+bycia specjalizacją (albo równoważnie bycia uogólnieniem) między pojęciami (`extends` można rozumieć
+jako bycie szczególnym przypadkiem albo podkategorią). To już jest sporo, ale ważniejsze jest to:
 
 Po pierwsze, jeżeli udowodnimy jakieś twierdzenie dotyczące preorderów, to dzięki mechanizmowi
-dziedzicenia, to twierdzenie będzie *automatycznie* działało dla każdego posetu. Wystarczy je
+dziedziczenia, to twierdzenie będzie *automatycznie* działało dla każdego posetu. Wystarczy je
 udowodnić *raz*, na najwyższym możliwym poziomie ogólności.
 
 Po drugie, możemy teraz udowadniać twierdzenia dotyczące posetów *zanim* skonstruujemy jakiekolwiek
-instancje tej klasy. Na przykład, to twierdzenie mówi, że każde dwa termy, które, każdy z osobna, są
-"w relacji posetowej" do każdego innego termu, są równe. Dowód wymaga tylko skorzystania z
-antysymetryczności, bo skoro `x` jest w relacji posetowej względem każdego termu i `y` tak samo, to
-`x` i `y` są w takiej relacji wobec siebie, na oba możliwe sposoby, a wobec tego `x` i `y` spełniają
-oba poprzedniki implikacji wyrażającej wlasność antysymetryczności:
+instancje tej klasy. Na przykład, twierdzenie `init_is_unique` mówi, że każde dwa termy, które,
+każdy z osobna, są "w relacji posetowej" do każdego innego termu, są równe (przypomniał Ci się może
+obiekt początkowy?). Dowód wymaga tylko skorzystania z antysymetryczności, bo skoro `x` jest w
+relacji posetowej względem każdego termu, i `y` tak samo, to `x` i `y` są w takiej relacji wobec
+siebie, na oba możliwe sposoby, a wobec tego `x` i `y` spełniają oba poprzedniki implikacji
+wyrażającej wlasność antysymetryczności (czasami warto spróbować sobie samemu objaśnić dowód w
+języku naturalnym):
 -/
 
 -- zaraz wyjaśnię, o co chodzi z tymi nawiasami kwadratowymi
-theorem init_is_unique (typ : Type) [p : Poset typ] :
-  ∀ x y : typ, ((∀ z : typ, p.R x z) → (∀ z : typ, p.R y z) → x = y) := by
-  intro x y h1 h2
-  exact Poset.antisymm x y (h1 y) (h2 x)
+theorem init_is_unique (typ : Type) [p : Poset typ] : -- to są parametry tego twierdzenia
+  ∀ x y : typ, ((∀ z : typ, p.R x z) → (∀ z : typ, p.R y z) → x = y) := by -- a to udowodnione zdanie
+    intro x y h1 h2
+    exact Poset.antisymm x y (h1 y) (h2 x)
 
--- A po trzecie: Znasz już notację dla parametrów implicitnych. Na przykład, ...
+-- A po trzecie: Znasz już notację dla parametrów implicitnych, prawda? Na przykład, ...
 
--- `def nazwa_stałej ... {term : Typ}`
+-- `def nazwa_stałej ... {term : Typ} ...`
 
 -- ... można czytać jako: Lean, domyśl się się wartości tego parametru automatycznie z kontekstu
 -- zastosowania tej stałej. Z kolei zapis ...
@@ -239,7 +241,8 @@ theorem init_is_unique (typ : Type) [p : Poset typ] :
 -- `[p : Poset typ]`
 
 -- ... czytamy jako: Lean, znajdź mi *ostatnio zdefiniowaną* instancję `p` klasy `Poset` dla typu
--- `typ`, *gdy zajdzie taka potrzeba*.
+-- `typ`, *gdy zajdzie taka potrzeba*, a ja będę tu teraz odkrywał(a) rozmaite prawdy na temat
+-- *jakiegoś* posetu określonego na typie `typ`.
 
 -- To może znowu kilka przykładów?
 
@@ -252,7 +255,7 @@ instance : Poset Nat where
 instance : Poset Nat where
   R := Nat.le
   refl := Nat.le_refl
-  trans (m n k: Nat) := Nat.le_trans -- tak też można
+  trans (m n k: Nat) := Nat.le_trans
   antisymm (m n : Nat) := Nat.le_antisymm
 
 #check init_is_unique String
@@ -263,13 +266,13 @@ instance : Poset Nat where
   -- Lean nie grymasi, bo skonstruowaliśmy / zdefiniowaliśmy poset na typie `Nat`. W dodatku na
   -- *dwa* sposoby, co znaczy, że tutaj Lean *nie* korzysta z tego pierwszego.
 
--- Zadanie 1: Inspirując się strukturą klas `Preorder` i `Poset` zdefiniuj klasy `Magma`,
+-- Zadanie 1: Inspirując się strukturą klas `Preorder` i `Poset`, zdefiniuj klasy `Magma`,
 -- `Semigroup` i `Monoid`. Klasa `Magma` ma mieć tylko jedno pole o nazwie `op` (jak "operacja"),
 -- które ma być *działaniem binarnym* na termach typu będącego jedynym parametrem tej klasy. Albo
--- wiesz co, może pomogę Ci w zrobieniu początku tego zadania:
+-- wiesz co, może lepiej na tym etapie pomogę Ci trochę w zrobieniu tego zadania:
 
 class Magma (typ : Type) where
-  op : typ → typ → typ -- równie dobrze można było napisać np. `op (a b : typ) : typ`
+  op : typ → typ → typ -- już wiesz, że równie dobrze można było napisać np. `op (a b : typ) : typ`?
 
 -- Magma to przykład bardzo prostej *struktury algebraicznej*. Byłbym zapomniał ─ zaczynasz
 -- się właśnie oswajać z *algebrą abstrakcyjną*. Jedyne, czego wymagamy od czegoś, co nazywamy
@@ -303,10 +306,10 @@ instance : Magma Prop where op p _ := p
 
 instance : Magma Nat where op := Nat.mul
 
--- To nam się niedługo przyda: Lean pozwala pisać rzeczy w stylu `m + n` jeżeli z góry wie, jak ma
--- przetłumaczyć tą infiksową notację na aplikację jakiejś zdefiniowanej wcześniej funkcji
+-- To nam się niedługo przyda: Lean pozwala pisać rzeczy w stylu `m + n`, jeżeli z góry wie, jak ma
+-- przetłumaczyć tą *infiksową notację* na zwykłą aplikację jakiejś zdefiniowanej wcześniej funkcji
 -- dwuargumentowej. Informujemy go o tym tworząc instancje klasy `Add α` (gdzie `α` to parametryczny
--- typ), która ma tylko jedno pole o nazwie `add : α → α → α`:
+-- typ), która ma tylko jedno pole o nazwie `add : α → α → α`. Na przykład:
 
 instance : Add Prop where
   add p q := p ∨ q
@@ -315,7 +318,7 @@ instance : Add Prop where
 -- (`+` zamiast `∨`):
 example (p q : Prop) : p → p + q := fun hp => Or.inl hp
 
--- Czujesz *mniej więcej*, o co chodzi? No to lecimy dalej. *Półgrupa* to magma spełniająca
+-- Czujesz *mniej więcej*, o co w tym chodzi? No to lecimy dalej. *Półgrupa* to magma spełniająca
 -- dodatkowo warunek *łączności* (ang. associativity):
 
 -- To się zaraz przyda (tak tak, instancje mogą zależeć od innych instancji, w tym również takich,
@@ -323,19 +326,20 @@ example (p q : Prop) : p → p + q := fun hp => Or.inl hp
 instance (α : Type) [m : Magma α] : Add α where add := m.op -- tym razem bez wcięcia
 
 class Semigroup (typ : Type) extends Magma typ where
-  -- zastosowana tu notacja prefiksowa (`op x y` zamiast `x op y` <jak w `x + y`>) może być
-  -- dezorientująca, ...
+  -- zastosowanie tu notacji prefiksowej (`op x y` zamiast `x op y` <jak w `x + y`>) mogłoby być
+  -- dezorientujące, ...
   --
   -- `op_assoc : ∀ x y z : typ, op (op x y) z = op x (op y z)`
   --
   -- ... dlatego skorzystamy z ostatniej instancji i faktu, że klasa `Semigroup` dziedziczy po
-  -- klasie `Magma`, wobec czego zarówno wszelkie działania magmowe, jak i półgrupowe, możemy
-  -- zapisywać w notacji infiksowej za pomocą symbolu `+`:
+  -- klasie `Magma`, wobec czego wszelkie działania magmowe i półgrupowe możemy teraz zapisywać w
+  -- notacji infiksowej za pomocą symbolu `+`:
   op_assoc : ∀ x y z : typ, (x + y) + z = x + (y + z) -- to nie(koniecznie) jest dodawanie liczb!
   -- Znacznie lepiej, prawda?
 
 instance : Semigroup Nat where
-  op_assoc := Nat.mul_assoc -- to nazwa dowodu łączności mnożenia liczb naturalnych
+  -- `Nat.mul_assoc` to dostępny w Leanie dowód łączności mnożenia liczb naturalnych
+  op_assoc := Nat.mul_assoc
 
 -- A co z polem `op` w tej ostatniej instancji? Lean domyślił się jego wartości, ponieważ *ostatnio*
 -- zdefiniowana instancja magmy *dla typu `Nat`* miała w tym polu mnożenie, a dowód łączności
@@ -347,9 +351,9 @@ instance : Semigroup Nat where
   op := Nat.add
   op_assoc := Nat.add_assoc
 
-instance : Semigroup Nat where
-  op_assoc := Nat.add_assoc -- błąd
+instance : Semigroup Nat where op_assoc := Nat.add_assoc -- błąd
 
+-- Instancje klasy `Mul` "obsługują" notację infiksową za pomocą symbolu `*`:
 instance (α : Type) [m : Magma α] : Mul α where mul := m.op
 
 -- *Monoid*, który będzie dla nas od pewnego momentu ważny, to z kolei półgrupa z wyróżnionym
@@ -360,11 +364,13 @@ class Monoid (M : Type) extends Semigroup M where
   -- (`Mul`), to możemy stosować obie te notacje zamiennie dla wszelkich magm, a więc też półgrup i
   -- monoidów.
   unit_op : ∀ m : M, unit + m = m
-  op_unit : ∀ m : M, m * unit = m
--- obie własności są potrzebne, bo działanie monoidalne *nie* musi być *przemienne*.
+  op_unit : ∀ m : M, m * unit = m -- `+` i `*` to tutaj *ta sama* operacja
+-- obie własności (`unit_op` i `op_unit`) są potrzebne, bo działanie monoidalne *nie* musi być
+-- *przemienne*
 
--- `unit` jest tutaj jak `0` w dodawaniu albo `1` w mnożeniu, czyli to jest *element neutralny* (ze
--- względu na dane działanie monoidalne).
+-- Składowa `unit` zachowuje się jak `0` w dodawaniu albo `1` w mnożeniu (albo `False` w
+-- alternatywie albo `True` w koniunkcji), czyli to jest *element neutralny* (ze względu na dane
+-- działanie monoidalne).
 
 -- Dodawanie liczb naturalnych jest łączne i ma element neutralny, wobec czego *w tym sensie* (albo
 -- w ten sposób) liczby naturalne są monoidem, ...
@@ -376,8 +382,8 @@ instance : Monoid Nat where
   unit_op := Nat.zero_add
   op_unit := Nat.add_zero
 
--- ... a ponieważ mnożenie jest też łączne i ma element neutralny, to liczby naturalne są monoidem
--- również w tym sensie:
+-- ... a ponieważ mnożenie jest również łączne i ma element neutralny, to liczby naturalne są
+-- monoidem również w ten sposób:
 
 instance : Monoid Nat where
   op := Nat.mul
@@ -386,8 +392,8 @@ instance : Monoid Nat where
   unit_op := Nat.one_mul
   op_unit := Nat.mul_one
 
--- Wreszcie *grupa* to monoid, w przypadku którego każdy element ma swoją odwrotność (ze względu na
--- dane działanie):
+-- Wreszcie *grupa* to taki monoid, że każdy element ma swoją odwrotność (ze względu na dane
+-- działanie <`inv` to skrót od "inverse">):
 class Group (α : Type) extends Monoid α where
   inv (g : α) : α
   inv_op : ∀ g : α, (inv g) * g = unit
@@ -409,4 +415,5 @@ class Group (α : Type) extends Monoid α where
 -- spróbować najpierw zrobić *część* tego zadania, *pisząc swobodnie i skrótowo na kartce*:
 --
 -- Niech `g` będzie jakimś elementem jakiejś grupy, a `h` i `i` jego (niekoniecznie różnymi)
--- odwrotnościami. Wtedy `h * g = ...` i `g * h = ...`, a poza tym `i * g = ...` i `g * i = ...` ...
+-- odwrotnościami. Wtedy `h * g = ...` i `g * h = ...`, a poza tym `i * g = ...` i `g * i = ...`, a
+-- więc ...
