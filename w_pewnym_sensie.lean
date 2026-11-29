@@ -398,3 +398,15 @@ class Group (α : Type) extends Monoid α where
 -- na mnożenie) nie są liczbami naturalnymi.
 
 -- Wydaje mi się, że pora na przerwę (i może kilka rozłożonych w czasie powtórek), prawda?
+
+-- PS. Zadanie 2: Czy potrafisz wyrazić formalnie, a może nawet udowodnić twierdzenie, że każdy
+-- element grupy ma dokładnie jedną, czyli unikalną odwrotność, która w dodatku działa z obydwu
+-- stron (niezależnie od tego, czy mamy do czynienia z grupą *przemienną*, czy nie)? Unikalność
+-- termu spełniającego jakąś własność wyrażamy zwykle w stylu, który pojawił się przy okazji
+-- twierdzenia `init_is_unique`: Jeżeli dwa (niekoniecznie różne!) termy, `t1` i `t2`, spełniają
+-- predykat `P`, to `t1 = t2`. Czyli istnieje tylko jeden term spełniający `P`. Uprzedzam jednak, że
+-- dla kogoś początkującego samo sformalizowanie tego zdania to już spore wyzwanie. Być może warto
+-- spróbować najpierw zrobić *część* tego zadania, *pisząc swobodnie i skrótowo na kartce*:
+--
+-- Niech `g` będzie jakimś elementem jakiejś grupy, a `h` i `i` jego (niekoniecznie różnymi)
+-- odwrotnościami. Wtedy `h * g = ...` i `g * h = ...`, a poza tym `i * g = ...` i `g * i = ...` ...
