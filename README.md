@@ -43,9 +43,11 @@ A to nie jest skrypt: [(de)motywator](./(de)motywator.md)
 
 TODO
 
+[Na czym *dokładnie* polega wnioskowanie przyczynowe]
+
 [Na czym *dokładnie* polega wnioskowanie statystyczne]
 
-[Na czym *dokładnie* polega wnioskowanie przyczynowe]
+[Na czym *dokładnie* polega wnioskowanie statystyczne o własnościach przyczynowych]
 
 [A psychologia?]
 
