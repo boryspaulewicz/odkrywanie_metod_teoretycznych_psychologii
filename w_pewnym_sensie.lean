@@ -292,7 +292,9 @@ fizyczne, które z perspektywy obserwatora zewnętrznego mają jakiś *sens*.
 
 Właściwie można wręcz powiedzieć, że wszędzie tam, gdzie "mamy" jakiś porządek albo hierarchie, tam
 "mamy" jakiś sens, a wszędzie tam, gdzie dostrzegamy jakiś sens, widzimy też jednocześnie pewnego
-rodzaju porządek albo hierarchie (często nie zdając sobie z tego sprawy).
+rodzaju porządek albo hierarchie (często nie zdając sobie z tego sprawy). I oczywiście jest również
+i tak, że wszędzie tam, gdzie obowiązuje jakaś logika, tam mamy pewien porządek (dowiedlności), a
+więc też pewien ─ być może początkowo nieuchwytny i nieprzyjaźnie abstrakcyjny ─ sens.
 
 Na przykład, żeby można było w ogóle mówić o zachowaniu klasyfikowania słów na rzeczowniki i
 przymiotniki (albo o *jakimkolwiek* innym rodzaju zachowania), trzeba jawnie lub niejawnie
