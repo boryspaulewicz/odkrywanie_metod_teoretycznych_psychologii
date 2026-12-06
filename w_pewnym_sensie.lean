@@ -2,9 +2,9 @@
 -- W PEWNYM SENSIE (albo wieloznaczność i polimorfizm ad hoc)
 
 /-
-Będziemy tym razem mówić o sprawach, bez których trudno by nam było sensownie zapanować nawet tylko
+Pogadamy sobie tym razem o sprawach, bez których trudno by nam było sensownie zapanować nawet tylko
 nad tą odrobiną teorii prawdopodobieństwa, której będziemy potrzebować do sformalizowania pewnego
-bardzo prostego przykładu wnioskowania statystycznego. Za to mniej więcej w trakcie którejś aktywnej
+prostego przykładu wnioskowania statystycznego. Za to mniej więcej w trakcie którejś aktywnej
 powtórki (zakładam, że Ci się zdarzają) tego mniej więcej skryptu być może zaczniesz na dobre czuć,
 że nabierasz metateoretycznego, teoretycznego, matematycznego, metamatematycznego i
 programistycznego rozpędu.
@@ -189,11 +189,38 @@ instance : Preorder Prop where
   -- trochę to skomplikowałem dla celów dydaktycznych:
   trans := by intro x y z hyx hzy hz; apply hyx; apply hzy; assumption
 
--- Widzimy wyżej, po raz kolejny, że z relacji dowiedlności można zrobić praporządek na co najmniej
--- dwa sposoby.
+/-
+Widzimy wyżej, po raz kolejny, że z relacji dowiedlności można zrobić praporządek na co najmniej dwa
+sposoby. Być może jest już dla Ciebie w tym momencie jasne, że różnych sposobów "zrobienia" czy
+raczej *zobaczenia w tym lub owym* tego rodzaju relacji jest nieskończenie wiele. Mamy tu zatem do
+czynienia z *kontrolowaną wieloznacznością*, na którą składają się:
 
--- Gdyby mechanizm działania klas typów i ich instancji pozwalał tylko na takie rzeczy, nie byłoby w
--- tym nic szczególnie ciekawego. Ale tak się składa, że pozwala też na takie rzeczy:
+- abstrakcyjnie rozumiana *struktura* albo *sposób opisu* czy *widzenia* czy *myślenia* o czymś
+
+- *sposoby dopasowania* do tego lub owego czy zobaczenia w tym lub owym tej struktury
+
+To w zasadzie nic innego jak *dopasowywanie wzorca* do różnych przypadków szczególnych tego wzorca.
+Klasa typów to pewien *szablon*, który możemy próbować przykładać do przeróżnych rzeczy i sprawdzać,
+czy do tych rzeczy w taki czy inny sposób pasuje. Czyli to jest coś takiego jak *stosowanie pojęć*
+do *wstępnego określenia* jakiejś "sytuacji".
+
+Przy okazji warto zauważyć, że to jest również w pewnym sensie *wieloznaczność dualna* względem tej,
+z którą spotkaliśmy się w skrypcie pO dRUGIEJ sTRONIE. Wtedy chodziło głównie o to, że ...
+
+- można zobaczyć różne rzeczy *w* tej samej strukturze formalnej
+
+... a teraz chodzi o to, że ...
+
+- można zobaczyć różne rzeczy *przez* tą samą strukturę formalną (jak przez okulary)
+
+... albo za jej pomocą, albo (niemal dosłownie) *w ramach* tej samej struktury (albo perspektywy).
+Tutaj na przykład przekonaliśmy się, w jaki sposób różne "zestawy elementów" dają się "zobaczyć"
+jako pasujące do "ram" określonych przez (powiązane ze sobą) własności wyrażone za pomocą definicji
+klasy `Preorder`.
+
+Zgodnie z interpretacją, że klasy typów są jak definicje *abstrakcyjnych pojęć*, możemy robić
+również takie rzeczy:
+-/
 
 class Poset (typ : Type) extends Preorder typ where
   antisymm : ∀ x y : typ, R x y → R y x → x = y
@@ -201,19 +228,43 @@ class Poset (typ : Type) extends Preorder typ where
 /-
 *Częściowy porządek* ─ nazywany też zwykle po prostu *porządkiem*, bo to jest najczęściej
 występujący porządek w matematyce ─ to każda relacja praporządku, która jest dodatkowo
-antysymetryczna. Widzisz, jak bardzo formalizm pasuje tu do objaśnienia w języku naturalnym?
-Fragment `extends Preorder` mówi, że klasa `Poset` (to skrót od "partially ordered set") ma
-wszystkie pola klasy `Preorder`, czyli *dziedziczy* po tej klasie, czyli wszystkie posety są
-szczególnymi przypadkami preorderów. Preorder *jako pojęcie* różni się od posetu *jako pojęcia*
-tylko dodatkowym wymaganiem antysymetryczności.
+antysymetryczna. Fragment `extends Preorder` mówi, że klasa `Poset` (to skrót od "partially ordered
+set") ma wszystkie pola klasy `Preorder`, czyli *dziedziczy* po tej klasie, czyli wszystkie posety
+są *przypadkami szczególnymi* preorderów. Preorder *jako pojęcie* różni się od posetu *jako pojęcia*
+tylko dodatkowym wymaganiem antysymetryczności. Widzisz, jak bardzo *formalizm* pasuje tu do
+objaśnienia w języku *naturalnym*?
 
 Na razie widzimy pewną *oszczędność w pisaniu definicji* (tutaj `Poset`-u) i jawne kodowanie relacji
-bycia specjalizacją (albo równoważnie bycia uogólnieniem) między pojęciami (`extends` można rozumieć
-jako bycie szczególnym przypadkiem albo podkategorią). To już jest sporo, ale ważniejsze jest to:
+bycia "specjalizacją" (albo równoważnie bycia uogólnieniem) między pojęciami (`extends` można
+rozumieć jako bycie szczególnym przypadkiem albo podkategorią albo właśnie specjalizacją). To już
+sporo, ale ważniejsze jest to:
 
 Po pierwsze, jeżeli udowodnimy jakieś twierdzenie dotyczące preorderów, to dzięki mechanizmowi
-dziedziczenia to twierdzenie będzie *automatycznie* działało dla każdego posetu. Wystarczy je
-udowodnić *raz*, na najwyższym możliwym poziomie ogólności.
+dziedziczenia to twierdzenie będzie automatycznie działało dla każdego posetu. Wystarczy je
+udowodnić *raz*, na najwyższym możliwym poziomie ogólności. Właśnie tego rodzaju "potencjał ekonomii
+środków" jest jednym z głównych powodów, dla których definicje matematyczne bywają niezbyt
+intuicyjne.
+
+Chodzi w tym po prostu o znajdywanie takich perspektyw (czyli sposobów definiowania /
+aksjomatyzowania), które sprawdzają się najlepiej na etapie rozwijania i stosowania teorii (czyli na
+etapie dowodzenia rozmaitych twierdzeń i rozwiązywania problemów matematycznych). W programowaniu
+jest podobnie: jeśli zechcemy napisać bibliotekę programistyczną, która będzie umożliwiała na
+przykład rysowanie na ekranie punktów i odcinków, to będzie (znacznie) lepiej, jeśli będziemy mogli
+napisać *jedną* procedurę na przykład do przesuwania albo obracania, która będzie działała zarówno
+dla punktów jak i odcinków, a może nawet *wszelkich* przyszłych rodzajów struktur geometrycznych,
+które zechcemy może kiedyś również traktować w tej bibliotece jak podstawowe czy dane. W końcu my
+ludzie, *rozumiemy* co to znaczy przesuwać *jakiś* obiekt w przestrzeni. Podobnie jest w naszych
+kuchniach: w szufladach mamy głównie takie noże, którymi możemy kroić lub smarować różne rzeczy, a
+noży wyspecjalizowanych, takich jak nóż do otwierania ostryg, mamy tam mało, jeśli w ogóle mamy
+jakieś. Podobnie jest w życiu: nierzadko jest tak, że najchętniej uczymy się lub szukamy takich
+*sposobów działania*, które są względnie *uniwersalne*. No i tak samo jest w każdej *nauce*,
+ponieważ w naukach szukamy *ogólnych praw* i wyjaśnień *możliwie uniwersalnych*.
+
+Za każdym razem chodzi (między innymi) o *ekonomię środków*, którą zapewnia nam taki czy inny rodzaj
+*hierarchii abstrakcji* albo, równoważnie, hierarchii specjalizacji, gdzie te hierarchie
+abstrakcyjnych pojęć stosujemy w sposób, który można rozumieć jako pewien rodzaj *wieloznaczności*.
+
+(nawiasem mówiąc, takie hierarchie mają najczęściej strukturę posetu!)
 
 Po drugie, możemy teraz udowadniać twierdzenia dotyczące posetów *zanim* skonstruujemy jakiekolwiek
 instancje tej klasy. Na przykład, twierdzenie `init_is_unique` mówi, że każde dwa termy, które,
