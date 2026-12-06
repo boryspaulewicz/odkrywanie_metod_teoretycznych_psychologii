@@ -290,6 +290,10 @@ do *wyboru relacji porządku*. Nie ma po prostu czegoś takiego jak rodzaj zacho
 określony przez jakąś normę wykonania czy spójności, ponieważ zachowania to takie działania
 fizyczne, które z perspektywy obserwatora zewnętrznego mają jakiś *sens*.
 
+Właściwie można wręcz powiedzieć, że wszędzie tam, gdzie "mamy" jakiś porządek albo hierarchie, tam
+"mamy" jakiś sens, a wszędzie tam, gdzie dostrzegamy jakiś sens, widzimy też jednocześnie pewnego
+rodzaju porządek albo hierarchie (często nie zdając sobie z tego sprawy).
+
 Na przykład, żeby można było w ogóle mówić o zachowaniu klasyfikowania słów na rzeczowniki i
 przymiotniki (albo o *jakimkolwiek* innym rodzaju zachowania), trzeba jawnie lub niejawnie
 wprowadzić relację porządku na zbiorze reakcji na bodźce. A to dlatego, że z perspektywy obserwatora
@@ -301,13 +305,28 @@ powinno się znaleźć w repertuarze środków każdego psychologa (meta)teorety
 Być może to po pierwsze było trochę za długie jak na po pierwsze.
 
 Po drugie, możemy teraz udowadniać twierdzenia dotyczące posetów *zanim* skonstruujemy jakiekolwiek
-instancje tej klasy. Na przykład, twierdzenie `init_is_unique` mówi, że każde dwa termy, które,
-każdy z osobna, są "w relacji posetowej" do każdego innego termu, są równe (przypomniał Ci się może
-obiekt początkowy?). Dowód wymaga tylko skorzystania z antysymetryczności, bo skoro `x` jest w
-relacji posetowej względem każdego termu, i `y` tak samo, to `x` i `y` są w takiej relacji wobec
-siebie nawzajem, na oba możliwe sposoby, a wobec tego `x` i `y` spełniają oba poprzedniki implikacji
-wyrażającej wlasność antysymetryczności (czasami warto spróbować sobie samemu objaśnić dowód w
-języku naturalnym):
+instancje ─ czyli zobaczymy albo rozpoznamy konkretne przykłady ─ tej klasy. Na przykład,
+twierdzenie `init_is_unique` mówi, że każde dwa termy, które, każdy z osobna, są "w relacji
+posetowej" do każdego innego termu, są równe (przypomniał Ci się może obiekt początkowy?).
+
+Dowód wymaga tylko skorzystania z antysymetryczności, bo skoro `x` jest w relacji posetowej względem
+każdego termu, co można by zapisać (nie całkiem po Leanowemu) jako ...
+
+`przesłanka1: ∀ z, x ≤ z`
+
+i `y` tak samo, co można by zapisać jako ...
+
+`przesłanka2: ∀ z, y ≤ z`,
+
+... to `x` i `y` są w takiej relacji wobec siebie nawzajem, na oba możliwe sposoby:
+
+`przesłanka1 y : x ≤ y`
+
+`przesłanka2 x : y ≤ x`
+
+Czy widzisz już, jak bardzo ten *formalny* zapis jest w sumie *naturalny*? A wobec tego `x` i `y`
+spełniają oba poprzedniki implikacji wyrażającej wlasność antysymetryczności (czasami warto
+spróbować sobie samemu objaśnić dowód w języku naturalnym), czyli `x` i `y` są równe:
 -/
 
 -- zaraz wyjaśnię, o co chodzi z tymi nawiasami kwadratowymi
