@@ -4,8 +4,8 @@
 /-
 Pogadamy sobie tym razem o sprawach, bez których trudno by nam było sensownie zapanować nawet tylko
 nad tą odrobiną teorii prawdopodobieństwa, której będziemy potrzebować do sformalizowania pewnego
-prostego przykładu wnioskowania statystycznego. Za to mniej więcej w trakcie którejś aktywnej
-powtórki (zakładam, że Ci się zdarzają) tego mniej więcej skryptu być może zaczniesz na dobre czuć,
+prostego przykładu wnioskowania statystycznego. Za to mniej więcej w trakcie którejś *aktywnej
+powtórki* (zakładam, że Ci się zdarzają) tego mniej więcej skryptu być może zaczniesz na dobre czuć,
 że nabierasz metateoretycznego, teoretycznego, matematycznego, metamatematycznego i
 programistycznego rozpędu.
 
@@ -72,7 +72,7 @@ example (p q r : Prop) : D p q → D q r → D p r := by
 
 /-
 Jeżeli masz ochotę, zachęcam do skopiowania definicji `D` do innego pliku o rozszerzeniu ".lean" i
-spróbowania samodzielnego udowodnienia tych własności.
+podjęcia próby samodzielnego udowodnienia tych własności.
 
 Każdy dowód implikacji `p → q` jest dowodem zachodzenia relacji dowiedlności `D` i vice versa. W
 zasadzie nie mówimy tu nic innego jak to, że zamiast *pisać* `→` *między dwoma zdaniami*, możemy
@@ -234,6 +234,17 @@ są *przypadkami szczególnymi* preorderów. Preorder *jako pojęcie* różni si
 tylko dodatkowym wymaganiem antysymetryczności. Widzisz, jak bardzo *formalizm* pasuje tu do
 objaśnienia w języku *naturalnym*?
 
+Może to Ci ułatwi zapamiętywanie szczegółów: Preorder to relacja taka jak `<`, a poset to relacja
+taka jak `≤`, ale w obydwu przypadkach *nie* wymagamy, żeby wszystkie pary uporządkowane termów
+danego typu były *porównywalne*. Na przykład, ...
+
+-- `{R a b, R c d, R d e, R c d, R a a, R b b, R c c, R d d}`
+
+... to poset, a więc to również preorder (zapisany tutaj jako *zbiór zdań prawdziwych*). W tym
+posecie `a` jest porównywalne tylko ze sobą i z `b`. Gdyby ten poset przedstawić za pomocą takich
+*drzew*, że jeżeli `R x y`, to `x`  i `y` są połączone dokładnie jedną kreską i `y` jest narysowane
+nad `x`, to `a` i `b` byłyby końcami *osobnego* drzewa (złożonego z jednej gałęzi).
+
 Na razie widzimy pewną *oszczędność w pisaniu definicji* (tutaj `Poset`-u) i jawne kodowanie relacji
 bycia "specjalizacją" (albo równoważnie bycia uogólnieniem) między pojęciami (`extends` można
 rozumieć jako bycie szczególnym przypadkiem albo podkategorią albo właśnie specjalizacją). To już
@@ -257,14 +268,37 @@ ludzie, *rozumiemy* co to znaczy przesuwać *jakiś* obiekt w przestrzeni. Podob
 kuchniach: w szufladach mamy głównie takie noże, którymi możemy kroić lub smarować różne rzeczy, a
 noży wyspecjalizowanych, takich jak nóż do otwierania ostryg, mamy tam mało, jeśli w ogóle mamy
 jakieś. Podobnie jest w życiu: nierzadko jest tak, że najchętniej uczymy się lub szukamy takich
-*sposobów działania*, które są względnie *uniwersalne*. No i tak samo jest w każdej *nauce*,
-ponieważ w naukach szukamy *ogólnych praw* i wyjaśnień *możliwie uniwersalnych*.
+*sposobów działania*, które są względnie *uniwersalne*.
 
-Za każdym razem chodzi (między innymi) o *ekonomię środków*, którą zapewnia nam taki czy inny rodzaj
-*hierarchii abstrakcji* albo, równoważnie, hierarchii specjalizacji, gdzie te hierarchie
-abstrakcyjnych pojęć stosujemy w sposób, który można rozumieć jako pewien rodzaj *wieloznaczności*.
+No i tak samo jest w każdej *nauce*, ponieważ w naukach szukamy *ogólnych praw* i wyjaśnień
+*możliwie uniwersalnych*. Na przykład, w psychologii mamy rozmaite hierarchie pojęć dotyczących
+funkcji poznawczych: pamięć proceduralna i deklaratywna to specjalne przypadki pamięci trwałej, a
+czujność, selekcja i wykonywanie zadań jednoczesnych to (rzekomo) szczególne przypadki uwagi, przy
+czym relacja *pojęciowa* między tymi dwoma hierarchiami nie jest zbyt jasna, dlatego te dwie
+hierarchie, chociaż dotyczą tego samego systemu poznawczego, są (raczej) oddzielne (jak dwa rosnące
+osobno drzewa).
 
-(nawiasem mówiąc, takie hierarchie mają najczęściej strukturę posetu!)
+Za każdym razem chodzi w tym wszystkim (między innymi) o *ekonomię środków*, którą zapewnia nam taki
+czy inny rodzaj *hierarchii abstrakcji* albo, równoważnie, hierarchii specjalizacji, gdzie te
+hierarchie abstrakcyjnych pojęć stosujemy w sposób, który można rozumieć jako pewien rodzaj
+*wieloznaczności*. A te hierarchie mają najczęściej strukturę posetu!
+
+W dodatku jest jeszcze jeden, najgłębszy powód, dla którego posety odgrywają *kluczową* role w
+*każdej* teorii psychologicznej: żeby można było mówić o zachowaniu, trzeba wprowadzić pojęcia
+*celu* i *poprawnego* albo *lepszego* i *gorszego* sposobu działania, a to się *formalnie* sprowadza
+do *wyboru relacji porządku*. Nie ma po prostu czegoś takiego jak rodzaj zachowania, który nie jest
+określony przez jakąś normę wykonania czy spójności, ponieważ zachowania to takie działania
+fizyczne, które z perspektywy obserwatora zewnętrznego mają jakiś *sens*.
+
+Na przykład, żeby można było w ogóle mówić o zachowaniu klasyfikowania słów na rzeczowniki i
+przymiotniki (albo o *jakimkolwiek* innym rodzaju zachowania), trzeba jawnie lub niejawnie
+wprowadzić relację porządku na zbiorze reakcji na bodźce. A to dlatego, że z perspektywy obserwatora
+to zachowanie po prostu *polega na* reagowaniu raczej poprawnie, czyli "lepiej", niż raczej błędnie,
+czyli "gorzej". Dosłownie *cały* charakter tego rodzaju zachowania jako takiego wyraża się w tym, co
+w danym kontekście znaczy lepiej albo gorzej. Wypada więc chyba stwierdzić, że pojęcie posetu
+powinno się znaleźć w repertuarze środków każdego psychologa (meta)teoretyka, prawda?
+
+Być może to po pierwsze było trochę za długie jak na po pierwsze.
 
 Po drugie, możemy teraz udowadniać twierdzenia dotyczące posetów *zanim* skonstruujemy jakiekolwiek
 instancje tej klasy. Na przykład, twierdzenie `init_is_unique` mówi, że każde dwa termy, które,
@@ -317,158 +351,14 @@ instance : Poset Nat where
   -- Lean nie grymasi, bo skonstruowaliśmy / zdefiniowaliśmy poset na typie `Nat`. W dodatku na
   -- *dwa* sposoby, co znaczy, że tutaj Lean *nie* korzysta z tego pierwszego.
 
--- Zadanie 1: Inspirując się strukturą klas `Preorder` i `Poset`, zdefiniuj klasy `Magma`,
--- `Semigroup` i `Monoid`. Klasa `Magma` ma mieć tylko jedno pole o nazwie `op` (jak "operacja"),
--- które ma być *działaniem binarnym* na termach typu będącego jedynym parametrem tej klasy. Albo
--- wiesz co, może lepiej na tym etapie pomogę Ci trochę w zrobieniu tego zadania:
+/-
+Zadanie 1: Ponieważ w tym skrypcie pojawiło się przede wszystkim sporo nowych *pojęć* i zastosowań
+*pozamatematycznych*, Twoim zadaniem jest zrobić sobie z tego wszystkiego jakieś notatki i
+zaplanować *odłożoną w czasie* (na przykład na następny dzień) i *generatywnną* (czyli najpierw bez
+zaglądania do skryptu czy notatek, najlepiej *pisząc*, co pamiętasz, *całymi zdaniami*) powtórkę.
 
-class Magma (typ : Type) where
-  op : typ → typ → typ -- już wiesz, że równie dobrze można było napisać np. `op (a b : typ) : typ`?
-
--- Magma to przykład bardzo prostej *struktury algebraicznej*. Byłbym zapomniał ─ zaczynasz
--- się właśnie oswajać z *algebrą abstrakcyjną*. Jedyne, czego wymagamy od czegoś, co nazywamy
--- magmą, to istnienie jakiegoś działania binarnego. Na przykład, dodawanie jest działaniem binarnym
--- na liczbach naturalnych, ...
-
-instance : Magma Nat where
-  op := Nat.add
-
--- ... podobnie jak odejmowanie (można też pisać w jednej linii), ...
-
-instance : Magma Nat where op := Nat.sub -- tak "oficjalnie" nazywa się odejmowanie liczb naturalnych
-
--- ... i taka dosyć dziwna operacja binarna (sic! <jedyne wymaganie, które musi spełniać działanie
--- binarne jako takie, to zwracanie *jakiegoś* termu danego typu dla każdej pary uporządkowanej
--- termów tego typu>), ...
-
-def ss (_ _ : Nat) : Nat := 67
-instance : Magma Nat where op := ss
-
--- ... i takie działania na zdaniach, ...
-
--- Lean domyśla się, że parametry `op` muszą mieć tutaj typ `Prop`:
-instance : Magma Prop where op p q := p → q
-instance : Magma Prop where op p q := p ∧ q
-instance : Magma Prop where op p q := p ∨ q
-instance : Magma Prop where op p q := ¬p ↔ q -- bo czemu nie
-instance : Magma Prop where op p _ := p
-
--- ... i mnożenie liczb naturalnych (o "oficjalnej" nazwie `Nat.mul`):
-
-instance : Magma Nat where op := Nat.mul
-
--- To nam się niedługo przyda: Lean pozwala pisać rzeczy w stylu `m + n`, jeżeli z góry wie, jak ma
--- przetłumaczyć tą *infiksową notację* na zwykłą aplikację jakiejś zdefiniowanej wcześniej funkcji
--- dwuargumentowej. Informujemy go o tym tworząc instancje klasy `Add α` (gdzie `α` to parametryczny
--- typ), która ma tylko jedno pole o nazwie `add : α → α → α`. Na przykład:
-
-instance : Add Prop where
-  add p q := p ∨ q
-
--- Teraz możemy nadal korzystać ze standardowego oznaczenia alternatywy, ale możemy też pisać tak
--- (`+` zamiast `∨`):
-example (p q : Prop) : p → p + q := fun hp => Or.inl hp
-
--- Czujesz *mniej więcej*, o co w tym chodzi? No to lecimy dalej. *Półgrupa* to magma spełniająca
--- dodatkowo warunek *łączności* (ang. associativity):
-
--- To się zaraz przyda (tak tak, instancje mogą zależeć od innych instancji, w tym również takich,
--- które *jeszcze nie istnieją*):
-instance (α : Type) [m : Magma α] : Add α where add := m.op -- tym razem bez wcięcia
-
-class Semigroup (typ : Type) extends Magma typ where
-  -- zastosowanie tu notacji prefiksowej (`op x y` zamiast `x op y` <jak w `x + y`>) mogłoby być
-  -- dezorientujące, ...
-  --
-  -- `op_assoc : ∀ x y z : typ, op (op x y) z = op x (op y z)`
-  --
-  -- ... dlatego skorzystamy z ostatniej instancji i faktu, że klasa `Semigroup` dziedziczy po
-  -- klasie `Magma`, wobec czego wszelkie działania magmowe i półgrupowe możemy teraz zapisywać w
-  -- notacji infiksowej za pomocą symbolu `+`:
-  op_assoc : ∀ x y z : typ, (x + y) + z = x + (y + z) -- to nie(koniecznie) jest dodawanie liczb!
-  -- Znacznie lepiej, prawda?
-
-instance : Semigroup Nat where
-  -- `Nat.mul_assoc` to dostępny w Leanie dowód łączności mnożenia liczb naturalnych
-  op_assoc := Nat.mul_assoc
-
--- A co z polem `op` w tej ostatniej instancji? Lean domyślił się jego wartości, ponieważ *ostatnio*
--- zdefiniowana instancja magmy *dla typu `Nat`* miała w tym polu mnożenie, a dowód łączności
--- zastosowany w instancji powyżej (`Nat.mul_assoc`) dotyczy właśnie mnożenia.
-
-instance : Semigroup Nat where
-  -- Wartość `op` trzeba tu podać jawnie, bo ostatnią instancją magmy w tym miejscu kodu jest
-  -- mnożenie, a nie dodawanie (patrz błąd poniżej):
-  op := Nat.add
-  op_assoc := Nat.add_assoc
-
-instance : Semigroup Nat where op_assoc := Nat.add_assoc -- błąd
-
--- Instancje klasy `Mul` "obsługują" notację infiksową za pomocą symbolu `*`:
-instance (α : Type) [m : Magma α] : Mul α where mul := m.op
-
--- *Monoid*, który będzie dla nas od pewnego momentu ważny, to z kolei półgrupa z wyróżnionym
--- elementem neutralnym:
-class Monoid (M : Type) extends Semigroup M where
-  unit : M
-  -- ponieważ stworzyliśmy instancje klas notacji infiksowych `+` (`Add`) i `*` (`Mul`) dla
-  -- (parametrycznej) magmy, to możemy stosować obie te notacje zamiennie dla wszelkich magm, a więc
-  -- też półgrup i monoidów.
-  unit_op : ∀ m : M, unit + m = m
-  op_unit : ∀ m : M, m * unit = m -- `+` i `*` to tutaj *ta sama* operacja
--- obie własności (`unit_op` i `op_unit`) są potrzebne, bo działanie monoidalne *nie* musi być
--- *przemienne*
-
--- (Nawiasem mówiąc, czy to nie zabawne, że od pewnego czasu piszę do Ciebie zdaniami w rodzaju
--- "stworzyliśmy instancje klas notacji infiksowych `+` (`Add`) i `*` (`Mul`) dla (parametrycznej)
--- magmy". Ciekawe, co by na to powiedziała Twoja babcia.)
-
--- Składowa `unit` zachowuje się jak `0` w dodawaniu albo `1` w mnożeniu (albo `False` w
--- alternatywie albo `True` w koniunkcji), czyli to jest *element neutralny* (ze względu na dane
--- działanie monoidalne).
-
--- Dodawanie liczb naturalnych jest łączne i ma element neutralny, wobec czego *w tym sensie* (albo
--- w ten sposób) liczby naturalne są monoidem, ...
-
-instance : Monoid Nat where
-  op := Nat.add
-  op_assoc := Nat.add_assoc
-  unit := 0
-  unit_op := Nat.zero_add
-  op_unit := Nat.add_zero
-
--- ... a ponieważ mnożenie jest również łączne i ma element neutralny, to liczby naturalne są
--- monoidem również w ten sposób:
-
-instance : Monoid Nat where
-  op := Nat.mul
-  op_assoc := Nat.mul_assoc
-  unit := 1
-  unit_op := Nat.one_mul
-  op_unit := Nat.mul_one
-
--- Wreszcie *grupa* to taki monoid, że każdy element ma swoją odwrotność (ze względu na dane
--- działanie <`inv` to skrót od "inverse">):
-class Group (α : Type) extends Monoid α where
-  inv (g : α) : α
-  inv_op : ∀ g : α, (inv g) * g = unit
-  op_inv : ∀ g : α, g * (inv g) = unit
-
--- Liczby naturalne *nie* są grupą ze względu na dodawanie czy mnożenie, bo ani liczby ujemne (czyli
--- odwrotności liczb ze względu na dodawanie), ani ułamki (którymi są odwrotności liczb naturalnych
--- ze względu na mnożenie) nie są liczbami naturalnymi.
-
--- Wydaje mi się, że pora na przerwę (i może kilka rozłożonych w czasie powtórek), prawda?
-
--- PS. Zadanie 2: Czy potrafisz wyrazić formalnie, a może nawet udowodnić twierdzenie, że każdy
--- element grupy ma dokładnie jedną, czyli unikalną odwrotność, która w dodatku działa z obydwu
--- stron (niezależnie od tego, czy mamy do czynienia z grupą *przemienną*, czy nie)? Unikalność
--- termu spełniającego jakąś własność wyrażamy zwykle w stylu, który pojawił się przy okazji
--- twierdzenia `init_is_unique`: Jeżeli dwa (niekoniecznie różne!) termy, `t1` i `t2`, spełniają
--- predykat `P`, to `t1 = t2`. Czyli istnieje tylko jeden term spełniający `P`. Uprzedzam jednak, że
--- dla kogoś początkującego samo sformalizowanie tego zdania to już spore wyzwanie. Być może warto
--- spróbować najpierw zrobić *część* tego zadania, *pisząc swobodnie i skrótowo na kartce*:
---
--- Niech `g` będzie jakimś elementem jakiejś grupy, a `h` i `i` jego (niekoniecznie różnymi)
--- odwrotnościami. Wtedy `h * g = ...` i `g * h = ...`, a poza tym `i * g = ...` i `g * i = ...`, a
--- więc ...
+Chodzi o powtórzenie wiedzy dotyczącej: relacji (na przykład binarnych <a predykatów>), zwrotności,
+przechodniości, symetryczności, antysymetryczności, praporządku, porządku, klas typów, instancji i
+dziedziczenia. A także o przykłady i role porządków ─ czyli hierarchii lub ocen ─ w matematyce, w
+teoriach psychologicznych, i w życiu.
+-/
