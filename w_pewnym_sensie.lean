@@ -296,13 +296,43 @@ rodzaju porządek albo hierarchie (często nie zdając sobie z tego sprawy). I o
 i tak, że wszędzie tam, gdzie obowiązuje jakaś logika, tam mamy pewien porządek (dowiedlności), a
 więc też pewien ─ być może początkowo nieuchwytny i nieprzyjaźnie abstrakcyjny ─ sens.
 
-Na przykład, żeby można było w ogóle mówić o zachowaniu klasyfikowania słów na rzeczowniki i
-przymiotniki (albo o *jakimkolwiek* innym rodzaju zachowania), trzeba jawnie lub niejawnie
-wprowadzić relację porządku na zbiorze reakcji na bodźce. A to dlatego, że z perspektywy obserwatora
-to zachowanie po prostu *polega na* reagowaniu raczej poprawnie, czyli "lepiej", niż raczej błędnie,
-czyli "gorzej". Dosłownie *cały* charakter tego rodzaju zachowania jako takiego wyraża się w tym, co
-w danym kontekście znaczy lepiej albo gorzej. Wypada więc chyba stwierdzić, że pojęcie posetu
-powinno się znaleźć w repertuarze środków każdego psychologa (meta)teoretyka, prawda?
+A przy okazji, czy zauważyłaś, że skorzystaliśmy z definicji klasy typów, żeby wyrazić formalnie
+pojęcie porządku, i skorzystaliśmy w tym celu z hierarchii klas, która jest sama przykładem tego
+rodzaju porządku? W dodatku, ponieważ skorzystaliśmy z hierarchii klas w tym *celu*, można
+powiedzieć, że *unosił się nad tym wszystkim pewien porządek albo sens*, polegający na tym, że
+zrobiliśmy to wszystko, ponieważ *o coś nam chodziło*. Matematyzacja psychologii i psychologizacja
+matematyki to jeden i ten sam proces. Może jeszcze raz:
+
+Porządki to po prostu *hierarchie*.
+
+Klasy typów, tak jak zwyczajne pojęcia w języku naturalnym, tworzą hierarchie wyznaczone przez
+relacje specjalizacji lub uogólnienia (`extends`).
+
+Porządek to również pewne abstrakcyjne pojęcie, które można wyrazić za pomocą określonej klasy,
+takiej jak nasz `Poset`. W ten sposób pewna konkretna klasa (`Poset`) wyraża pewną fundamentalną
+własność struktury wszystkich klas, czyli to, że tworzą hierarchię klas / pojęć.
+
+Wykazywanie, że jakaś konkretna struktura pasuje do wzorca wyrażonego za pomocą klasy `Poset` polega
+na stosowaniu logiki, a przecież logika to również pewien porządek, wyznaczony przez relacje
+dowiedlności między zdaniami.
+
+To *wszystko* są struktury służące określonym zadaniom czy celom albo realizacje pewnych celów, a
+*wszędzie* tam, gdzie mamy jakieś zadanie albo cel, mamy też pewien porządek, wyrażający to, które
+potencjalne rozwiązania są lepsze od których.
+
+Czy zaczynasz dostrzegać, jak to wszystko jest uporządkowane na wiele różnych sposobów i z
+rozmaitych stron? W dodatku te uporządkowania wcale nie są własnościami drugorzędnymi.
+
+Jeżeli nie jest jeszcze jasne, że to ma wiele wspólnego z psychologią, proponuję przemyśleć taki
+przykład: Żeby można było w ogóle mówić o zachowaniu na przykład klasyfikowania słów na rzeczowniki
+i przymiotniki (albo o *jakimkolwiek* innym rodzaju zachowania), trzeba jawnie lub niejawnie
+wprowadzić relację porządku na zbiorze *sposobów reagowania na bodźce*. A to dlatego, że z
+perspektywy obserwatora to zachowanie po prostu *polega na reagowaniu w określony sposób*, to jest
+raczej *poprawnie*, czyli "lepiej", niż raczej błędnie, czyli "gorzej", a zatem mamy tutaj pewnego
+rodzaju bycie-bardziej-jakimś-niż (akurat tutaj poprawnym), czyli porządek. Dosłownie *cały*
+charakter tego rodzaju zachowania jako takiego wyraża się w tym, co w danym kontekście znaczy
+reagować lepiej albo gorzej. Wypada więc chyba stwierdzić, że pojęcie posetu powinno się znaleźć w
+repertuarze środków każdego psychologa (meta)teoretyka, prawda?
 
 Być może to po pierwsze było trochę za długie jak na po pierwsze.
 
