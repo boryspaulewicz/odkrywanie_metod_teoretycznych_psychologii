@@ -334,12 +334,16 @@ charakter tego rodzaju zachowania jako takiego wyraża się w tym, co w danym ko
 reagować lepiej albo gorzej. Wypada więc chyba stwierdzić, że pojęcie posetu powinno się znaleźć w
 repertuarze środków każdego psychologa (meta)teoretyka, prawda?
 
-Być może to po pierwsze było trochę za długie jak na po pierwsze.
+A te literki? Przecież to jest *kluczowe*, że one są jedna *za* drugą, że jakieś słowo jest *za*
+jakimś innym słowem, zdanie występuje *po* zdaniu, i akapity się pojawiają *po* jakiś innych (być
+może pustych) akapitach. Wydaje mi się teraz jednak, że to po pierwsze było trochę za długie (i tu
+porządek) jak na po pierwsze.
 
-Po drugie, możemy teraz udowadniać twierdzenia dotyczące posetów *zanim* skonstruujemy jakiekolwiek
-instancje ─ czyli zobaczymy albo rozpoznamy konkretne przykłady ─ tej klasy. Na przykład,
-twierdzenie `init_is_unique` mówi, że każde dwa termy, które, każdy z osobna, są "w relacji
-posetowej" do każdego innego termu, są równe (przypomniał Ci się może obiekt początkowy?).
+Po drugie (i tutaj też jest porządek), możemy teraz udowadniać twierdzenia dotyczące posetów *zanim*
+skonstruujemy jakiekolwiek instancje ─ czyli zobaczymy albo rozpoznamy konkretne przykłady ─ tej
+klasy. Na przykład, twierdzenie `init_is_unique` mówi, że każde dwa termy, które, każdy z osobna, są
+"w relacji posetowej" do każdego innego termu, są równe (przypomniał Ci się może obiekt
+początkowy?).
 
 Dowód wymaga tylko skorzystania z antysymetryczności, bo skoro `x` jest w relacji posetowej względem
 każdego termu, co można by zapisać (nie całkiem po Leanowemu) jako ...
