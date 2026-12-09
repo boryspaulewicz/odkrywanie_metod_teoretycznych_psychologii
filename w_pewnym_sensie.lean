@@ -5,24 +5,70 @@
 Pogadamy sobie tym razem o sprawach, bez których trudno by nam było sensownie zapanować nawet tylko
 nad tą odrobiną teorii prawdopodobieństwa, której będziemy potrzebować do sformalizowania pewnego
 prostego przykładu wnioskowania statystycznego. Za to mniej więcej w trakcie którejś *aktywnej
-powtórki* (zakładam, że Ci się zdarzają) tego mniej więcej skryptu być może zaczniesz na dobre czuć,
-że nabierasz metateoretycznego, teoretycznego, matematycznego, metamatematycznego i
-programistycznego rozpędu.
+powtórki* (zakładam, że Ci się zdarzają) właśnie tego skryptu być może zaczniesz na dobre czuć, że
+nabierasz metateoretycznego, teoretycznego, matematycznego, metamatematycznego i programistycznego
+rozpędu.
 
-Zaczniemy od robienia porządków. Porządek to *relacja binarna*, czyli *predykat dwuargumentowy*. Na
-przykład, dotyczący (znowu) liczba naturalnych:
+Zaczniemy od robienia porządków.
+
+Porządek to *relacja binarna*, czyli *predykat dwuargumentowy*, na przykład, dotyczący (znowu)
+liczba naturalnych:
 -/
 
 axiom N : Nat → Nat → Prop -- `N` to tutaj skrót od "Nie mniej jakieś niż"
 
--- O jakiego rodzaju bycie-nie-mniej-jakieś-niż by tu nie chodziło, jeżeli ta relacja ma zasługiwać
--- na taką nazwę, każda liczba naturalna powinna być taka względem *samej siebie*. Tą własność
--- relacji nazywamy *zwrotnością*:
+-- O jakiego rodzaju bycie nie-mniej-jakieś-niż by tu nie chodziło, jeżeli ta relacja ma pasować do
+-- takiej charakterystyki, każda liczba naturalna powinna być taka względem *samej siebie*. Tą
+-- własność relacji nazywamy *zwrotnością*:
 
 axiom N.refl : ∀ n : Nat, N n n -- `refl` to skrót od "reflexivity"
 
--- No i oczywiście, żeby ta relacja była w jakimś sensie sposobem uporządkowywania liczb
--- naturalnych, powinna być też *przechodnia*:
+/-
+Własność zwrotności jest o tyle szczególna, że ma w pewnym sensie charakter kosmetyczny. Mam na
+myśli coś takiego: Gdy rozważamy relacje `≤` i `<` między liczbami, to one różnią się *tylko*
+zwrotnością. Mówiąc dokładniej, w przypadku `≤` *każda* liczba jest w tej relacji do samej siebie, a
+w przypadku `<` *żadna*, czyli relacja `<` jest *przeciwzwrotna*. Jeżeli mamy jakąś relację i ona
+jest zwrotna albo przecizwrotna, to zawsze możemy uzyskać jej odpowiednio przeciwzwrotny albo
+zwrotny odpowiednik po prostu dodając odpowiednią regułę ("`<` *lub równe*" albo "`≤` *i różne*") i
+"obraz sytuacji", który ta relacja oddaje, pozostanie w zasadzie ten sam.
+
+Ten "obraz sytuacji" będzie "w zasadzie ten sam" w znaczeniu *technicznym*: Jeżeli do `<` dodamy
+regułę "lub równe", to uzyskamy `≤`, a jeżeli dodamy do `≤` regułę "i różne", to uzyskamy
+`<`:
+-/
+
+def mniejsza (m n : Nat) : Prop := m < n
+def mniejsza_lub_równa (m n : Nat) : Prop := m ≤ n
+
+-- Ta funkcja przerabia relację dodając warunek "lub `m = n`":
+def uzwratnianie (relacja : Nat → Nat → Prop) : Nat → Nat → Prop :=
+  fun (m : Nat) => fun (n : Nat) => (relacja m n) ∨ (m = n)
+-- A ta funkcja dodaje warunek "i `m ≠ n`":
+def odzwratnianie (relacja : Nat → Nat → Prop) : Nat → Nat → Prop :=
+  fun (m : Nat) => fun (n : Nat) => (relacja m n) ∧ (m ≠ n)
+
+-- To tylko przykład ilustrujący, jak można by się zabrać do udowodnienia, że te dwa przekształcenia
+-- powyżej składają się (w obie strony) na identyczność, czyli są względem siebie odwrotne:
+example (m n : Nat) : (uzwratnianie mniejsza) m n → (m ≤ n) := by
+  intro h
+  rw [uzwratnianie,mniejsza] at h
+  apply Or.elim h
+  have ⟨h1, h2⟩ := (Nat.le_iff_lt_or_eq (n := m) (m := n))
+  intro h3
+  apply h2
+  apply Or.inl h3
+  intro h1
+  have ⟨h2,h3⟩ := Nat.le_iff_lt_or_eq (n := m) (m := n)
+  apply h3
+  apply Or.inr
+  assumption
+
+/-
+Oznaczmy funkcję, która pobiera relację (będącą u nas pewną funkcją!)
+
+No i oczywiście, żeby ta relacja była w jakimś sensie sposobem uporządkowywania liczb naturalnych,
+powinna być też *przechodnia*:
+-/
 
 axiom N.trans : ∀ a b c : Nat, N a b → N b c → N a c
 
