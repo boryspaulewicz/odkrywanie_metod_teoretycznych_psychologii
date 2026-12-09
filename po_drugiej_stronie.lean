@@ -281,9 +281,9 @@ Jeżeli tak, to *czym* jest, istniejąca unikalnie, funkcja ze zbioru *pustego* 
 
 Nazywaniem czegoś, będącego *całością* jakiegoś kontekstu, skoro jej przeciwdziedzina to tylko jedno
 jakieś coś? Ale przecież, ponieważ dziedzina tej funkcji jest zbiorem pustym, nie ma tu nawet
-najuboższego możliwego języka. Czy wobec tego nie można powiedzieć, że taka funkcja jest
-*przedjęzykowym oznaczaniem*, czyli *zwracaniem uwagi* na to, co *jest* ("substancja" <essentia
-⟦ὠσῐ́ᾱ⟧>), jako na pewną *całość*?
+najuboższego możliwego języka. Czy wobec tego nie można powiedzieć, że funkcja ze zbioru pustego do
+singletona jest *niemym, przedjęzykowym oznaczaniem*, czyli *zwracaniem uwagi* na to, co *jest*
+("substancja" <essentia ⟦ὠσῐ́ᾱ⟧>), jako na pewną *jedność* albo *całość*?
 
 (Nawiasem mówiąc, `∅` to standardowe oznaczenie zbioru pustego, a skoro w tak zwanej "czystej"
 teorii mnogości <ZFC> zbiory mogą być *elementami* innych zbiorów, to `{∅}` jest singletonem jak
@@ -305,25 +305,25 @@ générosité.
 No dobrze (?), ale przecież uwaga to *selekcja* albo *filtrowanie*, a tutaj chodzi o *całość*. W
 zasadzie tak, ale redukowanie pojęcia uwagi do pojęcia selekcji jest problematyczne, bo w *samej*
 selektywności *jakiegokolwiek* reagowania, na przykład w selektywności rezonansowej odpowiedzi pudła
-gitary na drgania powietrza, nie ma jeszcze *oceny*. A przecież uwaga, tak jak ją rozumiemy w
-psychologii, *zawsze* polega na ocenie, bo to jest pojęcie *funkcjonalne*, w znaczeniu zdefiniowane
-w kategoriach wykonywania jakiegoś zadania.
+gitary na drgania powietrza, nie ma *oceny*. A przecież uwaga, tak jak ją rozumiemy w psychologii,
+*zawsze* polega na ocenie, bo to jest pojęcie *funkcjonalne*, w znaczeniu zdefiniowane w kategoriach
+wykonywania jakiegoś zadania.
 
 Jeżeli rozumiemy uwagę jako (abstrakcyjnie pojęte) *przykładanie do czegoś wagi*, nieważne, czy
 "dobrej", czy "złej", to może jednak da się, choćby tylko teoretycznie albo "w granicy", zwracać
-uwagę na *wszystko* (w danym kontekście) *jako na pewną niepodzielną całość*. Tak jakby ─ swoją
-Postawą ─ wypowiadając wobec świata i aktualnego swojego w nim miejsca niewyrażalne wprost w
-zwyczajnym języku Wielkie "Tak". Bo czy nie o to, to jest właśnie o *rozproszenie* uwagi na
-*nieustannie zmieniającą się całość* doświadczenia ─ a nie o skupienie się na czymś wyróżnionym
-kosztem czegoś innego, co akurat jest ─ chodzi w *uważności* (स्मृति <道>)?
+uwagę na *wszystko* (w danym kontekście) *jako na niepodzielną całość*. Tak jakby ─ swoją Postawą ─
+wypowiadając wobec świata i swojego w nim miejsca niewyrażalne wprost w żadnym zwyczajnym języku
+Wielkie "Tak". I czy nie właśnie o *rozproszenie* uwagi na *nieustannie zmieniającą się całość*
+doświadczenia ─ a *nie* o skupienie się na czymś wyróżnionym kosztem czegoś innego, co akurat jest ─
+chodzi w *uważności* (स्मृति <道>)?
 
-Przecież *nie jesteśmy w stanie* utrzymać uwagi na czymś, co jest dla nas *obojętne*; dlatego
-wszelkie próby wracania do czegoś niezbyt interesującego albo niezbyt ważnego uwagą kończą się
-zawsze tak samo ─ to coś staje się dla nas, przynajmniej na chwilę, *ciekawe*. Zaczynamy to
-*automatycznie doceniać* i to coś staje się dla nas w pewien elementarny sposób "dobre". I dzieje
-się tak niekoniecznie dlatego, że jedno z tych zjawisk jest *fizyczną przyczyną* drugiego; na pewno
-zaś dzieje się tak dlatego, że w przeciwnym razie nasze zwracanie na to coś uwagi byłoby
-*niespójne*.
+*Nie jesteśmy w stanie* utrzymać uwagi na czymś, co jest dla nas *obojętne*; dlatego wszelkie próby
+wracania do czegoś niezbyt interesującego albo niezbyt ważnego uwagą kończą się zawsze tak samo ─ to
+coś staje się dla nas, przynajmniej na chwilę, *ciekawe*. Zaczynamy to *automatycznie doceniać* i to
+coś staje się dla nas w pewien elementarny sposób "dobre". I dzieje się tak niekoniecznie dlatego,
+że jedno z tych zjawisk (zwracanie na coś uwagi) jest *fizyczną przyczyną* drugiego ("poważania");
+na pewno zaś dzieje się tak dlatego, że w przeciwnym razie nasze zwracanie na to coś uwagi byłoby
+*niespójne*, a więc de facto *nie byłoby zwracaniem uwagi*.
 
 Albo, jak ujął to pewien łobuz: Ainsi je tire de l’absurde trois conséquences, qui sont ma révolte,
 ma liberté et ma passion. Par le seul jeu de la conscience je transforme en règle de vie ce qui
