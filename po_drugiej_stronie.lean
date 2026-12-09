@@ -331,9 +331,9 @@ ma liberté et ma passion. Par le seul jeu de la conscience je transforme en rè
 
 Zadanie 2: Gdzie w tym wszystkim jest μῦθος, gdzie λόγος, a gdzie ἦθος?
 
-Symbole używane powszechnie przez matematyków są ostatecznie wybierane intuicyjnie i stają się
-standardowe przede wszystkim dlatego, że są w jakiś głębszy sposób *zrozumiałe*, a czym niby jest
-sama strzałka, ...
+A teraz z innej (?) beczki. Symbole używane powszechnie przez matematyków są ostatecznie wybierane
+intuicyjnie i stają się standardowe przede wszystkim dlatego, że są w jakiś głębszy sposób
+*zrozumiałe* i *naturalne*, a czym niby jest sama strzałka, ...
 
 ---                                              `→`
 
@@ -341,7 +341,7 @@ sama strzałka, ...
 *oceny*, *celowości*, *siły*, *woli*, *działania* i *ruchu*?
 
 "Substancja" odgrywa w filozofii rolę o tyle szczególną, że ma status terminu technicznego, którego
-znaczenie, w przeciwieństwie do słów takich jak "mentalne", "byt", i wielu innych, *nie* wywodzi się
+znaczenie, w przeciwieństwie do słów takich jak "mentalne", "byt" i wielu innych, *nie* wywodzi się
 z mowy potocznej. Dla zawodowego filozofa substancja to to, co jest, a więc dla materialisty to będą
 obiekty fizyczne albo materialne, dla dualisty to będą obiekty materialne i stany albo procesy
 mentalne, i tak dalej. A co powiesz na interpretację, że "substancją" jest *dla nas* to i tylko to,
@@ -355,12 +355,12 @@ nie da się jej *natychmiast* całkowicie "usunąć z głowy".
  - ...)
 
 *Jedyne*, w czym "substancjalność" nam *nigdy* w *żaden* sposób *nie* przeszkadza ─ jest wręcz
-przeciwnie, bo zdaje się być konieczna, żeby to coś zachodziło ─ jest *doświadczanie*. Treści
+przeciwnie, bo zdaje się być konieczna, żeby To Coś zachodziło ─ jest *doświadczanie*. Treści
 naszego doświadczenia to dokładnie wszystko to, co wydaje nam się nie całkiem kontrolowalne. Zdaniem
 niektórych (również filozofów), z jednym wyjątkiem: uniwersalnej postawy ocennej, która, jako że
 jest uniwersalna, akceptuje też samą siebie. Bo kiedy (lub jeśli) pojawia się taka postawa, pojawia
-się jednocześnie ─ pusta, bo polegająca na nieróżnicującej akceptacji albo *uniwersalnym
-przyzwoleniu* (γενηθήτω τὸ θέλημά σου) ─ pełna kontrola, czyli nieograniczona wolność.
+się jednocześnie ─ pusta, bo polegająca na nieróżnicującej akceptacji / uniwersalnym przyzwoleniu
+(γενηθήτω τὸ θέλημά σου) ─ pełna kontrola, czyli nieograniczona wolność.
 
 (- A to też będzie na teście końcowym?
  - Co?)
@@ -371,10 +371,10 @@ nam się być działaniem "naszej woli", sprawia, że różne zjawiska postrzega
 zasadzie tylko je "odzwierciedlamy"? Gdy połączymy to wrażenie i myślowy nawyk z wrażeniem
 odległości w przestrzeni między "naszym" ciałem i innymi ciałami, pojawia się, jak pojęciowe
 swędzenie, zagadka dostępu do "rzeczy samych w sobie". Jako takich rzeczy, które są *poza nami*, ale
-"jeszcze bardziej poza" niż te, które znamy, bo jako takie, rzeczy same w sobie istnieją, wydaje
-się, *na zewnątrz lustra percepcji*. Tak jakby "rzeczowość", tak samo jak "oporność",
-"autonomiczność" i "zewnętrzność" ─ jakby nie były rozumiane ─ nie była również, jak każda inna,
-własnością *relacyjną*.
+"jeszcze bardziej poza" niż te, które znamy albo możemy *pojąć* (prasłow. jęti, czyli wziąć, chwycić
+rękami, złapać, ująć), bo jako takie, rzeczy same w sobie są niby *na zewnątrz lustra percepcji*.
+Tak jakby "rzeczowość", tak samo jak "oporność", "autonomiczność", "zewnętrzność" i "samo-w-sobość"
+─ jakby nie były rozumiane ─ nie była również, jak każda inna, własnością *relacyjną*.
 
 यः प्रतीत्यसमुत्पादः शून्यतां तां प्रचक्ष्महे ।
 
@@ -388,15 +388,15 @@ każdym razem) przeszłego świata już nie ma, a przyszłego jeszcze nie ma ─
 jakiś sposób naszym najwierniejszym lustrem, pokazującym nam naszą najbardziej subiektywną i
 podstawową (i może nawet przedosobową) "postać" albo Postawę?
 
-Ustaliliśmy jak dotąd (?), że Fałsz to jednocześnie Zero, Pustka albo Absolutny Brak inaczej Grzech,
-i lustrzane odbicie Istnienia, Jedności i Prawdy.
+Ustaliliśmy jak dotąd (?), że Fałsz to jednocześnie Zero, Pustka albo Absolutny Brak inaczej Grzech
+(patrz św. Tomasz z Akwinu), i lustrzane odbicie Istnienia, Jedności i Prawdy.
 
 Nadeszła pora na coś bardziej odklejonego, czyli przyziemnego.
 -/
 
 ----------------------------------------------------------------------------------------------------
 -- NAJWYRAŹNIEJ DOPUSZCZALNE (?) INTERPRETACJE (MIĘDZY INNYMI) LOGICZNEJ RELACJI MIĘDZY FAŁSZEM I
--- PRAWDĄ I TEORIOMNOGOŚCIOWEJ RELACJI MIĘDZY ZBIOREM PUSTYM I KAŻDYM SINGLETONEM
+-- PRAWDĄ I TEORIOMNOGOŚCIOWEJ RELACJI MIĘDZY ZBIOREM PUSTYM I (KAŻDYM) SINGLETONEM
 --
 --              - Co to jest pion? - pyta Jade.
 --              - Przeciwieństwo poziomu, idiotko - wyjaśnia Min.
@@ -411,9 +411,9 @@ Logiczna relacja między Fałszem i Prawdą to:
 
 - Coś, czego istotą jest Aktywne->Niebycie->Wobec->Istnienia,
 
-- sam Początek Ruchu, z Niebytu do Bytu, albo z Ciemności do Światła,
+- Początek Ruchu, z Niebytu do Bytu, albo z Ciemności do Światła,
 
-- Ocena jako taka, albo Owoc z Drzewa Poznania Dobrego i Złego,
+- Ocena jako taka, inaczej Owoc z Drzewa Poznania Dobrego i Złego,
 
 - Klejnot w Lotosie.
 
@@ -439,21 +439,22 @@ rzekomo jeszcze inny łobuz, istotą depresji jest życie  *przeszłością*, a 
 jest życie *przyszłością*. Nie wiem, czy zaraz  "istotą", ale może przez chwilę "wychodźmy z tego
 założenia".
 
-Z tej perspektywy w obydwu przypadkach chodzi o *życie czymś, czego nie ma*. Tak jakby *strzałka
-aktywności* była skierowana *od tego, co jest, do tego, czego nie ma* (nawiasem mówiąc, w teorii
+Z tej perspektywy w obydwu zaburzeniach chodzi o *życie czymś, czego nie ma*, jakby *strzałka*
+aktywności była skierowana *od tego, co jest, do tego, czego nie ma* (nawiasem mówiąc, w teorii
 mnogości i logice zdań takich strzałek nie ma, bo nie spełniałyby jednego z dwóch podstawowych
 wymagań dotyczących funkcji). Wspólną istotą obydwu rodzajów zaburzeń jest jednocześnie negatywna
 perspektywa albo nastawienie, a mówiąc dokładniej *negatywne złudzenie ocenne*, bo gdyby w tym
-ocenianiu nie było daleko idącej przesady, nie mielibyśmy do czynienia z zaburzeniami. W obydwu
-przypadkach mamy więc pewną postać *fałszu*. A najgłębsza *różnica* między tymi zaburzeniami wydaje
-się, przynajmniej z tej perspektywy, dotyczyć *zwrotu strzałki czasu*. Czyli to też są, w dodatku z
-więcej niż jednego powodu, swoje lustrzane odbicia.
+ocenianiu nie było daleko idącej (i skierowanej w niemałym stopniu na samego siebie) przesady, nie
+mielibyśmy do czynienia z zaburzeniami. W obydwu przypadkach mamy więc pewną postać *fałszu*. A
+najgłębsza *różnica* między tymi zaburzeniami wydaje się, przynajmniej z tej perspektywy, dotyczyć
+*zwrotu strzałki czasu*. Czyli to też są, w dodatku z więcej niż jednego powodu, swoje lustrzane
+odbicia.
 
 Pobawmy się też może przy okazji zagadką świadomości. Psychologowie od dawna próbują to coś badać,
 ale, o ile mi wiadomo, jak dotąd nie udało się ustalić na ten temat nawet *jednego* nietrywialnego
-faktu. Kiedy słyszymy takie próby wyjaśnienia, jak to, że chodzi w tym o coś takiego "*jak* bycie
-nietoperzem", to chodzi, wydaje się, o pewną *jakość* pewnego *sposobu doświadczania*, a nie o
-świadome doświadcz*anie* *jako takie* (w którym chodzi może właściwie o *samo bycie*?).
+faktu. Kiedy słyszymy takie próby wyjaśnienia, jak to, że chodzi o coś "*jak* bycie nietoperzem", to
+chodzi, wydaje się, o pewną *jakość* pewnego *sposobu doświadczania*, a nie o świadome
+doświadcz*anie* *jako takie* (w którym chodzi może właściwie o *samo bycie*?).
 
 Świadomość to zdecydowanie nie *punkt* za naszymi oczami, w którym skupiają się promienie światła
 wpadające do naszej głowy. Ani to nie jest żadna *przestrzeń* albo ekran, w której pojawiają się
@@ -485,7 +486,7 @@ Dlaczego i po co? Może na przykład dlatego, że w psychologii ─ nie tylko w 
 interpretacje odgrywają niezwykle doniosłą rolę? I po to, żeby zarówno same te interpretacje, jak i
 to, czego dotyczą, trochę lepiej w ten sposób zrozumieć? Ale uwaga: niespójność lub paradoks
 niekoniecznie prowadzi do bezużyteczności! (patrz hasło "logika parakonsystentna", albo przypomnij
-sobie, co zmarła niedawno wspaniała Marsha Linehan mówiła o roli *dialektyki* w procesie terapii).
+sobie, co zmarła niedawno Marsha Linehan mówiła o roli *dialektyki* w procesie terapii).
 
 Można powiedzieć, że czasem naginam tu język, ale czy faktycznie? Jeżeli jakąś perspektywę da się
 *konsekwentnie stosować*, to ta perspektywa po prostu jest i raczej nic się w niej nie zgina.
