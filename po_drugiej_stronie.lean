@@ -69,7 +69,7 @@ sobie, że dodawanie staje się mnożeniem, gdy zastosujemy do niego funkcję wy
 staje się dodawaniem, gdy zastosujemy do niego logarytm, i te dwie funkcje są względem siebie
 odwrotne, a więc są również w pewnym sensie jedną i tą samą funkcją, tyle, że "działającą" raz w
 jedną, a raz w drugą stronę. Jeżeli nie pamiętasz, o co chodziło z tymi funkcjami, nie przejmuj się
-tym, to tylko dygresja.
+tym teraz, bo to tylko dygresja.
 
 No dobrze, a co z implikacją? Cieszę się, że pytasz. Otóż implikacja jest w pewnym technicznym i
 (ekstremalnie) abstrakcyjnym sensie w zasadzie tym samym, co funkcja wykładnicza! I to ma ścisły
@@ -84,12 +84,12 @@ szalenie praktyczne.
 /-
 Zdanie o postaci `p ↔ q` (nawet litery są tutaj swoimi lustrzanymi odbiciami) to z definicji to
 samo, co zdanie `(p → q) ∧ (q → p)`, ale udowadniamy równoważność korzystając z (również
-dwuargumentowego) konstruktora `Iff.intro`, a nie z `And.intro`.
+dwuargumentowego) konstruktora `Iff.intro`, a nie z `And.intro`:
 -/
 
 example (p : Prop) : p ↔ p := Iff.intro id id
 -- Rozumiesz już, jak ten dowód działa? Jeżeli jeszcze nie, spróbuj "rozpakować" definicję stałej
--- `↔` w zdaniu `p ↔ p` i przypomnij sobie, czym jest `id` (albo umieść kursor myszy nad tym
+-- `↔` w zdaniu `p ↔ p`, i przypomnij sobie, czym jest `id` (albo umieść kursor myszy nad tym
 -- symbolem).
 
 /-
@@ -111,10 +111,9 @@ example (p q : Prop) : (p ∧ q) ↔ (q ∧ p) :=
 theorem certum_est_quia_impossibile : False → True := fun hF => sorry
 
 /-
-Inną nazwą tego twierdzenia mogłoby być credo ut intelligam, albo credo quia absurdum. Warto jednak
-pamiętać, że słowo "wiara" to niezbyt dokładne tłumaczenie występującego w Nowym Testamencie
-starogreckiego słowa "πίστις".To słowo oznaczało nie tylko wiarę, ale również pewność, dowód, albo
-*zaufanie*.
+Inną nazwą tego twierdzenia mogłoby być "credo ut intelligam" albo "credo quia absurdum". Warto
+jednak pamiętać, że słowo "wiara" to niezbyt dokładne tłumaczenie występującego w Nowym Testamencie
+starogreckiego "πίστις".To słowo oznaczało nie tylko wiarę, ale również pewność, dowód i *zaufanie*.
 
 Przy okazji dodam, że nazwą *sposobu działania* typu `False` w Leanie jest *absurd*:
 -/
@@ -122,18 +121,20 @@ Przy okazji dodam, że nazwą *sposobu działania* typu `False` w Leanie jest *a
 #check absurd -- = ex contradictione quodlibet
 
 /-
-Żeby istniała funkcja z jednego *zbioru* (tym razem nie typu) do drugiego, *każdy* element
-pierwszego zbioru musi mieć dokładnie *jeden* odpowiednik w drugim zbiorze. Istnieje dokładnie
-jedna, czyli unikalna funkcja (matematyczna albo funkcja jako program) ze zbioru pustego, czyli
-zera, do (każdego) zbioru jednoelementowego, czyli do (funkcjonalnej) jedynki, z dwóch niezależnych
-powodów. Po pierwsze, istnieje tylko jeden (pusty) sposób, żeby każdemu elementowi zbioru pustego
-przypisać unikalny element *jakiegokolwiek* zbioru. Po prostu dlatego, że nie ma do czego
-przypisywać elementów przeciwdziedziny, a więc nie robiąc nic, automatycznie "mamy" taką funkcję.
-Dlatego sam fakt, że dziedzina jest pusta, gwarantuje unikalność funkcji ze zbioru pustego do zbioru
-jednoelementowego. Po drugie, sam fakt, że przeciwdziedzina jest zbiorem jednoelementowym,
-gwarantuje unikalność funkcji do tego zbioru z każdego zbioru, bo wszystkie elementy dziedziny, jaka
-by ona nie była, muszą być posłane do tego samego elementu przeciwdziedziny. W zasadzie z tego
-samego powodu dowód twierdzenia `False → True` też można skonstruować na dwa sposoby (zadanie?).
+I to oczywiście nie jest przypadek.
+
+Żeby istniała *funkcja* ("matematyczna") z jednego *zbioru* (tym razem nie typu) do drugiego,
+*każdy* element pierwszego zbioru musi mieć dokładnie *jeden* odpowiednik w drugim zbiorze. Istnieje
+dokładnie jedna, czyli unikalna funkcja ze zbioru pustego, czyli zera, do (każdego) zbioru
+jednoelementowego, czyli do (funkcjonalnej) jedynki, z dwóch niezależnych powodów. Po pierwsze,
+istnieje tylko jeden (pusty) sposób, żeby każdemu elementowi zbioru pustego przypisać unikalny
+element *jakiegokolwiek* zbioru. Po prostu dlatego, że nie ma *do czego* przypisywać elementów
+przeciwdziedziny, a więc nie robiąc nic, automatycznie "mamy" taką funkcję. Dlatego sam fakt, że
+dziedzina jest pusta, gwarantuje unikalność funkcji ze zbioru pustego do zbioru jednoelementowego.
+Po drugie, sam fakt, że przeciwdziedzina jest zbiorem jednoelementowym, gwarantuje unikalność
+funkcji do tego zbioru z każdego zbioru, bo wszystkie elementy dziedziny, jaka by ona nie była,
+muszą być posłane do tego samego elementu przeciwdziedziny. W zasadzie z tego samego powodu dowód
+twierdzenia `False → True` też można skonstruować na dwa sposoby (zadanie?).
 
 Ponieważ zbiory o *skończonej* liczbie elementów możemy definiować po prostu *wypisując* wszystkie
 elementy (otaczamy je wtedy nawiasami klamrowymi), tą funkcję można zapisać między innymi tak
@@ -141,12 +142,12 @@ elementy (otaczamy je wtedy nawiasami klamrowymi), tą funkcję można zapisać 
 
 --                                          `{} → {♥}`
 
-O obiektach, które emitują w pewien (bardzo) abstrakcyjny sposób rozumiane *unikalne* strzałki *do
-każdego obiektu* (tego samego rodzaju), mówimy w matematyce, że to obiekty początkowe albo początki.
-Z kolei o obiektach, które otrzymują w ten sam sposób rozumiane *unikalne* strzałki *od każdego
-obiektu* mówimy, że to obiekty końcowe. Między innymi zbiór pusty, zero i typ `False` to (każdy w
-swoim "matematycznym świecie") obiekty początkowe, a między innymi (każdy) zbiór jednoelementowy,
-jedynka i typ `True` to obiekty końcowe.
+O "obiektach", które emitują w pewien (bardzo) abstrakcyjny sposób rozumiane *unikalne* "strzałki"
+*do każdego obiektu* (tego samego rodzaju), mówimy w matematyce, że to *obiekty początkowe* albo
+początki. Z kolei o "obiektach", które otrzymują w ten sam sposób rozumiane *unikalne* "strzałki"
+*od każdego obiektu* mówimy, że to *obiekty końcowe*. Między innymi zbiór pusty, zero i typ `False`
+to (każdy w swoim "matematycznym świecie") obiekty początkowe, a między innymi (każdy) zbiór
+jednoelementowy, jedynka i typ `True` to obiekty końcowe.
 
 Z ich definicji wynika, że jeśli w jakimś "matematycznym świecie" istnieją obiekt początkowy (`I`
 jak "initial") i końcowy (`T` jak "terminal"), to (z obydwu powodów) istnieje (tak rozumiana)
@@ -166,7 +167,8 @@ Wyobraź sobie teraz wszystkie możliwe *formuły logiczne*, to znaczy formalne 
 zdaniami *atomowymi*, takimi jak `False`, `True` i `p` czy `q`, albo *formułami złożonymi*, to
 znaczy koniunkcjami, alternatywami, implikacjami, lub negacjami zdań *niekoniecznie* atomowych.
 Wszystkie takie zdania są poprawne *syntaktycznie* (można to rozumieć jako "gramatycznie"), ale nie
-wszystkie są oczywiście prawdziwe.
+wszystkie są oczywiście (uniwersalnie) prawdziwe. Na przykład, dla każdego zdania `p`, `p → p` jest
+prawdziwe, ale o samym zdaniu `p` nie możemy powiedzieć, że jest (uniwersalnie) prawdziwe.
 
 Tak rozumianych zdań jest nieskończenie wiele, bo, dajmy na to, `p ∧ p` jest takim zdaniem, a wobec
 tego również `(p ∧ p) ∧ p` jest zdaniem, i tak dalej. Może najlepiej wyobraź sobie `False` na górze,
@@ -205,13 +207,13 @@ Prawdę "osiągnąć", nie trzeba się jednak ruszać z miejsca, bo Ona zawsze p
 dostępna). W dodatku jako coś, co jest zarazem w pewnym sensie najważniejsze i w pewnym sensie
 najmniej interesujące.
 
-Może już nie tak ważne, ale za to niewątpliwie interesujące są *strzałki ze zdania `True`*, czyli
-*wskazane miejsca*, do których można *faktycznie skądś dojść* (w istocie nigdzie się nie ruszając
-<skądś, bo w przeciwieństwie do `False`, zdanie `True` jest *o czymś* w tym znaczeniu, że *ma*
-dowód>). *Te* strzałki, czyli "prawdziwe wskazania", odpowiadają dokładnie wszystkim *zdaniom
-nietrywialnie prawdziwym*, to jest *nieatomowym twierdzeniom*, takim jak `p → p`. Żeby zobaczyć, że
-takie strzałki ze zdania `True` odpowiadają dokładnie *twierdzeniom logiki*, wystarczy zdać sobie
-sprawę, że dowód zdania `True` jest jednocześnie ważny i bezużyteczny:
+Za to niewątpliwie interesujące są *strzałki ze zdania `True`*, czyli *wskazane miejsca*, do których
+można *faktycznie skądś dojść* (w istocie nigdzie się nie ruszając <skądś, bo w przeciwieństwie do
+`False`, zdanie `True` jest *o czymś* w tym znaczeniu, że *ma* dowód, a więc "coś się pod nim
+kryje">). *Te* strzałki / "prawdziwe wskazania" odpowiadają *zdaniom nietrywialnie prawdziwym*,
+czyli *nieatomowym twierdzeniom*, takim jak `p → p`. Żeby zobaczyć, że takie strzałki ze zdania
+`True` odpowiadają dokładnie *twierdzeniom logiki*, wystarczy zdać sobie sprawę, że dowód zdania
+`True` jest jednocześnie ważny i bezużyteczny:
 -/
 
 example (p : Prop) : True → (p → p) := fun _ => (fun hp => hp)
@@ -227,14 +229,15 @@ ostatni przykład).
 Podobnie (a dokładniej dualnie) interesujące są (takie) strzałki *do* typu `False`, ponieważ
 odpowiadają dokładnie zdaniom *dowiedlnie fałszywym*.
 
-Zinterpretujmy teraz strzałki dowiedlności jako reprezentację relacji *widoczności* albo
-*dostrzegalności* czegoś skądś. Bo czemu nie, skoro wnioski dedukcyjne są z jednej strony *zawarte*
-w przesłankach, a z drugiej strony, dopóki nie zostaną z nich *wyprowadzone* (jak owce przez
-pasterza?), są w nich zawarte niejawnie. Inaczej mówiąc, trzeba (rozważając je jako potencjalny
-wniosek) "popatrzeć w ich stronę", z miejsca odpowiadającego przesłankom, żeby je (dedukcyjnie)
-"zobaczyć" (jako prawdziwe). Wtedy zmieniają się z wniosków potencjalnych albo implicitnych we
-wnioski eksplicitne. Z tej perspektywy widać, że w tej logice prawdą są dokładnie te zdania (`p`),
-które są *widoczne z dwóch stron*, to znaczy jednocześnie od strony "obiektywnej", czyli "skądś" ...
+Zinterpretujmy teraz (znowu) w języku naturalnym strzałki dowiedlności jako reprezentację relacji
+*widoczności* albo *dostrzegalności* czegoś skądś. Bo czemu nie, skoro wnioski dedukcyjne są z
+jednej strony *zawarte* w przesłankach, a z drugiej strony, dopóki nie zostaną z nich *wyprowadzone*
+(jak owce przez pasterza?), są w nich zawarte *niejawnie*. Inaczej mówiąc, trzeba, rozważając je
+jako *potencjalny* wniosek, "popatrzeć w ich stronę" z miejsca odpowiadającego przesłankom, żeby je
+(dedukcyjnie) "zobaczyć" (jako prawdziwe). Wtedy zmieniają się z wniosków potencjalnych albo
+implicitnych we wnioski eksplicitne (i stają się kawą na ławie). Z tej perspektywy widać, że w
+naszej logice prawdą są dokładnie te zdania (`p`), które są *widoczne z dwóch stron*, to znaczy
+jednocześnie od strony "obiektywnej", czyli "skądś" ...
 
 -- `True → p`,
 
@@ -245,9 +248,9 @@ które są *widoczne z dwóch stron*, to znaczy jednocześnie od strony "obiekty
 (A wydawałoby się, że "znikąd" to "obiektywnie", prawda? Prawda, bo to też prawda.)
 
 Możemy chyba nazwać tą drugą stronę subiektywną, bo subiektywność jest "meta" w tym znaczeniu, że
-nie znajduje "się" *w* spostrzeganej przestrzeni jako część jej zawartości, tylko jest samym
-spostrzeganiem albo sposobem spostrzegania. W końcu strzałkami z `False` są dokładnie *jakiekolwiek
-zdania*, a subiektywność *jako taką* można rozumieć jako *ogół arbitralnych zdań*.
+nie znajduje "się" *w* spostrzeganej przestrzeni jako część jej *zawartości*, tylko jest samym
+spostrzeganiem albo sposobem spostrzegania. W końcu strzałkami z `False` są *jakiekolwiek zdania*, a
+subiektywność *jako taką* można rozumieć jako *ogół arbitralnych zdań*.
 
 Można więc również powiedzieć, że prawda w tej logice to *ugruntowane złudzenia*.
 -/
@@ -256,17 +259,20 @@ Można więc również powiedzieć, że prawda w tej logice to *ugruntowane złu
 -- CZY TO NA PEWNO "PSYCHOLOGIZOWANIE"?
 
 /-
-Funkcje matematyczne można też rozumieć jako formalne odpowiedniki *oznaczania*, bo to po pierwsze
-pewne (abstrakcyjne) *pojęcia*, a po drugie to *arbitralne przyporządkowania* ─ każdemu elementowi
-jednego zbioru, nazywanego dziedziną funkcji, dokładnie jednego elementu drugiego zbioru, nazywanego
-jej przeciwdziedziną. Na przykład, funkcja kwadratowa każdej liczbie przyporządkowuje dokładnie
-jedną liczbę (będącą jej kwadratem), i właśnie dlatego nazywamy ten "obiekt" funkcją.
+Funkcje matematyczne można też rozumieć (znowu w języku naturalnym) jako formalne odpowiedniki
+*oznaczania*, bo to są pewne (abstrakcyjne) *pojęcia* i jednocześnie *arbitralne przyporządkowania*
+─ każdemu elementowi jednego zbioru, nazywanego dziedziną funkcji, dokładnie jednego elementu
+drugiego zbioru, nazywanego jej przeciwdziedziną. Na przykład, funkcja kwadratowa każdej liczbie
+przyporządkowuje dokładnie jedną liczbę (będącą jej kwadratem), i właśnie dlatego nazywamy ten
+"obiekt" (i zarazem "strzałkę") funkcją.
 
 Jeżeli potraktujemy funkcje jako sposoby oznaczania, przeciwdziedzina będzie kontekstem, a dziedzina
-będzie najprostszym możliwym językiem, w którym są tylko nazwy własne. Dlatego funkcje nazywamy w
+będzie najprostszym możliwym językiem, w którym są tylko nazwy własne albo wyrażenia czy struktury
+czy obiekty, które działają jak nazwy własne (bo je tak *traktujemy*). Dlatego funkcje nazywamy w
 matematyce też "mapami" albo "mapowaniami", czy wreszcie "odwzorowaniami". Każda funkcja może być
 więc rozumiana jako jednoczesne "nazywanie" lub "wskazywanie" (i może <również> stąd ta strzałka?)
-jakiś "rzeczy", "miejsc" albo "własności" w jakimś "kontekście" (albo w jakiejś "sytuacji").
+jakiś "rzeczy", "miejsc", "części", "aspektów" albo "własności" w jakimś "kontekście" albo w jakiejś
+"sytuacji".
 
 Jeżeli tak, to *czym* jest, istniejąca unikalnie, funkcja ze zbioru *pustego* do (dowolnego) zbioru
 *jednoelementowego*?
