@@ -13,20 +13,21 @@ koniunkcją z jednej strony, a fałszem i alternatywą z drugiej:
 
 - Prawda wynika ze wszystkiego. Z fałszu wynika wszystko.
 
-- Istnieje dokładnie jeden (kanoniczny) sposób udowodnienia prawdy i nie istnieje żaden sposób udowodnienia
-fałszu. W tym, ale nie tylko w tym sensie prawda jest jak liczba `1`, a fałsz jest jak liczba `0`.
+- Istnieje dokładnie jeden (kanoniczny) sposób udowodnienia prawdy i nie istnieje żaden sposób
+udowodnienia fałszu. W tym, ale nie tylko w tym sensie prawda jest jak liczba `1`, a fałsz jest jak
+liczba `0`.
 
-- Istnieje dokładnie jeden (kanoniczny) sposób udowodnienia koniunkcji i istnieją dokładnie dwa sposoby użycia
-koniunkcji w dowodzie. Istnieją dokładnie dwa sposoby udowodnienia alternatywy i dokładnie jeden
-sposób użycia alternatywy w dowodzie.
+- Istnieje dokładnie jeden (kanoniczny) sposób udowodnienia koniunkcji i istnieją dokładnie dwa
+sposoby użycia koniunkcji w dowodzie. Istnieją dokładnie dwa sposoby udowodnienia alternatywy i
+dokładnie jeden sposób użycia alternatywy w dowodzie.
 
 - Używając w dowodzie *koniunkcji* , korzystamy *albo* z jej lewego członu, *albo* prawego, *albo* z
-odywdu. W ten sposób *pojęcie* logicznej altarnatywy pojawia się w *sposobie korzystania*
-z koniunkcji.
+odywdu. W ten sposób *pojęcie* logicznej altarnatywy pojawia się w *sposobie korzystania* z
+koniunkcji.
 
 - Używając w dowodzie *alternatywy*, korzystamy *zarówno* z wynikania czegoś z jej lewego członu,
-jak i z prawego. W ten sposób *pojęcie* logicznej koniunkcji pojawia się w *sposobie korzystania*
-z alternatywy.
+jak i z prawego. W ten sposób *pojęcie* logicznej koniunkcji pojawia się w *sposobie korzystania* z
+alternatywy.
 
 - `∧` to symbol taki sam jak `∨`, tyle, że odwrócony do góry nogami.
 
@@ -418,6 +419,8 @@ Logiczna relacja między Fałszem i Prawdą to:
 - Klejnot w Lotosie.
 
 - ॐ मणि पद्मे हूँ
+
+- בְּרֵאשִׁית בָּרָא אֱלֹהִים (oczywiście w interpretacji Księgi Zohar)
 
 - आत्मन् → ब्रह्मन्, अयमात्मा ब्रह्म
 
