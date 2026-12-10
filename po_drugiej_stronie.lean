@@ -383,16 +383,18 @@ Tak jakby "rzeczowość", tak samo jak "oporność", "autonomiczność", "zewnę
 
 A ponieważ, kiedy jesteśmy przytomni, działa mechanizm projekcji, to czy nie jest też tak, że
 najłatwiej jest nam odkrywać aktualny stan własnego umysłu, przyglądając się temu, jak nam się jawi
-"zewnętrzny" świat (szczególnie zaś "inni" ludzie)? Bo introspekcja wychodzi nam tak sobie. Czy
-świat taki, jakim nam się w danym momencie jawi ─ czyli świat-w-swoim-istnieniu, bo przecież (za
-każdym razem) przeszłego świata już nie ma, a przyszłego jeszcze nie ma ─ nie jest wobec tego w
-jakiś sposób naszym najwierniejszym lustrem, pokazującym nam naszą najbardziej subiektywną i
-podstawową (i może nawet przedosobową) "postać" albo Postawę?
+"zewnętrzny" świat, szczególnie zaś "inni" ludzie? Bo *intro*spekcja wychodzi nam tak sobie. Czy
+świat taki, jakim nam się w danym momencie jawi ─ czyli świat-w-swoim-istnieniu, skoro (za każdym
+razem) przeszłego świata już nie ma, a przyszłego jeszcze nie ma ─ nie jest wobec tego w jakiś
+sposób naszym najwierniejszym lustrem, pokazującym nam naszą najbardziej subiektywną i podstawową (i
+może nawet przedosobową) "postać" albo Postawę?
+
+וְרָאִיתָ אֶת־אֲחֹרָי
 
 Ustaliliśmy jak dotąd (?), że Fałsz to jednocześnie Zero, Pustka albo Absolutny Brak inaczej Grzech
-(patrz św. Tomasz z Akwinu), i lustrzane odbicie Istnienia, Jedności i Prawdy.
+(patrz<,> św. Tomasz<u> z Akwinu), i lustrzane odbicie Istnienia, Jedności i Prawdy.
 
-Nadeszła pora na coś bardziej odklejonego, czyli przyziemnego.
+Nadeszła pora na coś bardziej odklejonego, czyli bardziej przyziemnego.
 -/
 
 ----------------------------------------------------------------------------------------------------
