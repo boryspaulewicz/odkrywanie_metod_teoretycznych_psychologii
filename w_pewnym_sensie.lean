@@ -10,8 +10,8 @@ matematycznego, metamatematycznego i programistycznego rozpędu.
 
 Zrobimy porządki.
 
-Porządek to *relacja binarna*, czyli *predykat dwuargumentowy*, na przykład, dotyczący (znowu)
-liczba naturalnych:
+Porządek to *relacja binarna*, czyli *predykat dwuargumentowy*, na przykład, dotyczący (znowu) liczb
+naturalnych:
 -/
 
 axiom N : Nat → Nat → Prop -- `N` to tym razem skrót od "Nie mniej jakieś niż"
