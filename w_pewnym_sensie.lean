@@ -1,5 +1,10 @@
 ----------------------------------------------------------------------------------------------------
 -- W PEWNYM SENSIE (albo wieloznaczność i polimorfizm ad hoc)
+--
+--
+--                            - What's the point of thinking?
+--                                                 Kanye West
+--
 
 /-
 Pogadamy sobie tym razem o sprawach, bez których trudno by nam było sensownie zapanować nad
