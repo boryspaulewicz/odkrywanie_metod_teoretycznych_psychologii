@@ -1,9 +1,9 @@
 ----------------------------------------------------------------------------------------------------
 -- PO dRUGIEJ sTRONIE
 --
---          W życiu trzeba się nie tylko upewniać, ale też odpewniać.
+--                                          W życiu trzeba się nie tylko upewniać, ale też odpewniać
 --
---                                                            (Maciej Wojtyszko)
+--                                                                                  Maciej Wojtyszko
 
 /-
 (Komentarze ciągnące się przez wiele linii wystarczy otoczyć symbolami `/-` i `-/`)
