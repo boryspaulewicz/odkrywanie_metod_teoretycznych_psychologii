@@ -410,11 +410,11 @@ Nadeszła pora na coś bardziej odklejonego, czyli bardziej przyziemnego.
 /-
 Logiczna relacja między Fałszem i Prawdą to:
 
-- Sama Uwaga,
+- Sama uwaga,
 
 - Coś, czego istotą jest Aktywne->Niebycie->Wobec->Istnienia,
 
-- Początek Ruchu, z Niebytu do Bytu, albo z Ciemności do Światła,
+- To, co zawsze jest i w tym sensie poprzedza Ruchu, z Niebytu do Bytu, albo z Ciemności do Światła,
 
 - Ocena jako taka, inaczej Owoc z Drzewa Poznania Dobrego i Złego,
 
