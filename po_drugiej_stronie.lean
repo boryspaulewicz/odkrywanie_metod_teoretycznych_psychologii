@@ -422,7 +422,9 @@ Logiczna relacja między Fałszem i Prawdą to:
 
 - ॐ मणि पद्मे हूँ
 
-- בְּרֵאשִׁית בָּרָא אֱלֹהִים (oczywiście w interpretacji Księgi Zohar)
+- בְּרֵאשִׁית בָּרָא אֱלֹהִים (w interpretacji Księgi Blasku)
+
+- כֶּתֶר
 
 - आत्मन् → ब्रह्मन्, अयमात्मा ब्रह्म
 
