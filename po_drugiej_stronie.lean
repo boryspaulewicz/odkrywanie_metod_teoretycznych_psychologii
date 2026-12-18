@@ -21,7 +21,7 @@ liczba `0`.
 sposoby użycia koniunkcji w dowodzie. Istnieją dokładnie dwa sposoby udowodnienia alternatywy i
 dokładnie jeden sposób użycia alternatywy w dowodzie.
 
-- Używając w dowodzie *koniunkcji* , korzystamy *albo* z jej lewego członu, *albo* prawego, *albo* z
+- Używając w dowodzie *koniunkcji*, korzystamy *albo* z jej lewego członu, *albo* prawego, *albo* z
 odywdu. W ten sposób *pojęcie* logicznej altarnatywy pojawia się w *sposobie korzystania* z
 koniunkcji.
 
@@ -105,7 +105,7 @@ example (p q : Prop) : (p ∧ q) ↔ (q ∧ p) :=
   Iff.intro (fun hpq : p ∧ q => sorry) (fun hqp : q ∧ p => sorry)
 
 ----------------------------------------------------------------------------------------------------
--- RELACJA MIĘDZY FAŁSZEM I PRAWDĄ (albo TO SAMO - CO ZAWSZE)
+-- RELACJA MIĘDZY FAŁSZEM I PRAWDĄ (albo TO SAMO ─ CO ZAWSZE)
 
 -- Skoro z fałszu wynika każde zdanie, a prawda wynika z każdego zdania, to musi być tak, że:
 
@@ -152,7 +152,7 @@ jednoelementowy, jedynka i typ `True` to obiekty końcowe.
 
 Z ich definicji wynika, że jeśli w jakimś "matematycznym świecie" istnieją obiekt początkowy (`I`
 jak "initial") i końcowy (`T` jak "terminal"), to (z obydwu powodów) istnieje (tak rozumiana)
-unikalna strzałka od (każdego takiego) początku do (każdego takiego) końca:
+unikalna strzałka z (każdego takiego) początku do (każdego takiego) końca:
 
 --                                           `I → T`
 
@@ -173,11 +173,11 @@ prawdziwe, ale o samym zdaniu `p` nie możemy powiedzieć, że jest (uniwersalni
 
 Tak rozumianych zdań jest nieskończenie wiele, bo, dajmy na to, `p ∧ p` jest takim zdaniem, a wobec
 tego również `(p ∧ p) ∧ p` jest zdaniem, i tak dalej. Może najlepiej wyobraź sobie `False` na górze,
-`True` na samym dole (albo odwrotnie), a między nimi wszystkie inne zdania jako kropki (albo gwiazdy
+`True` na samym dole (albo odwrotnie), a między nimi wszystkie inne zdania jako kropki (lub gwiazdy
 na niebie). Wyobraź sobie też, *że* (czyli nie wyobrażaj sobie tych strzałek, bo jest ich za dużo,
 tylko wyobraź sobie pewien *fakt* <?>) od każdego zdania wychodzą strzałki (ale może inaczej
 rysowane, bo mają oznaczać coś innego niż implikacje) do każdego takiego zdania, które z tego
-pierwszego w *jakikolwiek* sposób logicznie wynika.
+pierwszego w *jakikolwiek* sposób logicznie, inaczej nieuchronnie i niezależnie od treści wynika.
 
 To znaczy, że każda taka strzałka ma reprezentować *relację dowiedlności*, czyli sam *fakt*
 istnienia dowodu, a nie żaden *konkretny* dowód. To taka różnica jak między *istnieniem* połączenia
@@ -186,16 +186,15 @@ jest elementem mapy, który jest jakby konkretnym "świadkiem" potwierdzającym 
 połączenia (podobnie jak każdy dowód jest konkretnym świadkiem albo świadectwem potwierdzającym
 prawdziwość pewnego zdania).
 
-W szczególności, każda koniunkcja *emituje* (między innymi) dwie *takie* strzałki do zdań będących
-jej członami, i każda alternatywa *dostaje* dwie takie strzałki od zdań będących jej członami. Z
-powodu zasady eksplozji dedukcyjnej, zdanie `False` emituje dokładnie jedną taką strzałkę do każdego
-zdania, w tym również do siebie, ...
--/
+W szczególności, każda koniunkcja *emituje* (między innymi) dwie *takie* strzałki *do* zdań będących
+jej członami, i każda alternatywa *dostaje* dwie takie strzałki *od* zdań będących jej członami. Z
+powodu zasady eksplozji dedukcyjnej, zdanie `False` emituje dokładnie jedną taką strzałkę *do*
+każdego zdania, w tym również do siebie, ... -/
 
 example (jakiekolwiek_zdanie : Prop) : False → jakiekolwiek_zdanie := fun hF => hF.elim
 
--- ... a definicja zdania `True` z kolei gwarantuje, że każde zdanie, w tym również `True`, emituje
--- dokładnie jedną taką strzałkę do zdania `True`:
+-- ... a definicja zdania `True` z kolei gwarantuje, że `True` dostaje taką strzałkę *od* każdego
+-- zdania, w tym również od siebie:
 
 example (jakiekolwiek_zdanie : Prop) : jakiekolwiek_zdanie → True :=
   -- zamiast parametru pojawia się tu symbol `_`, bo w tym dowodzie nie korzystamy z parametru
@@ -205,27 +204,31 @@ example (jakiekolwiek_zdanie : Prop) : jakiekolwiek_zdanie → True :=
 W naszej logice jest zatem nie tylko prawdą, że (to, co oznacza zdanie) `False` istnieje co najwyżej
 tylko z nazwy albo pozornie, ale w dodatku *wszystkie* drogi prowadzą ostatecznie do Prawdy. Żeby tą
 Prawdę "osiągnąć", nie trzeba się jednak ruszać z miejsca, bo Ona zawsze po prostu jest (natychmiast
-dostępna). W dodatku jako coś, co jest zarazem w pewnym sensie najważniejsze i w pewnym sensie
-najmniej interesujące.
+dostępna <wystarczy wypowiedzieć jedno Słowo>). W dodatku jako Coś, co jest zarazem w pewnym sensie
+najważniejsze i w pewnym sensie najmniej interesujące.
 
 Za to niewątpliwie interesujące są *strzałki ze zdania `True`*, czyli *wskazane miejsca*, do których
 można *faktycznie skądś dojść* (w istocie nigdzie się nie ruszając <skądś, bo w przeciwieństwie do
-`False`, zdanie `True` jest *o czymś* w tym znaczeniu, że *ma* dowód, a więc "coś się pod nim
+`False`, zdanie `True` jest *o czymś* w tym znaczeniu, że *ma* dowód, a wobec tego "coś się pod nim
 kryje">). *Te* strzałki / "prawdziwe wskazania" odpowiadają *zdaniom nietrywialnie prawdziwym*,
-czyli *nieatomowym twierdzeniom*, takim jak `p → p`. Żeby zobaczyć, że takie strzałki ze zdania
-`True` odpowiadają dokładnie *twierdzeniom logiki*, wystarczy zdać sobie sprawę, że dowód zdania
-`True` jest jednocześnie ważny i bezużyteczny:
--/
+czyli *twierdzeniom*, takim jak `p → p`. Żeby zobaczyć, że takie strzałki ze zdania `True`
+odpowiadają dokładnie *twierdzeniom logiki*, wystarczy zdać sobie sprawę, że dowód zdania `True`
+jest jednocześnie ważny i bezużyteczny: -/
 
 example (p : Prop) : True → (p → p) := fun _ => (fun hp => hp)
 
 /-
+
+(co ostatecznie nie jest takie dziwne, bo przecież wszystkie najlepsze rzeczy w życiu są nie tylko
+darmowe, ale też bezużyteczne)
+
 Jeżeli jakieś zdanie inne niż `True` (tutaj akurat nasze `p → p`) wynika ze zdania `True`, to dowód
-tego zdania można uzyskać nie korzystając z dowodu zdania `True`. A wobec tego strzałki (faktu
-spełniania w jakikolwiek sposób relacji) dowiedlności wychodzące ze zdania `True` odpowiadają
-dokładnie twierdzeniom logiki. Inaczej mówiąc, formalnie jest tak, że "prawda dowodzi wszystkiego",
-co prawdziwe (patrz ostatni przykład), ale "materialnie" nie dowodzi niczego poza sobą (patrz
-ostatni przykład).
+tego zdania można uzyskać nie korzystając z dowodu zdania `True`, bo w pewnym sensie dowód zdania
+`True` nie służy do niczego poza tym, że *ma być*. A wobec tego strzałki (faktu spełniania w
+jakikolwiek sposób relacji) dowiedlności wychodzące ze zdania `True` odpowiadają dokładnie
+twierdzeniom logiki. Inaczej mówiąc, formalnie jest tak, że "prawda dowodzi wszystkiego", co
+prawdziwe (patrz ostatni przykład), ale "materialnie" nie dowodzi niczego poza sobą (patrz ostatni
+przykład).
 
 Podobnie (a dokładniej dualnie) interesujące są (takie) strzałki *do* typu `False`, ponieważ
 odpowiadają dokładnie zdaniom *dowiedlnie fałszywym*.
@@ -236,13 +239,14 @@ jednej strony *zawarte* w przesłankach, a z drugiej strony, dopóki nie zostan�
 (jak owce przez pasterza?), są w nich zawarte *niejawnie*. Inaczej mówiąc, trzeba, rozważając je
 jako *potencjalny* wniosek, "popatrzeć w ich stronę" z miejsca odpowiadającego przesłankom, żeby je
 (dedukcyjnie) "zobaczyć" (jako prawdziwe). Wtedy zmieniają się z wniosków potencjalnych albo
-implicitnych we wnioski eksplicitne (i stają się kawą na ławie). Z tej perspektywy widać, że w
-naszej logice prawdą są dokładnie te zdania (`p`), które są *widoczne z dwóch stron*, to znaczy
-jednocześnie od strony "obiektywnej", czyli "skądś" ...
+implicitnych we wnioski eksplicitne (i stają się kawą na ławie).
+
+Z tej perspektywy widać, że prawdą w tej logice są dokładnie zdania (`p`) *widoczne z dwóch stron*,
+to znaczy jednocześnie od strony "obiektywnej", czyli jakby "skądś" ...
 
 -- `True → p`,
 
-... jak i od tej (skrajnie) "subiektywnej", to jest "znikąd":
+... jak i od tej (skrajnie) "subiektywnej", czyli jakby "znikąd":
 
 -- `False → p`
 
@@ -251,13 +255,15 @@ jednocześnie od strony "obiektywnej", czyli "skądś" ...
 Możemy chyba nazwać tą drugą stronę subiektywną, bo subiektywność jest "meta" w tym znaczeniu, że
 nie znajduje "się" *w* spostrzeganej przestrzeni jako część jej *zawartości*, tylko jest samym
 spostrzeganiem albo sposobem spostrzegania. W końcu strzałkami z `False` są *jakiekolwiek zdania*, a
-subiektywność *jako taką* można rozumieć jako *ogół arbitralnych zdań*.
+subiektywność *jako taką* można rozumieć jako *ogół arbitralnych zdań*, który istnieje zanim jeszcze
+wprowadzimy ─ odpowiadające abstrakcyjnie rozumianej obiektywności ─ rozróżnienie na zdania w jakimś
+sensie lepsze albo gorsze.
 
 Można więc również powiedzieć, że prawda w tej logice to *ugruntowane złudzenia*.
 -/
 
 ----------------------------------------------------------------------------------------------------
--- CZY TO NA PEWNO "PSYCHOLOGIZOWANIE"?
+-- CZY TO NA PEWNO PSYCHOLOGIZOWANIE?
 
 /-
 Funkcje matematyczne można też rozumieć (znowu w języku naturalnym) jako formalne odpowiedniki
@@ -269,22 +275,22 @@ przyporządkowuje dokładnie jedną liczbę (będącą jej kwadratem), i właśn
 
 Jeżeli potraktujemy funkcje jako sposoby oznaczania, przeciwdziedzina będzie kontekstem, a dziedzina
 będzie najprostszym możliwym językiem, w którym są tylko nazwy własne albo wyrażenia czy struktury
-czy obiekty, które działają jak nazwy własne (bo je tak *traktujemy*). Dlatego funkcje nazywamy w
-matematyce też "mapami" albo "mapowaniami", czy wreszcie "odwzorowaniami". Każda funkcja może być
+czy obiekty, które działają (bo je tak *traktujemy*) jak nazwy własne. Dlatego funkcje nazywamy w
+matematyce też "mapami" albo "mapowaniami" czy wreszcie "odwzorowaniami". Każda funkcja może być
 więc rozumiana jako jednoczesne "nazywanie" lub "wskazywanie" (i może <również> stąd ta strzałka?)
 jakiś "rzeczy", "miejsc", "części", "aspektów" albo "własności" w jakimś "kontekście" albo w jakiejś
-"sytuacji".
+"strukturze" czy wreszcie "sytuacji".
 
 Jeżeli tak, to *czym* jest, istniejąca unikalnie, funkcja ze zbioru *pustego* do (dowolnego) zbioru
 *jednoelementowego*?
 
 --                                         `∅ → {∅}`
 
-Nazywaniem czegoś, będącego *całością* jakiegoś kontekstu, skoro jej przeciwdziedzina to tylko jedno
-jakieś coś? Ale przecież, ponieważ dziedzina tej funkcji jest zbiorem pustym, nie ma tu nawet
-najuboższego możliwego języka. Czy wobec tego nie można powiedzieć, że funkcja ze zbioru pustego do
-singletona jest *niemym, przedjęzykowym oznaczaniem*, czyli *zwracaniem uwagi* na to, co *jest*
-("substancja" <essentia ⟦ὠσῐ́ᾱ⟧>), jako na pewną *jedność* albo *całość*?
+Nazywaniem czegoś, będącego *całością* jakiegoś kontekstu, skoro przeciwdziedzina tej funkcji to
+tylko jedno jakieś coś? Ale przecież, ponieważ dziedzina tej funkcji jest zbiorem pustym, nie ma tu
+nawet najuboższego możliwego języka. Czy wobec tego nie można powiedzieć, że funkcja ze zbioru
+pustego do singletona jest *niemym, przedjęzykowym oznaczaniem*, czyli *zwracaniem uwagi* na to, co
+*jest* ("substancja" <essentia ⟦ὠσῐ́ᾱ⟧>), jako na pewną *jedność* albo *całość*?
 
 (Nawiasem mówiąc, `∅` to standardowe oznaczenie zbioru pustego, a skoro w tak zwanej "czystej"
 teorii mnogości <ZFC> zbiory mogą być *elementami* innych zbiorów, to `{∅}` jest singletonem jak
@@ -292,12 +298,13 @@ każdy inny. Zresztą zbiory są w tej teorii *jedynymi* elementami, bo *wszystk
 ostatecznie ze zbioru pustego.)
 
 I czy *zwracanie uwagi* nie jest najbardziej fundamentalnym *aktem oceny*? Bo zwracać na coś
-u*wagę*, to traktować to coś, choćby na chwilę, jako w jakiś sposób przynajmniej potencjalnie ważne.
-W niechęci czy nienawiści jest zawsze pewien elementarny szacunek, bo jeśli coś budzi w nas niechęć,
-nienawiść, czy wstręt, to musi być tak, że to coś się dla nas *liczy*. Nie da się, przynajmniej w
-pewnym sensie, bardziej negatywnie ocenić czegoś, a zwłaszcza kogoś, niż jako coś nieistotnego.
+u*wagę*, to traktować to coś, choćby tylko na chwilę, jako w jakiś sposób przynajmniej potencjalnie
+ważne. W niechęci czy nienawiści jest zawsze pewien elementarny szacunek, bo jeśli coś budzi w nas
+niechęć, nienawiść, pogardę lub wstręt, to musi być tak, że to coś się dla nas *liczy*. Nie da się,
+przynajmniej w pewnym sensie, ocenić bardziej negatywnie czegoś, a zwłaszcza kogoś, niż jako coś
+nieistotnego.
 
-Albo, jak ujęła to pewna łobuziara: L'attention est la forme la plus rare et la plus pure de la
+Albo, jak to ujęła pewna łobuziara: L'attention est la forme la plus rare et la plus pure de la
 générosité.
 
 (- Do czego to wszystko zmierza?
@@ -315,31 +322,31 @@ Jeżeli rozumiemy uwagę jako (abstrakcyjnie pojęte) *przykładanie do czegoś 
 uwagę na *wszystko* (w danym kontekście) *jako na niepodzielną całość*. Tak jakby ─ swoją Postawą ─
 wypowiadając wobec świata i swojego w nim miejsca niewyrażalne wprost w żadnym zwyczajnym języku
 Wielkie "Tak". I czy nie właśnie o *rozproszenie* uwagi na *nieustannie zmieniającą się całość*
-doświadczenia ─ a *nie* o skupienie się na czymś wyróżnionym kosztem czegoś innego, co akurat jest ─
-chodzi w *uważności* (स्मृति <道>)?
+doświadczenia ─ a *nie* o skupienie się na czymś *wyróżnionym kosztem czegoś innego*, co tu też
+teraz jest ─ chodzi w *uważności* (स्मृति <道>)?
 
 *Nie jesteśmy w stanie* utrzymać uwagi na czymś, co jest dla nas *obojętne*; dlatego wszelkie próby
 wracania do czegoś niezbyt interesującego albo niezbyt ważnego uwagą kończą się zawsze tak samo ─ to
 coś staje się dla nas, przynajmniej na chwilę, *ciekawe*. Zaczynamy to *automatycznie doceniać* i to
 coś staje się dla nas w pewien elementarny sposób "dobre". I dzieje się tak niekoniecznie dlatego,
-że jedno z tych zjawisk (zwracanie na coś uwagi) jest *fizyczną przyczyną* drugiego ("poważania");
-na pewno zaś dzieje się tak dlatego, że w przeciwnym razie nasze zwracanie na to coś uwagi byłoby
-*niespójne*, a więc de facto *nie byłoby zwracaniem uwagi*.
+że jedno z tych zjawisk (tutaj zwracanie na coś uwagi) jest *fizyczną przyczyną* drugiego (tutaj
+"poważania"); na pewno zaś dzieje się tak dlatego, że w przeciwnym razie nasze zwracanie na to coś
+uwagi byłoby *niespójne jako tego rodzaju działanie*, a przez to *nie byłoby zwracaniem uwagi*.
 
 Albo, jak ujął to pewien łobuz: Ainsi je tire de l’absurde trois conséquences, qui sont ma révolte,
 ma liberté et ma passion. Par le seul jeu de la conscience je transforme en règle de vie ce qui
 était une invitation à la mort — et je refuse le suicide. Inaczej mówiąc, `{} → {♥}`.
 
-Zadanie 2: Gdzie w tym wszystkim jest μῦθος, gdzie λόγος, a gdzie ἦθος?
+Zadanie 2 (Χυμός): Gdzie jest w tym wszystkim Μῦθος, gdzie Λόγος, a gdzie Ἦθος?
 
-A teraz z innej (?) beczki. Symbole używane powszechnie przez matematyków są ostatecznie wybierane
+To teraz z innej (?) beczki. Symbole używane powszechnie przez matematyków są ostatecznie wybierane
 intuicyjnie i stają się standardowe przede wszystkim dlatego, że są w jakiś głębszy sposób
 *zrozumiałe* i *naturalne*, a czym niby jest sama strzałka, ...
 
 ---                                              `→`
 
 ... jeśli nie naszą najbardziej abstrakcyjną i kanoniczną reprezentacją *relacji*, *porządku*,
-*oceny*, *celowości*, *siły*, *woli*, *działania* i *ruchu*?
+*skupienia*, *oceny*, *intencji*, *celowości*, *siły*, *woli*, *działania*, *zmiany* i *ruchu*?
 
 "Substancja" odgrywa w filozofii rolę o tyle szczególną, że ma status terminu technicznego, którego
 znaczenie, w przeciwieństwie do słów takich jak "mentalne", "byt" i wielu innych, *nie* wywodzi się
