@@ -166,24 +166,25 @@ teorii typów, a `X` i `Y` to termy takie, że `Y` jest typem. Na przykład,
 "wdudowana" w język teorii typów, to właśnie taki osąd. Dla porównania, ten fragment matematycznej
 prozy ...
 
-"Jeżeli x to liczba, to kwadratem x do nazywamy taką liczbę, że ..."
+"Jeżeli `x` to liczba, to kwadratem `x` nazywamy taką liczbę, że ..."
 
-... można by sformalizować w teorii typów wyprowadzając zgodnie z pewnymi prostymi regułami osąd ...
+... można by sformalizować w (częściowo przeze mnie zmyślonej wersji) teorii typów wyprowadzając
+zgodnie z pewnymi prostymi regułami osąd ...
 
-`[x : Liczba, kwadrat : Liczba → Liczba] ⊢ kwardat x : Liczba`
+`[x : Liczba] ⊢ kwardat x := x * x : Liczba`
 
-... o ile wcześniej zdefiniujemy odpowiednio stałe `Liczba` i `kwadrat` (stałych na ogół nie
-podajemy w kontekście, ponieważ ich "sens" jest ... stały).
+... o ile wcześniej zdefiniujemy odpowiednio stałą `Liczba` (stałych nie podajemy w kontekście,
+ponieważ ich "sens" jest ... stały, a nie kontekstowy).
 
 W tym "kontekstowaniu" chodzi po prostu o to, żeby w osądach nie było żadnych "niejasności", to
-znaczy żadnych symboli o "nieokreślonym statusie" albo "znaczeniu".
+znaczy żadnych symboli o nieokreślonym "statusie" albo "znaczeniu".
 
 Metafora: Można i warto myśleć o kontekście jako o *interfejsie wejściowym* czegoś
 *zmiennopostaciowego*, co może się zmieniać w "reakcji" na "bodźce" o z góry określonych typach, i
 co ze względu na te bodźce przyjmuje zawsze unikalną "postać" (będącą rezultatem tej "reaktywnej
-przemiany"). Bo przecież kontekstowość nie istneje bez reaktywności i reaktywność nie istnieje bez
+przemiany"). Bo przecież kontekstowość nie istnieje bez reaktywności, a reaktywność nie istnieje bez
 kontekstowości. Dlatego kontekst można też rozumieć jako pewnego rodzaju "kategoryczne" połączenie z
-tym, co jakaś "struktura reaktywna" może dostać "z zewnątrz".
+tym, co jakaś "struktura reaktywna" może "dostać z zewnątrz".
 
 Ale tymi szczególami dotyczącymi osądów nie musisz się za bardzo przejmować, ponieważ obsługiwaniem,
 a czasem też pokazywaniem nam fragmentów kontekstu będzie się zajmował Lean.
