@@ -54,7 +54,7 @@ wyzbywszy się wcześniej tej złudnej nadziei,
 
 może mieć jakiś prawdziwy koniec
 
-inny niż śmierć.
+inny niż, ewentualnie, śmierć.
 
 (Borysław Paulewicz, Kraków, 2026)
 
