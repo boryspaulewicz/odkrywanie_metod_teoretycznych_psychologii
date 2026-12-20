@@ -664,8 +664,10 @@ abstrahowaniu / parametryzowaniu / uzmiennianiu / funkcjonalizowaniu / zmiennopo
 interaktywności / reaktywności w osądach dotyczących funkcji o typach zależnych":
 -/
 
--- _O przestawialności głównego dwukropka czyli abstrahowaniu / parametryzowaniu / uzmiennianiu_
--- _/ funkcjonalizowaniu / zmiennopostaciowości / interaktywności / reaktywności_
+-- _O przestawialności głównego dwukropka czyli_
+-- _abstrahowaniu / parametryzowaniu / uzmiennianiu_
+-- _/ funkcjonalizowaniu_
+-- _/ zmiennopostaciowości / interaktywności / reaktywności_
 -- _w osądach dotyczących funkcji o typach zależnych_
 
 example : (typ : Type) → (typ → typ) := (fun (typ : Type) => (fun (term : typ) => term))
