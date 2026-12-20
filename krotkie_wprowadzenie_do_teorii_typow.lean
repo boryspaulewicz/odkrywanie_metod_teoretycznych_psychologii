@@ -47,7 +47,7 @@ To przykład formalizacji za pomocą częściowo przeze mnie wymyślonej (żeby 
 potrzeby tego wstępnego objaśnienia) wersji teorii typów. A teraz co prawda już nie będę zmyślał,
 ale ze względu na pewne cele będę czasami różne rzeczy tak lub inaczej *interpretował*.
 
-Postaraj się zachować spokój.
+Spróbuj zachować spokój i nie tracić głowy (czyli kontekstu).
 
 Będziemy najpierw mówić przede wszystkim o tym, że:
 
