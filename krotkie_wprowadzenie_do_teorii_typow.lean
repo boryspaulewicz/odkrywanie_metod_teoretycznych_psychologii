@@ -580,5 +580,5 @@ Wreszcie, o czym już chyba wspominałem, ta funkcja ma również *funkcyjność
 /  zmiennościowość / abstrakcyjność) *w typie*, co widać po tym, jak wyżej zmienia się typ termyu
 `uid`, kiedy dopisujemy obok niego `Nat`.
 
-Zadanie 4: Nie spiesz się, proszę, bo gdzie się człowiek spieszy, tam się diabel cieszy.
+Zadanie 4: Nie spiesz się, proszę, bo gdzie się człowiek spieszy, tam się diabeł cieszy.
 -/
