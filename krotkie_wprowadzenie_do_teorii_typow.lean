@@ -68,7 +68,7 @@ No to zaczynamy (tak, wiem, że pisze się "tę kartkę" <i coś do pisania ⟦w
 miała⟧>, a raczej "jest napisane się").
 
 Gdy kursor znajduje się na linii jakiegoś kodu, a Lean został poprawnie zainstalowany i zintegrowany
-z edytorem Visual Studio Code, w panelu po prawej będą się pojawiać różne komunikaty. Na przykład,
+z edytorem Visual Studio Code, w panelu po prawej będą się pojawiały różne komunikaty. Na przykład,
 kiedy umieścisz kursor na linii poniżej, ...
 -/
 
