@@ -32,8 +32,8 @@ językowy), że słowo `kwadrat` będzie oznaczało funkcję, którą można sto
 której sposób działania (albo używania <jest jakaś różnica?>) dany jest przez wyrażenie `x * x`.
 
 Stąd dzieli nas tylko krok od takiej pełnej formalizacji tej wypowiedzi, w której wydaje się
-pojawiać najmniejsza możliwa ilość specjalnych symboli, które zresztą i tak musimy przecież
-wprowadzić, żeby odróżnić jednoznacznie role poszczególnych elementów tej wypowiedzi:
+pojawiać możliwie mała ilość specjalnych symboli, które zresztą i tak musimy przecież wprowadzić,
+żeby odróżnić jednoznacznie role poszczególnych fragmentów wyjściowej nieformalnej wypowiedzi:
 
 `[x : Liczba] ⊢ kwadrat x := x * x : Liczba`
 
