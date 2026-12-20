@@ -110,18 +110,19 @@ nazywamy *osądami* (ang. judgment). W zasadzie pełna ogólna postać osądu to
 
 `Γ ⊢ X : Y`
 
-... gdzie `Γ` to *kontekst* zawierający znaczenia zdefiniowanych symboli i aktualne wartości
-widocznych w danym momencie czy miejscu zmiennych, `⊢` oznacza wyprowadzalność (jako poprawnego)
-osądu ze względu na reguły składniowe języka teorii typów, a `X` i `Y` to termy takie, że `Y` jest
-typem. Na przykład, ...
+... gdzie `Γ` to *kontekst* zawierający znaczenia zdefiniowanych symboli i typy widocznych w danym
+momencie czy miejscu tekstu / kodu zmiennych, `⊢` oznacza wyprowadzalność albo konstruowalność (jako
+poprawnego) osądu ze względu na reguły składniowe języka teorii typów, a `X` i `Y` to termy takie,
+że `Y` jest typem. Na przykład,
+...
 
 `[A : Type, B : Type, X : A → B, Y : A] ⊢ X Y : B`
 
 ... gdzie zawartość kontekstu jest zapisana między nawiasami kwadratowymi, a term `Type` to stała
-"wdudowana" w język teorii typów. W tym "kontekstowaniu" chodzi po prostu o to, żeby w osądach nie
-było żadnych "niejasności", to znaczy żadnych symboli o "nieokreślonym statusie" albo "znaczeniu".
-Ale tą pełną postacią osądów nie musisz się przejmować, ponieważ obsługiwaniem, a czasem też
-pokazywaniem nam fragmentów kontekstu będzie się zajmował Lean.
+"wdudowana" w język teorii typów, to właśnie taki osąd. W tym "kontekstowaniu" chodzi po prostu o
+to, żeby w osądach nie było żadnych "niejasności", to znaczy żadnych symboli o "nieokreślonym
+statusie" albo "znaczeniu". Ale tą pełną postacią osądów nie musisz się za bardzo przejmować,
+ponieważ obsługiwaniem, a czasem też pokazywaniem nam fragmentów kontekstu będzie się zajmował Lean.
 
 Uwaga: każdy typ jest również termem! Ale nie każdy term jest typem! Inaczej mówiąc, w języku teorii
 typów są tylko termy i jednocześnie z reguł syntaktycznych albo "logiki" tego języka *wynikają*
