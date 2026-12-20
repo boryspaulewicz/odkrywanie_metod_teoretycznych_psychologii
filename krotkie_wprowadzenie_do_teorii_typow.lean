@@ -50,7 +50,7 @@ z regułami składniowymi języka teorii typów (`⊢`) definicję, zgodnie z kt
 
 To przykład formalizacji za pomocą częściowo przeze mnie wymyślonej (żeby nie komplikować bez
 potrzeby tego wstępnego objaśnienia) wersji teorii typów. A teraz co prawda już nie będę więcej
-zmyślał (chociaż jeszcze przytoczę to jedno zmyślenie), ale ze względu na pewne cele będę czasami
+zmyślał (chociaż jeszcze przytoczę to jedno zmyślenie), za to ze względu na pewne cele będę czasami
 różne rzeczy tak lub inaczej *interpretował*.
 
 Spróbuj zachować spokój i nie tracić głowy (czyli kontekstu).
@@ -77,12 +77,12 @@ A zatem już samemu *zapisaniu* obok siebie funkcji i argumentu akceptowanego pr
 towarzyszy pewne *automatyczne* albo "zachodzące z konieczności" (chociaż tylko w naszych
 równomyślnych głowach) *przekształcenie na poziomie typów* (tutaj z typów `A → B` i `A` "powstaje"
 typ `B`). Tego procesu w matematyce opowiadanej półformalnie zwykle nie widać, bo tam typowanie jest
-najczęściej niejawne, a u nas cała matematyka teoretyczna, łącznie z każdą logiką, będzie wyrażona
-właśnie na poziomie typów. W dodatku ta strzałka będzie u nas dwuznaczna, bo chociaż zawsze będzie
-oznaczała typ funkcji, to czasem będzie też *jednocześnie* oznaczała logiczną implikację. Co znaczy,
-że *logiczne implikacje będą funkcjami*, a ponieważ *matematyka będzie programowaniem*, w niemałym
-stopniu zatrą się różnice między logiką, matematyką i programowaniem, i wszystkich tych trzech
-rzeczy będziemy się mogli uczyć równolegle.
+najczęściej niejawne albo rozsiane w po tekście, a u nas cała matematyka teoretyczna, łącznie z
+każdą logiką, będzie wyrażona właśnie na poziomie typów. W dodatku strzałka będzie u nas dwuznaczna,
+bo chociaż zawsze będzie oznaczała typ funkcji, to czasem będzie też *jednocześnie* oznaczała
+logiczną implikację. Co znaczy, że *implikacje będą funkcjami*, a ponieważ matematyka będzie
+programowaniem, w niemałym stopniu zatrą się różnice między logiką, matematyką i programowaniem, i
+wszystkich tych trzech rzeczy będziemy mogli się uczyć równolegle.
 
 Podałem to w ogromnym i na początku pewnie niezrozumiałym skrócie, a teraz zaczniemy na to potrzeć —
 czy może raczej do tego podchodzić — powtarzając się przy tym, nierzadko meandrując, i robiąc to w
@@ -95,7 +95,7 @@ _Zaleca się sporządzanie odręcznych notatek_
 
 I powtarzanie bez patrzenia i przerabianie tych notatek,
 
-wyzbywszy się wcześniej tej złudnej nadziei,
+pozbywszy się wcześniej złudnej nadziei,
 
 że odkrywanie w ten sposób swojego (nie)rozumienia
 
