@@ -138,12 +138,15 @@ podajemy w kontekście, ponieważ ich "sens" jest ... stały).
 W tym "kontekstowaniu" chodzi po prostu o to, żeby w osądach nie było żadnych "niejasności", to
 znaczy żadnych symboli o "nieokreślonym statusie" albo "znaczeniu".
 
-Metafora: Można też myśleć o kontekście jako o *interfejsie* czegoś *zmiennopostaciowego*, co może
-się zmieniać w "reakcji" na "bodźce" o z góry określonych typach i co ze względu na te bodźce
-przyjmuje zawsze unikalną "postać".
+Metafora: Można i warto myśleć o kontekście jako o *interfejsie wejściowym* czegoś
+*zmiennopostaciowego*, co może się zmieniać w "reakcji" na "bodźce" o z góry określonych typach, i
+co ze względu na te bodźce przyjmuje zawsze unikalną "postać" (będącą rezultatem tej "reaktywnej
+przemiany"). Bo przecież kontekstowość nie istneje bez reaktywności i reaktywność nie istnieje bez
+kontekstowości. Dlatego kontekst można też rozumieć jako pewnego rodzaju "kategoryczne" połączenie z
+tym, co jakaś "struktura reaktywna" może dostać "z zewnątrz".
 
-Ale tą pełną postacią osądów nie musisz się za bardzo przejmować, ponieważ obsługiwaniem, a czasem
-też pokazywaniem nam fragmentów kontekstu będzie się zajmował Lean.
+Ale tymi szczególami dotyczącymi osądów nie musisz się za bardzo przejmować, ponieważ obsługiwaniem,
+a czasem też pokazywaniem nam fragmentów kontekstu będzie się zajmował Lean.
 
 Uwaga: każdy typ jest również termem! Ale nie każdy term jest typem! Inaczej mówiąc, w języku teorii
 typów są tylko termy i jednocześnie z reguł syntaktycznych albo "logiki" tego języka *wynikają*
