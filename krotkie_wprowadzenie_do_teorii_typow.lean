@@ -91,7 +91,7 @@ dodatku z kilku różnych stron.
 A to jest wiersz, który ułożyłem specjalnie dla Ciebie na zachętę, zatytułowany "Zaleca się
 sporządzanie odręcznych notatek":
 
-Zaleca się sporządzanie odręcznych notatek.
+_Zaleca się sporządzanie odręcznych notatek_
 
 I powtarzanie bez patrzenia i przerabianie tych notatek,
 
@@ -663,6 +663,10 @@ To może na koniec wiersz? Ten jest zatytułowany "O przestawialności główneg
 abstrahowaniu / parametryzowaniu / uzmiennianiu / funkcjonalizowaniu / zmiennopostaciowości /
 interaktywności / reaktywności w osądach dotyczących funkcji o typach zależnych":
 -/
+
+-- _O przestawialności głównego dwukropka czyli abstrahowaniu / parametryzowaniu / uzmiennianiu_
+-- _/ funkcjonalizowaniu / zmiennopostaciowości / interaktywności / reaktywności_
+-- _w osądach dotyczących funkcji o typach zależnych_
 
 example : (typ : Type) → (typ → typ) := (fun (typ : Type) => (fun (term : typ) => term))
 
