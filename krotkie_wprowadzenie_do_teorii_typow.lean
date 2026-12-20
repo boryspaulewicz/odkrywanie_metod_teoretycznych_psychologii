@@ -168,8 +168,8 @@ prozy ...
 
 "Jeżeli `x` to liczba, to kwadratem `x` nazywamy taką liczbę, że ..."
 
-... można by sformalizować w (częściowo przeze mnie zmyślonej wersji) teorii typów wyprowadzając
-zgodnie z pewnymi prostymi regułami osąd ...
+... można by sformalizować w (poniżej częściowo przeze mnie zmyślonej wersji) teorii typów
+wyprowadzając zgodnie z pewnymi prostymi regułami osąd ...
 
 `[x : Liczba] ⊢ kwardat x := x * x : Liczba`
 
