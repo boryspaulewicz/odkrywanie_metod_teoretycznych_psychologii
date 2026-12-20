@@ -12,15 +12,15 @@
 Zanim zaczniemy się domyślać, o co właściwie chodzi piszącym artykuły "naukowe" psychologom,
 nauczymy się czytać ze zrozumieniem *ogólnej struktury* w zasadzie dowolne teksty pisane przez
 matematyków, ponieważ jest znacznie łatwiej ustalić, *o czym* matematycy mówią (choć często trudno
-jest zrozumieć *co*). I tak, kiedy na przykład matematyk pisze coś takiego:
+jest zrozumieć *co*). I tak, kiedy na przykład matematyk pisze coś takiego ...
 
 "Niech `x` będzie liczbą rzeczywistą. Wtedy _kwadratem_ `x` nazywamy liczbę rzeczywistą równą
 wynikowi mnożenia liczby `x` przez samą siebie."
 
-Ten fragment można rozumieć jako wypowiedź na temat *sensu* albo *znaczenia* pewnych wyrażeń, ale
-nie trzeba. Można go również rozumieć *syntaktycznie*, jako wypowiedź na temat dopuszczalności i
-klasyfikacji pewnych wypowiedzi, być może ze względu na inne, wcześniejsze wypowiedzi. Sedno wygląda
-tutaj tak:
+... to taki fragment można rozumieć jako wypowiedź na temat *sensu* albo *znaczenia* pewnych
+wyrażeń, ale nie trzeba. Można go również rozumieć *syntaktycznie*, jako wypowiedź na temat
+*dopuszczalności* i *klasyfikacji* (do różnych typów) pewnych wypowiedzi, być może ze względu na
+inne, wcześniejsze wypowiedzi. Sedno wygląda tutaj tak:
 
 Jeżeli padnie zdanie "Niech `x` będzie jakąś liczbą", to w tym samym kontekście można użyć wyrażenia
 "`kwadrat x`", które będzie oznaczało liczbę, co znaczy, że będzie można je w tym kontekście
