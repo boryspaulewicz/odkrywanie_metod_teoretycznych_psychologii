@@ -1,31 +1,35 @@
--- Tak w Leanie piszemy komentarze, które zajmują jedną linię.
+-- Tak w Leanie zapisujemy komentarze, które zajmują jedną linię.
 
 /-
-  A w ten sposób zapisujemy komentarze, które mogą zajmować więcej niż jedną linię. Komentarze są
-  przez Leana ignorowane.
+  A tak zapisujemy komentarze, które mogą zajmować więcej niż jedną linię. Komentarze są przez Leana
+  ignorowane.
 -/
 
 ----------------------------------------------------------------------------------------------------
 -- TERMY, TYPY, OSĄDY, KONTEKST, FUNKCJE, SPRAWDZANIE TYPU, EWALUACJA I DEFINIOWANIE
 
 /-
-Zanim zaczniemy się domyślać, o co właściwie chodzi piszącym artykuły "naukowe" psychologom,
-nauczymy się czytać ze zrozumieniem *ogólnej struktury* w zasadzie dowolne teksty pisane przez
-matematyków, ponieważ jest znacznie łatwiej ustalić, *o czym* matematycy mówią (choć często trudno
-jest zrozumieć *co*). I tak, kiedy na przykład matematyk pisze coś takiego ...
+Zanim zaczniemy się domyślać, o co właściwie chodzi piszącym artykuły "naukowe" *psychologom*,
+nauczymy się czytać ze zrozumieniem *ogólnej struktury* w zasadzie *dowolne* teksty pisane przez
+*matematyków*, ponieważ matematycy piszą zwykle znacznie jaśniej i w ich tekstach widać znacznie
+lepiej strukturę rozumowań, która zresztą jest prawie zasze bardziej złożona niż ta, którą możemy
+znaleźć w typowych publikacjach psychologicznych. Dlatego łatwiej jest ustalić, *o czym* matematycy
+mówią, nawet jeżeli często trudno jest zrozumieć *co*. I tak, kiedy na przykład matematyk pisze coś
+takiego ...
 
 "Niech `x` będzie liczbą rzeczywistą. Wtedy _kwadratem_ `x` nazywamy liczbę rzeczywistą równą
 wynikowi mnożenia liczby `x` przez samą siebie."
 
 ... to taki fragment można rozumieć jako wypowiedź na temat *sensu* albo *znaczenia* pewnych
-wyrażeń, ale nie trzeba. Można go również rozumieć *syntaktycznie*, jako wypowiedź na temat
-*dopuszczalności* i *klasyfikacji* (do różnych typów) pewnych wypowiedzi, być może ze względu na
-inne, wcześniejsze wypowiedzi. Sedno wygląda tutaj tak:
+wyrażeń, czy nawet na temat "natury" pewnych obiektów, ale nie trzeba. Można go również rozumieć
+najpłycej, jak tylko się da, to znaczy *syntaktycznie*, jako wypowiedź na temat *dopuszczalności* i
+*klasyfikacji* (do różnych typów) pewnych wypowiedzi, być może ze względu na inne, wcześniejsze
+wypowiedzi. Sedno wygląda tutaj tak:
 
 Jeżeli padnie zdanie "Niech `x` będzie jakąś liczbą", to w tym samym kontekście można użyć wyrażenia
 "`kwadrat x`", które będzie oznaczało liczbę, co znaczy, że będzie można je w tym kontekście
-zapisywać wszędzie tam, gdzie może się pojawić liczba, a ponadto to wyrażenie zawsze można zamienić
-na wyrażenie "`x * x`"".
+zapisywać wszędzie tam, gdzie może się pojawić jakaś liczba. Wreszcie to wyrażenie zawsze można
+zamienić na wyrażenie "`x * x`"".
 
 Inaczej mówiąc, jeżeli `x` jest zmienną typu liczbowego, to możemy zdecydować (bo to jest wybór
 językowy), że słowo `kwadrat` będzie oznaczało funkcję, którą można stosować do takich `x`-ów, a
@@ -39,13 +43,15 @@ pojawiać możliwie mała ilość specjalnych symboli, które zresztą i tak mus
 
 Możemy to odczytać tak:
 
-W kontekście, w którym `x` jest zmienną typu liczbowego `[x : Liczba] ⊢ ...` (kontektst to tutaj
-lista zmiennych jednoznacznie określonych pod względem ich typu), `kwadrat x` ma oznaczać (`:=`)
-liczbę daną przez wyrażenie `x * x` (`x * x : Liczba`).
+W kontekście, w którym `x` jest zmienną typu liczbowego `[x : Liczba]` (kontektst to tutaj lista
+zmiennych jednoznacznie określonych pod względem ich typu) można wyprowadzić / skonstruować zgodnie
+z regułami składniowymi języka teorii typów (`⊢`) definicję, zgodnie z którą `kwadrat x` ma oznaczać
+(`:=`) liczbę daną przez wyrażenie `x * x` (`x * x : Liczba`).
 
 To przykład formalizacji za pomocą częściowo przeze mnie wymyślonej (żeby nie komplikować bez
-potrzeby tego wstępnego objaśnienia) wersji teorii typów. A teraz co prawda już nie będę zmyślał,
-ale ze względu na pewne cele będę czasami różne rzeczy tak lub inaczej *interpretował*.
+potrzeby tego wstępnego objaśnienia) wersji teorii typów. A teraz co prawda już nie będę zmyślał
+(chociaż jeszcze przytoczę to jedno zmyślenie), ale ze względu na pewne cele będę czasami różne
+rzeczy tak czy inaczej *interpretował*.
 
 Spróbuj zachować spokój i nie tracić głowy (czyli kontekstu).
 
