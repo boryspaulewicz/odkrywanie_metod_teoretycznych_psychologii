@@ -611,4 +611,23 @@ Wreszcie, o czym już chyba wspominałem, ta funkcja ma również *funkcyjność
 `uid`, kiedy dopisujemy obok niego `Nat`.
 
 Zadanie 4: Nie spiesz się, proszę, bo gdzie się człowiek spieszy, tam się diabeł cieszy.
+
+To może na koniec wiersz? Ten jest zatytuowany "O przestawialności głównego dwukropka w osądach
+dotyczących funkcji o typach zależnych":
+-/
+
+example : (typ : Type) → (typ → typ) := (fun (typ : Type) => (fun (term : typ) => term))
+
+example (typ : Type) : typ → typ := (fun (term : typ) => term)
+
+example (typ : Type) (term : typ) : typ := term
+
+/-
+`[typ : Type, term : typ] ⊢ term : typ`
+
+`[typ : Type] ⊢ (fun (term : typ) => term) : typ → typ`
+
+`[] ⊢ (fun (typ : Type) => (fun (term : typ) => term)) : (typ : Type) → (typ → typ)`
+
+(Borysław Paulewicz, Kraków, 2026)
 -/
