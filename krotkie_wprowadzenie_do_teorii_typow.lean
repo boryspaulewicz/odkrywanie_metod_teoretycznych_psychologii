@@ -660,13 +660,13 @@ Wreszcie, o czym już chyba wspominałem, ta funkcja ma również *funkcyjność
 Zadanie 4: Nie spiesz się, proszę, bo gdzie się człowiek spieszy, tam się diabeł cieszy.
 
 To może na koniec wiersz? Ten jest zatytułowany "O przestawialności głównego dwukropka czyli
-abstrahowaniu / parametryzowaniu / uzmiennianiu / funkcjonalizowaniu / zmiennopostaciowości /
+abstrahowaniu / parametryzowaniu / uzmiennianiu / "funkcjonowaniu" / zmiennopostaciowości /
 interaktywności / reaktywności w osądach dotyczących funkcji o typach zależnych":
 -/
 
 -- _O przestawialności głównego dwukropka czyli_
 -- _abstrahowaniu / parametryzowaniu / uzmiennianiu_
--- _/ funkcjonalizowaniu_
+-- _/ "funkcjonowaniu"_
 -- _/ zmiennopostaciowości / interaktywności / reaktywności_
 -- _w osądach dotyczących funkcji o typach zależnych_
 
