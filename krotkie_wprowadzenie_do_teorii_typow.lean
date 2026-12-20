@@ -473,7 +473,12 @@ example : Nat := 3
 example (n : Nat) : Nat := n + 1
 
 -- To zatem taka *definicja bez definiendum*, co można zobaczyć porównując ten przykład z definicją
--- stałej `nast`.
+-- stałej `nast`. A mówiąc jeszcze inaczej, `example` służy dokładnie do sprawdzania poprawności
+-- osądów. Z tej perspektywy to, co jest przed głównym dwukropkiem, jest zawartością kontekstu, a
+-- to, co za nim, to typ "osądzanego" termu: "Leanowe" `example (n : Nat) : Nat := n + 1` to
+-- "teoriotypowe" `[n : Nat] ⊢ n + 1 : Nat`, gdzie w obu przypadkach `Nat` i `+` to wcześniej
+-- zdefiniowane stałe, dlatego nie ma potrzeby ani sensu wymieniać ich w kontekście (czyli
+-- interfejsie istniejącym *tylko* dla *zmiennych zastosowań*).
 
 -- Funkcje `idnat` i `nast` mają ten sam typ (pomijając nazwy parametrów, które nie decydują o
 -- tożsamości funkcji), ale Lean pokazuje te typy inaczej, bo stara się uszanować konwencje zapisu,
