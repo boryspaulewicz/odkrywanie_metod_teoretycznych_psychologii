@@ -264,17 +264,16 @@ Przez pewien czas będziemy rozumieli funkcje tylko jako *wykonywalne procedury 
 "formalne mechanizmy", albo po prostu *przepisy* (jak coś z czegoś zrobić). Najprostszą funkcją,
 która coś robi z termami typu `Nat` (mówimy też, że ta funkcja "jest określona na typie `Nat`"),
 jest funkcja identycznościowa, która akurat (prawie) nic nie robi. W Leanie możemy ją zapisać
-używając słowa kluczowego `fun` (od angielskiego słowa oznaczającego radość) i symbolu
-przekształcania `=>`:
+używając słowa kluczowego `fun` (od angielskiego słowa oznaczającego radość <reagowania ⟦czyli
+bycia⟧>) i symbolu przekształcania `=>`:
 -/
 
 #check fun (n : Nat) => n --> `fun n => n : Nat → Nat`
 
 /-
-Term występujący po symbolu przekształcenia `=>` to *ciało* funkcji. Przypominam, że `X : Y`, gdzie
-`X` i `Y` są termami, czytamy jako: `X` jest (typu) `Y`. A zatem kiedy umieścimy kursor na linii
-powyżej, to Lean mówi nam, że zapisane przez nas wyrażenie jest poprawne, bo przecież Lean podaje
-nam jego typ, jak również mówi, jaki to typ (`Nat → Nat`).
+Term występujący po symbolu przekształcenia `=>` to *ciało* funkcji. Gdy umieścimy kursor na linii
+powyżej, to Lean mówi nam, że zapisane przez nas wyrażenie jest poprawne, ponieważ podaje jego typ
+(`Nat → Nat`).
 
 Lean jednak pokazuje nam tą funkcję inaczej, bo tam, gdzie u nas jest napisane `(n : Nat)`, Lean
 pisze tylko `n`. Dzieje się tak dlatego, że taki zapis jest również jednoznaczny, ale jest krótszy.
