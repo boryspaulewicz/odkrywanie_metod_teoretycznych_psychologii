@@ -6,7 +6,7 @@
 -/
 
 ----------------------------------------------------------------------------------------------------
--- TERMY, TYPY, OSĄDY, FUNKCJE, SPRAWDZANIE TYPU, EWALUACJA I DEFINIOWANIE
+-- TERMY, TYPY, OSĄDY, KONTEKST, FUNKCJE, SPRAWDZANIE TYPU, EWALUACJA I DEFINIOWANIE
 
 /-
 Będziemy najpierw mówić przede wszystkim o tym, że:
@@ -20,11 +20,12 @@ Ponadto, jeżeli `X : A → B`, co czytamy jako "term `X` jest funkcją (bo w ty
 przekształcającą (w jakikolwiek sposób) termy typu `A` w termy typu `B`", i `Y : A` (odczytaj proszę
 sama to zdanie), to `X Y : B`.
 
-To znaczy, że w takiej sytuacji samo *zapisanie obok siebie*, *bez obliczania żadnego wyniku*, termu
-będącego funkcją typu `A → B` i termu typu `A`, które to zapisanie obok siebie nazywamy wtedy
-*aplikacją* (funkcji do *argumentu* tej aplikacji), *jest* termem typu `B`. Podobnie jak sam zapis
-(również będący zapisaniem obok siebie operacji i jej argumentów) `2 + 2`, zanim obliczymy wynik,
-oznacza już liczbę, czyli nią de facto w pewnym (funkcjonalnym!) sensie *jest* .
+To znaczy, że w takiej sytuacji, a mówiąc technicznie w takim *kontekście*, *zapisanie obok siebie*,
+*bez obliczania żadnego wyniku*, termu (będącego funkcją) typu `A → B` i termu typu `A`, które to
+zapisanie obok siebie nazywamy wtedy *aplikacją* (funkcji do *argumentu* tej aplikacji), *jest*
+termem typu `B`. Podobnie jak sam zapis (również będący zapisaniem obok siebie operacji i jej
+argumentów) `2 + 2`, jeszcze zanim obliczymy wynik, *oznacza* już liczbę, czyli nią de facto w
+pewnym (funkcjonalnym!) sensie *jest* .
 
 A zatem już samemu *zapisaniu* obok siebie funkcji i argumentu akceptowanego przez nią typu
 towarzyszy pewne *automatyczne* albo "zachodzące z konieczności" (chociaż tylko w naszych
@@ -32,13 +33,13 @@ równomyślnych głowach) *przekształcenie na poziomie typów* (tutaj z typów 
 typ `B`). Tego procesu w matematyce opowiadanej półformalnie zwykle nie widać, bo tam typowanie jest
 najczęściej niejawne, a u nas cała matematyka teoretyczna, łącznie z każdą logiką, będzie wyrażona
 właśnie na poziomie typów. W dodatku ta strzałka będzie u nas dwuznaczna, bo chociaż zawsze będzie
-oznaczała typ funkcji, to czasem będzie też *jednocześnie* oznaczała logiczne implikacje. Co znaczy,
-że implikacje będą u nas funkcjami, a ponieważ matematyka będzie u nas programowaniem, w niemałym
+oznaczała typ funkcji, to czasem będzie też *jednocześnie* oznaczała logiczną implikację. Co znaczy,
+że *logiczne implikacje będą funkcjami*, a ponieważ *matematyka będzie programowaniem*, w niemałym
 stopniu zatrą się różnice między logiką, matematyką i programowaniem, i wszystkich tych trzech
 rzeczy będziemy się mogli uczyć równolegle.
 
 Podałem to w ogromnym i na początku pewnie niezrozumiałym skrócie, a teraz zaczniemy na to potrzeć —
-czy może raczej do tego podchodzić — powtarzając się przy tym, nierzadko, meandrując, i robiąc to w
+czy może raczej do tego podchodzić — powtarzając się przy tym, nierzadko meandrując, i robiąc to w
 dodatku z kilku różnych stron.
 
 A to jest wiersz, który ułożyłem specjalnie dla Ciebie na zachętę, zatytułowany "Zaleca się
@@ -60,7 +61,10 @@ inny niż, ewentualnie, śmierć.
 
 Żeby Ci tylko nie przyszło do głowy, że w powtarzaniu chodzi o *przekonanie się, że coś umiesz*, bo
 wtedy będziesz tego *unikać* i *niczego* szczególnie wartościowego się nie nauczysz! W notowaniu i
-samodzielnym powtarzaniu chodzi przede wszystkim o *odkrywanie*, czego się dobrze *nie* rozumie.
+samodzielnym powtarzaniu chodzi przede wszystkim o *odkrywanie*, czego się dobrze *nie* rozumie. Bo:
+
+*Zawsze i we wszystkim jest coś, czego się jeszcze nie rozumie*.
+
 Charakteru czy stopnia *nie*rozumienia czegoś *nie da się zobaczyć*, jeśli się nie podejmuje prób
 *mówienia o tym* (a jeszcze lepiej pisania <najlepiej całymi zdaniami>).
 
@@ -86,8 +90,8 @@ Lean jest językiem *zawierającym w sobie* język *teorii typów* (zależnych).
 narzędziem służącym do posługiwania się teorią typów. Będziemy przede wszystkim pisać w tym drugim
 języku tak zwane *termy*. Term to każde *poprawne składniowo* wyrażenie w języku teorii typów. Każdy
 term ma unikalny *typ* i, co ciekawe, z punktu widzenia matematyki teoretycznej w pewnym sensie
-najważniejsze rzeczy dzieją się w tej teorii właśnie na poziomie typów. *Unikalny* znaczy w
-matematyce *dokładnie jeden* (danego rodzaju).
+najważniejsze rzeczy dzieją się w tej teorii właśnie na poziomie typów. (*Unikalny* znaczy w
+matematyce *dokładnie jeden* <danego rodzaju>).
 
 Zadanie 0: Byłoby dobrze, gdybyś już teraz spróbowała choć raz powtórzyć to, co jest napisane w tym
 ostatnim akapicie, nie zaglądając do niego. Przykłady termów i typów i wyjaśnienia, jak to wszystko
@@ -110,19 +114,36 @@ nazywamy *osądami* (ang. judgment). W zasadzie pełna ogólna postać osądu to
 
 `Γ ⊢ X : Y`
 
-... gdzie `Γ` to *kontekst* zawierający znaczenia zdefiniowanych symboli i typy widocznych w danym
-momencie czy miejscu tekstu / kodu zmiennych, `⊢` oznacza wyprowadzalność albo konstruowalność (jako
-poprawnego) osądu ze względu na reguły składniowe języka teorii typów, a `X` i `Y` to termy takie,
-że `Y` jest typem. Na przykład,
+... gdzie `Γ` to *kontekst* zawierający opcjonalnie znaczenia zdefiniowanych symboli i zawsze
+zawierający typy widocznych w danym momencie czy miejscu tekstu / kodu zmiennych, `⊢` oznacza
+wyprowadzalność albo konstruowalność (jako poprawnego) osądu ze względu na reguły składniowe języka
+teorii typów, a `X` i `Y` to termy takie, że `Y` jest typem. Na przykład,
 ...
 
 `[A : Type, B : Type, X : A → B, Y : A] ⊢ X Y : B`
 
 ... gdzie zawartość kontekstu jest zapisana między nawiasami kwadratowymi, a term `Type` to stała
-"wdudowana" w język teorii typów, to właśnie taki osąd. W tym "kontekstowaniu" chodzi po prostu o
-to, żeby w osądach nie było żadnych "niejasności", to znaczy żadnych symboli o "nieokreślonym
-statusie" albo "znaczeniu". Ale tą pełną postacią osądów nie musisz się za bardzo przejmować,
-ponieważ obsługiwaniem, a czasem też pokazywaniem nam fragmentów kontekstu będzie się zajmował Lean.
+"wdudowana" w język teorii typów, to właśnie taki osąd. Dla porównania, ten fragment matematycznej
+prozy ...
+
+"Jeżeli x to liczba, to kwadratem x do nazywamy taką liczbę, że ..."
+
+... można by sformalizować w teorii typów wyprowadzając zgodnie z pewnymi prostymi regułami osąd ...
+
+`[x : Liczba, kwadrat : Liczba → Liczba] ⊢ kwardat x : Liczba`
+
+... o ile wcześniej zdefiniujemy odpowiednio stałe `Liczba` i `kwadrat` (stałych na ogół nie
+podajemy w kontekście, ponieważ ich "sens" jest ... stały).
+
+W tym "kontekstowaniu" chodzi po prostu o to, żeby w osądach nie było żadnych "niejasności", to
+znaczy żadnych symboli o "nieokreślonym statusie" albo "znaczeniu".
+
+Metafora: Można też myśleć o kontekście jako o *interfejsie* czegoś *zmiennopostaciowego*, co może
+się zmieniać w "reakcji" na "bodźce" o z góry określonych typach i co ze względu na te bodźce
+przyjmuje zawsze unikalną "postać".
+
+Ale tą pełną postacią osądów nie musisz się za bardzo przejmować, ponieważ obsługiwaniem, a czasem
+też pokazywaniem nam fragmentów kontekstu będzie się zajmował Lean.
 
 Uwaga: każdy typ jest również termem! Ale nie każdy term jest typem! Inaczej mówiąc, w języku teorii
 typów są tylko termy i jednocześnie z reguł syntaktycznych albo "logiki" tego języka *wynikają*
@@ -150,9 +171,9 @@ teorii typów.
 
 Typy są trochę jak zbiory i trochę jak pojęcia albo kategorie albo rodzaje, ale nie całkiem, bo
 relacja bycia typem *nie* jest w Leanie przechodnia. Na przykład, ludzie są ssakami, więc jeśli coś
-jest człowiekiem, to jest również ssakiem, ale chociaż `Nat : Type` i `Type : Type 1`, to jednak
-`Nat` *nie* ma typu `Type 1`. Bo typ każdego termu, jak już wspominałem, jest unikalny. Między
-innymi ten brak przechodniości odróżnia typy od abstrakcyjnych pojęć.
+jest człowiekiem (jest typu ludź), to jest również ssakiem, ale choć `Nat : Type` i `Type : Type 1`,
+to jednak `Nat` *nie* ma typu `Type 1`. Bo typ każdego termu, jak już wspominałem, jest unikalny.
+Między innymi ten brak przechodniości odróżnia typy od abstrakcyjnych pojęć.
 
 Metafora: Jeżeli chcesz, możesz o typowaniu myśleć jako o czymś w rodzaju "etykietowania". Każdy
 produkt w sklepie (term) ma unikalną etykietę (typ), i każda etykieta też jest pewnego rodzaju
@@ -177,7 +198,7 @@ dlatego, że ważnych i niewykluczających się punktów widzenia czy perspektyw
 brakuje. Szczególnie zaś będzie nas interesowało to, kiedy i w jakim sensie tego rodzaju "rzeczy"
 możemy *poprawnie* czy może raczej *zasadnie wybierać*.
 
-Być może zadałaś już sobie pytanie: dlaczego mielibyśmy się uczyć logik, programowania i podstaw
+Być może zadałaś już sobie pytanie dlaczego mielibyśmy się uczyć logik, programowania i podstaw
 matematyki na kursie dotyczącym metod teoretycznych w *psychologii*?
 
 *Logik* ponieważ, o czym zdążyliśmy się już przekonać, to będą nasze formalne narzędzia służące do
@@ -193,20 +214,21 @@ mieć jakieś pojęcie o programowaniu. Poza tym na przykład terapia to przecie
 przeprogramowywaniu się. Zresztą typowe psychologiczne badanie "naukowe" polega na (konsensualnym)
 programowaniu osób badanych za pomocą instrukcji.
 
-A *podstaw matematyki* będziemy się uczyć dlatego, że niektóre z bardziej dopracowanych teorii
-psychologicznych mają nieprzypadkowo postać przynajmniej częściowo formalną. Byłoby przy tym
-wspaniale, gdybyśmy nabrali pewnej orientacji w tym, na czym może polegać *matematyzacja teorii* (to
-wcale nie musi być i zwykle nie jest ani formalizacja rozumowań, ani tworzenie modeli w postaci
-procedur symulacji). Do tego trzeba jednak zacząć się oswajać z rozmaitymi ważnymi rodzajami
-struktur matematycznych, czyli z szeroko stosowalnymi, ale niezbyt naturalnymi w obsłudze i bardzo
-abstrakcyjnymi *pojęciami formalnymi*, takimi jak zbiór, funkcja, relacja, porządek, monoid, czy
-kategoria.
+A *podstaw matematyki* będziemy się uczyć dlatego, że niektóre z bardziej dopracowanych i relatywnie
+dobrze uzasadnionych teorii psychologicznych mają nieprzypadkowo postać przynajmniej częściowo
+formalną. Byłoby przy tym wspaniale, gdybyśmy nabrali pewnej orientacji w tym, na czym może polegać
+*matematyzacja teorii* (to wcale nie musi być i zwykle nie jest ani formalizacja rozumowań, ani
+tworzenie modeli w postaci procedur symulacji). Do tego trzeba jednak zacząć się oswajać z
+rozmaitymi ważnymi rodzajami struktur matematycznych, czyli z szeroko stosowalnymi, ale niezbyt
+naturalnymi w obsłudze i bardzo abstrakcyjnymi *pojęciami formalnymi*, takimi jak zbiór, funkcja,
+relacja, porządek, monoid, czy kategoria.
 
 To może mała powtórka? Term to wyrażenie poprawne w języku teorii typów (zawartym w Leanie).
 Poprawność wyrażenia, czyli jego "termowatość", poznajemy po tym, że (zgodnie z regułami
 składniowymi języka teorii typów) to wyrażenie ma jakiś typ, czyli, że jest typowalne (powtarzam się
 tak, żeby Ci było łatwiej). Każdy typ jest termem, a fakt, że term (dany przez wyrażenie)`X` jest
-typu (danego przez wyrażenie) `Y`, zapisujemy w postaci osądu (czyli "stwierdzenia, że") `X : Y`.
+typu (danego przez wyrażenie) `Y`, zapisujemy w postaci osądu (czyli "stwierdzenia, że" <w danym
+kontekście, określającym typy wszystkich zmiennych występujących w wyrażeniach `X` i `Y`>) `X : Y`.
 
 Wszystko, co będzie dla nas robił Lean, będzie polegało na:
 
@@ -217,7 +239,7 @@ Wszystko, co będzie dla nas robił Lean, będzie polegało na:
 - *typowaniu*, czyli na ustalaniu typów wyrażeń typowalnych albo na ustalaniu faktu, że jakieś
   wyrażenia nie są typowalne, czyli są błędne, czyli, że nie są termami,
 
-- i uwzględnianiu naszych *wyborów językowych*, czyli definicji.
+- i uwzględnianiu naszych *wyborów językowych* czyli definicji.
 
 Na przykład, to wyrażenie jest błędne, a wobec tego nie jest termem, bo nie ma typu, ponieważ Lean
 nie wie, jak ma zastosować dodawanie do liczby `2` i *fragmentu tekstu*, którym jest term (określony
