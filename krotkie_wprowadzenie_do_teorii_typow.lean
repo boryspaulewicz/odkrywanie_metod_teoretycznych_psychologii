@@ -9,12 +9,51 @@
 -- TERMY, TYPY, OSĄDY, KONTEKST, FUNKCJE, SPRAWDZANIE TYPU, EWALUACJA I DEFINIOWANIE
 
 /-
+Zanim zaczniemy się domyślać, o co właściwie chodzi piszącym artykuły "naukowe" psychologom,
+nauczymy się czytać ze zrozumieniem *ogólnej struktury* w zasadzie dowolne teksty pisane przez
+matematyków, ponieważ jest znacznie łatwiej ustalić, *o czym* matematycy mówią (choć często trudno
+jest zrozumieć *co*). I tak, kiedy na przykład matematyk pisze coś takiego:
+
+"Niech `x` będzie liczbą rzeczywistą. Wtedy _kwadratem_ `x` nazywamy liczbę rzeczywistą równą
+wynikowi mnożenia liczby `x` przez samą siebie."
+
+Ten fragment można rozumieć jako wypowiedź na temat *sensu* albo *znaczenia* pewnych wyrażeń, ale
+nie trzeba. Można go również rozumieć *syntaktycznie*, jako wypowiedź na temat dopuszczalności i
+klasyfikacji pewnych wypowiedzi, być może ze względu na inne, wcześniejsze wypowiedzi. Sedno wygląda
+tutaj tak:
+
+Jeżeli padnie zdanie "Niech `x` będzie jakąś liczbą", to w tym samym kontekście można użyć wyrażenia
+"`kwadrat x`", które będzie oznaczało liczbę, co znaczy, że będzie można je w tym kontekście
+zapisywać wszędzie tam, gdzie może się pojawić liczba, a ponadto to wyrażenie zawsze można zamienić
+na wyrażenie "`x * x`"".
+
+Inaczej mówiąc, jeżeli `x` jest zmienną typu liczbowego, to możemy zdecydować (bo to jest wybór
+językowy), że słowo `kwadrat` będzie oznaczało funkcję, którą można stosować do takich `x`-ów,
+uzyskując w ten sposób liczbę określoną przez wyrażenie `x * x`.
+
+Stąd dzieli nas tylko krok od takiej pełnej formalizacji tej wypowiedzi, w której wydaje się
+pojawiać najmniejsza możliwa ilość specjalnych symboli, które zresztą i tak musimy przecież
+wprowadzić, żeby odróżnić jednoznacznie role poszczególnych elementów tej wypowiedzi:
+
+`[x : Liczba] ⊢ kwadrat x := x * x : Liczba`
+
+Możemy to odczytać tak:
+
+W kontekście, w którym `x` jest zmienną typu liczbowego `[x : Liczba] ⊢ ...` (kontektst to tutaj
+lista zmiennych jednoznacznie określonych pod względem ich typu), `kwadrat x` ma oznaczać (`:=`)
+liczbę daną przez wyrażenie `x * x` (`x * x : Liczba`).
+
+To przykład formalizacji za pomocą częściowo przeze mnie wymyślonej (żeby nie komplikować bez
+potrzeby tego wstępnego objaśnienia) wersji teorii typów. A teraz co prawda już nie będę zmyślał,
+ale ze względu na pewne, również dosyć odległe cele, będę czasami różne rzeczy rozmaicie
+interpretował.
+
 Będziemy najpierw mówić przede wszystkim o tym, że:
 
 `X : Y`
 
 czytamy jako *zdanie*, nazywane *osądem* (o typowaniu): "term `X` ma typ `Y`". Ale czytamy to w ten
-sposób tylko jeśli `X` i `Y` są jakimiś, być może złożonymi, *termami* języka teorii typów.
+sposób tylko jeżeli `X` i `Y` są jakimiś, być może złożonymi, *termami* języka teorii typów.
 
 Ponadto, jeżeli `X : A → B`, co czytamy jako "term `X` jest funkcją (bo w typie jest strzałka)
 przekształcającą (w jakikolwiek sposób) termy typu `A` w termy typu `B`", i `Y : A` (odczytaj proszę
