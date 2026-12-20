@@ -49,9 +49,9 @@ z regułami składniowymi języka teorii typów (`⊢`) definicję, zgodnie z kt
 (`:=`) liczbę daną przez wyrażenie `x * x` (`x * x : Liczba`).
 
 To przykład formalizacji za pomocą częściowo przeze mnie wymyślonej (żeby nie komplikować bez
-potrzeby tego wstępnego objaśnienia) wersji teorii typów. A teraz co prawda już nie będę zmyślał
-(chociaż jeszcze przytoczę to jedno zmyślenie), ale ze względu na pewne cele będę czasami różne
-rzeczy tak czy inaczej *interpretował*.
+potrzeby tego wstępnego objaśnienia) wersji teorii typów. A teraz co prawda już nie będę więcej
+zmyślał (chociaż jeszcze przytoczę to jedno zmyślenie), ale ze względu na pewne cele będę czasami
+różne rzeczy tak lub inaczej *interpretował*.
 
 Spróbuj zachować spokój i nie tracić głowy (czyli kontekstu).
 
