@@ -28,8 +28,8 @@ zapisywać wszędzie tam, gdzie może się pojawić liczba, a ponadto to wyraże
 na wyrażenie "`x * x`"".
 
 Inaczej mówiąc, jeżeli `x` jest zmienną typu liczbowego, to możemy zdecydować (bo to jest wybór
-językowy), że słowo `kwadrat` będzie oznaczało funkcję, którą można stosować do takich `x`-ów,
-uzyskując w ten sposób liczbę określoną przez wyrażenie `x * x`.
+językowy), że słowo `kwadrat` będzie oznaczało funkcję, którą można stosować do takich `x`-ów, a
+której sposób działania (albo używania <jest jakaś różnica?>) dany jest przez wyrażenie `x * x`.
 
 Stąd dzieli nas tylko krok od takiej pełnej formalizacji tej wypowiedzi, w której wydaje się
 pojawiać najmniejsza możliwa ilość specjalnych symboli, które zresztą i tak musimy przecież
