@@ -613,8 +613,8 @@ Wreszcie, o czym już chyba wspominałem, ta funkcja ma również *funkcyjność
 Zadanie 4: Nie spiesz się, proszę, bo gdzie się człowiek spieszy, tam się diabeł cieszy.
 
 To może na koniec wiersz? Ten jest zatytuowany "O przestawialności głównego dwukropka, czyli
-abstrakcyjności / parametryczności / zmiennopostaciowości / interaktywności / reaktywności, w
-osądach dotyczących funkcji o typach zależnych":
+abstrahowaniu / parametryzowaniu / uzmiennianiu / funkcjonalizowaniu / zmiennopostaciowości /
+interaktywności / reaktywności, w osądach dotyczących funkcji o typach zależnych":
 -/
 
 example : (typ : Type) → (typ → typ) := (fun (typ : Type) => (fun (term : typ) => term))
