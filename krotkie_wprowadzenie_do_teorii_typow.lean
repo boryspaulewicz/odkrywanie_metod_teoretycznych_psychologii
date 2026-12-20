@@ -103,7 +103,7 @@ inny niż, ewentualnie, śmierć.
 wtedy będziesz tego *unikać* i *niczego* szczególnie wartościowego się nie nauczysz! W notowaniu i
 samodzielnym powtarzaniu chodzi przede wszystkim o *odkrywanie*, czego się dobrze *nie* rozumie. Bo:
 
-*Zawsze i we wszystkim jest coś, czego się jeszcze nie rozumie*.
+*Zawsze we wszystkim jest coś, czego się jeszcze nie rozumie*.
 
 Charakteru czy stopnia *nie*rozumienia czegoś *nie da się zobaczyć*, jeśli się nie podejmuje prób
 *mówienia o tym* (a jeszcze lepiej pisania <najlepiej całymi zdaniami>).
