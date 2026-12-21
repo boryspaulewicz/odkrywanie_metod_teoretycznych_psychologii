@@ -44,9 +44,9 @@ pojawiać możliwie mała ilość specjalnych symboli, które zresztą i tak mus
 Możemy to odczytać tak:
 
 W kontekście, w którym `x` jest zmienną typu liczbowego `[x : Liczba]` (kontektst to tutaj lista
-zmiennych jednoznacznie określonych pod względem ich typu) można wyprowadzić / skonstruować zgodnie
-z regułami składniowymi języka teorii typów (`⊢`) definicję, zgodnie z którą `kwadrat x` ma oznaczać
-(`:=`) liczbę daną przez wyrażenie `x * x` (`x * x : Liczba`).
+zmiennych o unikalnych nazwach i jednoznacznie określonych typach) można wyprowadzić / skonstruować
+zgodnie z regułami składniowymi języka teorii typów (`⊢`) definicję, zgodnie z którą `kwadrat x` ma
+oznaczać (`:=`) liczbę daną przez wyrażenie `x * x` (`x * x : Liczba`).
 
 To przykład formalizacji za pomocą częściowo przeze mnie wymyślonej (żeby nie komplikować bez
 potrzeby tego wstępnego objaśnienia) wersji teorii typów. A teraz co prawda już nie będę więcej
