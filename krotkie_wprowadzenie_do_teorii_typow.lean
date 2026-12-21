@@ -114,6 +114,9 @@ samodzielnym powtarzaniu chodzi przede wszystkim o *odkrywanie*, czego się dobr
 Charakteru czy stopnia *nie*rozumienia czegoś *nie da się zobaczyć*, jeśli się nie podejmuje prób
 *mówienia o tym* (a jeszcze lepiej pisania <najlepiej całymi zdaniami>).
 
+(Nawiasem mówiąc, niedwano trafiłem na ten urokliwy i pożyteczny klip, dotyczący znaczenia
+zapamiętywania w erze internetu: https://youtu.be/mOIO_pmKdmU?si=H7qTIBk4R3GECXey.)
+
 No to zaczynamy (tak, wiem, że pisze się "tę kartkę" <i coś do pisania ⟦w sensie, żebyś może już
 miała⟧>, a raczej "jest napisane się").
 
