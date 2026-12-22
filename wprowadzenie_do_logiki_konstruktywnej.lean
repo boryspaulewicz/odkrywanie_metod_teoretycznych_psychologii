@@ -33,8 +33,7 @@ symbolu funkcji / implikacji `→`, rozumianego w tym kontekście jako spójnik 
 przekształcający uporządkowane pary zdań (takie jak wcześniej para `p` i `q`) w zdania-implikacje
 (takie jak `p → q`).
 
-Zapowiedź: Czy widzisz związek reguły 2, dotyczącej użycia implikacji, ze znaną Ci już *aplikacją
-funkcji*?:
+Zapowiedź: Czy widzisz związek reguły 2, dotyczącej użycia implikacji, z *aplikacją funkcji*?:
 
 Jeżeli `X : A → B` i `Y : A`, to `X Y : B`.
 
