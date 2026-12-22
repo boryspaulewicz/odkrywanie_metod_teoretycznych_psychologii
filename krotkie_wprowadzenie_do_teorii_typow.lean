@@ -568,10 +568,10 @@ na *parametryzowaniu wyrażen*, polega *robienie* (z czegoś) *funkcji* (czegoś
 
 `[typ : Type] ⊢ (fun (term : typ) => term) : typ → typ`
 
-Czy widzisz, jak zmienna "przeszła" z kontekstu "na prawo" jako "funkcyjny interfejs wokół" termu,
-który był wcześniej po prawej? Na tym polega abstrahowanie / parametryzowanie / uzmiennianie termów.
-I z konieczności zmienił się też typ typowanego w ramach osądu termu. Zozstała nam do zrobienia
-ostatnia abstrakcja:
+Czy widzisz, jak zmienna "przeszła" z kontekstu "na prawo" jako "interfejs wejściowy" termu
+parametrycznego, który to term był wcześniej po prawej? Na tym polega abstrahowanie /
+parametryzowanie / uzmiennianie termów. I z konieczności zmienił się też typ typowanego w ramach
+osądu termu. Zozstała nam do zrobienia ostatnia abstrakcja:
 
 `[] ⊢ (fun (typ : Type) => (fun (term : typ) => term)) : (typ : Type) → (typ → typ)`
 
@@ -596,7 +596,7 @@ def uid'' (typ : Type) (term : typ) := term
 `term` musi mieć typ `typ` (ha ha). Ale w tym momencie jest ważne, żeby wszystko było widać, tak jak
 to ma miejsce w przypadku zapisu definicji `uid`.
 
-Zadanie 3: Przepisz *na kartce* definicję stalej `uid`. Następnie *dorysuj* przewody w taki sposób,
+Zadanie 3: Przepisz *na kartce* definicję stałej `uid`. Następnie *dorysuj* przewody w taki sposób,
 że każde pierwsze wystąpienie każdej zmiennej będzie połączone z każdym późniejszym wystąpieniem tej
 samej zmiennej osobnym przewodem. Ale uwaga, te połączenia nie mogą przechodzić przez symbol
 definiowania `:=`. To znaczy, że masz dorysować dwie grupy połączeń — te w specyfikacji typu (bo tam
@@ -616,7 +616,7 @@ Funkcja `uid` to *uogólniona* identyczność, ponieważ ta identyczność dzia�
 Jak widać, funkcja `uid` *działa jak* funkcja *dwu*argumentowa, której pierwszym argumentem musi być
 term oznaczający typ, a drugim musi być term typu będącego pierwszym argumentem.
 
-Ten fakt, że *typ drugiego argumentu zależy od wartości pierwszego* sprawia, że funkcja `uid` ma
+Ten fakt, że *typ drugiego argumentu zależy od wartości pierwszego*, sprawia, że funkcja `uid` ma
 *typ zależny*. To właśnie dzięki obecności typów zależnych można w teorii typów formalizować w
 sposób względnie naturalny *całą matematykę*, a więc też *wszystko, co da się zmatematyzować*, a
 więc też w pewnym sensie *wszystko, co da się powiedzieć i pomyśleć jasno*.
@@ -655,10 +655,10 @@ Zwróć proszę uwagę, że aplikacja `uid` do *jednego* argumentu `Nat` jest r�
 oznacza, że ta funkcja jest *jednocześnie* dwuargumentowa i jednoargumentowa. Jeżeli podamy jej
 tylko jeden argument, to zwraca funkcję jednoargumentową dopasowaną do tego argumentu; jeżeli podamy
 jej dwa, to ta powstająca z pierwszego argumentu funkcja będzie "się stosowała" do drugiego
-argumentu. Tak działa *currying* inaczej *rozwijanie funkcji*.
+argumentu. Tak działa *currying*, po polsku nazywany *rozwijaniem funkcji*.
 
 Wreszcie, o czym już chyba wspominałem, ta funkcja ma również *funkcyjność* (inaczej parametryczność
-/  zmiennościowość / abstrakcyjność) *w typie*, co widać po tym, jak wyżej zmienia się typ termyu
+/  zmiennościowość / abstrakcyjność) *w typie*, co widać po tym, jak wyżej zmienia się typ termu
 `uid`, kiedy dopisujemy obok niego `Nat`.
 
 Zadanie 4: Nie spiesz się, proszę, bo gdzie się człowiek spieszy, tam się diabeł cieszy.
