@@ -77,12 +77,12 @@ A zatem już samemu *zapisaniu* obok siebie funkcji i argumentu akceptowanego pr
 towarzyszy pewne *automatyczne* albo "zachodzące z konieczności" (chociaż tylko w naszych
 równomyślnych głowach) *przekształcenie na poziomie typów* (tutaj z typów `A → B` i `A` "powstaje"
 typ `B`). Tego procesu w matematyce opowiadanej półformalnie zwykle nie widać, bo tam typowanie jest
-najczęściej niejawne albo rozsiane w po tekście, a u nas cała matematyka teoretyczna, łącznie z
-każdą logiką, będzie wyrażona właśnie na poziomie typów. W dodatku strzałka będzie u nas dwuznaczna,
-bo chociaż zawsze będzie oznaczała typ funkcji, to czasem będzie też *jednocześnie* oznaczała
-logiczną implikację. Co znaczy, że *implikacje będą funkcjami*, a ponieważ matematyka będzie
-programowaniem, w niemałym stopniu zatrą się różnice między logiką, matematyką i programowaniem, i
-wszystkich tych trzech rzeczy będziemy mogli się uczyć równolegle.
+najczęściej niejawne albo rozsiane po tekście, a u nas cała matematyka teoretyczna, łącznie z każdą
+logiką, będzie wyrażona właśnie na poziomie typów. W dodatku strzałka będzie u nas dwuznaczna, bo
+chociaż zawsze będzie oznaczała typ funkcji, to czasem będzie też *jednocześnie* oznaczała logiczną
+implikację. Co znaczy, że *implikacje będą funkcjami*, a ponieważ matematyka będzie programowaniem,
+w niemałym stopniu zatrą się różnice między logiką, matematyką i programowaniem, i wszystkich tych
+trzech rzeczy będziemy mogli się uczyć równolegle.
 
 Podałem to w ogromnym i na początku pewnie niezrozumiałym skrócie, a teraz zaczniemy na to potrzeć —
 czy może raczej do tego podchodzić — powtarzając się przy tym, nierzadko meandrując, i robiąc to w
