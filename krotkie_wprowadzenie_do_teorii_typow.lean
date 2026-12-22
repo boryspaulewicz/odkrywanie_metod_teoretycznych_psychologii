@@ -257,7 +257,7 @@ matematyki na kursie dotyczącym metod teoretycznych w *psychologii*?
 *Logik* ponieważ, o czym zdążyliśmy się już przekonać, to będą nasze formalne narzędzia służące do
 formalizacji rozumowań, co niewątpliwie jest jednym ze sposobów uprawiania analizy
 (meta)teoretycznej. Ale w *psychologii stosowanej* logiki (liczba mnoga!) też są ważne. Na przykład,
-jakieś rodzaje logik odgrywają ważną rolę w procesie terapii, bo terapeci często próbują ułatwić
+jakieś rodzaje logik odgrywają ważną rolę w procesie terapii, bo terapeuci często próbują ułatwić
 swoim pacjentom odkrywanie *niespójności* w swoich zachowaniach i przekonaniach, a poprawność w
 logikach oznacza właśnie między innymi (w każdej logice trochę inaczej rozumianą) spójność.
 
