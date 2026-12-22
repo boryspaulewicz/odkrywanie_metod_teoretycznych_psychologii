@@ -397,7 +397,7 @@ Powtórzę to jeszcze raz, bo to jest ważne:
 
 *Zmienne są arbitralnie nazwanymi kolekcjami miejsc w kodzie i służą do korzystania z podstawiania*.
 
-Napisałem, że zmienne są *kolekcjami* miejsc ("do wypełnienia" przez odpowiednie wartości), ponieważ
+Napisałem, że zmienne są *kolekcjami* miejsc ("do wypełnienia" odpowiednimi wartościami), ponieważ
 ta sama zmienna może wystąpić w jakimś fragmencie kodu w kilku miejscach. Dlatego warto sobie
 wyobrazić albo wręcz narysować, że te miejsca w ciele, w których występuje ta sama nazwa / zmienna,
 są powiązane przewodami z tak samo nazwanym wejściem. Na przykład, to ...
@@ -435,7 +435,7 @@ A zatem sam początek specyfikacji funkcji, to znaczy sam fragment `(fun (n : Na
 jeszcze termem), możemy czytać jako: term, który pojawi się po symbolu przekształcania `=>`, jest
 tylko częściowo określony, albo "nie całkiem konkretny", albo po prostu parametryczny czy
 abstrakcyjny, ponieważ zawiera zmienną `n` o typie `Nat`. No więc to jeden sposób, polegający na
-*uzmiennianiu* (inaczej *parametryzowaniu*, *abstrachowaniu* albo *robieniu z czegoś funkcji czegoś*
+*uzmiennianiu* (inaczej *parametryzowaniu*, *abstrahowaniu* albo *robieniu z czegoś funkcji czegoś*
 <to wszystko jest to samo!>), w jakim będziemy używali nazywania. (zgadza się, to była częściowo
 powtórka)
 
