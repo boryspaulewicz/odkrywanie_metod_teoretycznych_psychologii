@@ -15,7 +15,8 @@ Przypomnienie o pamiętaniu: Na wszelki wypadek przypominam, że kiedy pojawią 
 na pewno będą wynikały albo z moich błędów i nieznajomości Twojej perspektywy, albo z zawartości
 *Twojej pamięci*, albo z jednego i drugiego. To znaczy, pomijając znaczenie moich ograniczeń,
 trudności pojawią się głównie dlatego, że nie utrwaliły Ci się jeszcze w głowie wprowadzone
-wcześniej (gdzie "wcześniej" może oznaczać nawet *poprzednie zdanie*) pojęcia.
+wcześniej (gdzie "wcześniej" może oznaczać nawet *poprzednie zdanie*) pojęcia albo terminy
+techniczne.
 
 W logice, której będziemy się teraz uczyć:
 
