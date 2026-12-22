@@ -509,7 +509,7 @@ example : (p : Prop) → p → p := λ (p : Prop) => (λ hp : p => hp)
 
 ----------------------------------------------------------------------------------------------------
 -- PODSUMOWANIE: LOGIKA KONSTRUKTYWNA JEST JAK LOGIKA KLASYCZNA BEZ UPIERANIA SIĘ PRZY ZASADZIE
--- WYŁĄCZONEGO ŚRODKU ALBO ZASADZIE PODWÓJNEJ NEGACJI
+-- WYŁĄCZONEGO ŚRODKA ALBO ZASADZIE PODWÓJNEJ NEGACJI
 
 /-
 W logice konstruktywnej, inaczej intuicjonistycznej, której się teraz uczymy, zdanie prawdziwe
