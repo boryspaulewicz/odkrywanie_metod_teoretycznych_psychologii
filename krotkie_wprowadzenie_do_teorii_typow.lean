@@ -437,10 +437,12 @@ abstrakcyjny, ponieważ zawiera zmienną `n` o typie `Nat`. Mówiąc najkrócej,
 początek *tekstu do używania przez podstawianie*.
 
 No więc to jeden sposób, polegający na *uzmiennianiu* (inaczej *parametryzowaniu*, *abstrahowaniu*
-albo *robieniu z czegoś funkcji czegoś* <to wszystko jest to samo!>), w jaki będziemy używali
-nazywania (zgadza się, to była częściowo powtórka). Drugi to *definiowanie nowych stałych*. Tak,
-używając słowa kluczowego `def`, *definiujemy stałą* o *nazwie* `trzy` (to definiendum), o *typie*
-`Nat`, i o *wartości* (a to definiens) będącej termem `3`:
+albo *robieniu z czegoś funkcji czegoś* albo nadawaniu charakteru *reaktywnego* czy
+*zmiennopostaciowego* <to wszystko jest to samo!>), w jaki będziemy używali nazywania (zgadza się,
+to była częściowo powtórka). Drugi to *definiowanie nowych stałych*.
+
+Tak, używając słowa kluczowego `def`, *definiujemy stałą* o *nazwie* `trzy` (to definiendum), o
+*typie* `Nat`, i o *wartości* (a to definiens) będącej termem `3`:
 -/
 
 def trzy : Nat := 3
