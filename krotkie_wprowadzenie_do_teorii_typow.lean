@@ -195,7 +195,7 @@ przemiany"). Bo przecież kontekstowość nie istnieje bez reaktywności, a reak
 kontekstowości. Dlatego kontekst można też rozumieć jako pewnego rodzaju "kategoryczne" połączenie z
 tym, co jakaś "struktura reaktywna" może "dostać z zewnątrz".
 
-Ale tymi szczególami dotyczącymi osądów nie musisz się za bardzo przejmować, ponieważ obsługiwaniem,
+Ale tymi szczegółami dotyczącymi osądów nie musisz się za bardzo przejmować, ponieważ obsługiwaniem,
 a czasem też pokazywaniem nam fragmentów kontekstu będzie się zajmował Lean.
 
 Uwaga: każdy typ jest również termem! Ale nie każdy term jest typem! Inaczej mówiąc, w języku teorii
