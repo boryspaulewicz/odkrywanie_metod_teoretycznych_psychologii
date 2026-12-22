@@ -163,10 +163,9 @@ nazywamy *osądami* (ang. judgment). W zasadzie pełna ogólna postać osądu to
 
 `Γ ⊢ X : Y`
 
-... gdzie `Γ` to *kontekst* zawierający opcjonalnie znaczenia zdefiniowanych symboli i zawsze
-zawierający typy widocznych w danym momencie czy miejscu tekstu / kodu zmiennych, `⊢` oznacza
-wyprowadzalność albo konstruowalność (jako poprawnego) osądu ze względu na reguły składniowe języka
-teorii typów, a `X` i `Y` to termy takie, że `Y` jest typem. Na przykład,
+... gdzie `Γ` to *kontekst*, zawierający typy widocznych w danym momencie czy miejscu tekstu / kodu
+zmiennych, `⊢` oznacza wyprowadzalność albo konstruowalność (jako poprawnego) osądu ze względu na
+reguły składniowe języka teorii typów, a `X` i `Y` to termy takie, że `Y` jest typem. Na przykład,
 ...
 
 `[A : Type, B : Type, X : A → B, Y : A] ⊢ X Y : B`
