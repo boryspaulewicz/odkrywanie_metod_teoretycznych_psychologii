@@ -278,7 +278,7 @@ relacja, porządek, monoid, czy kategoria.
 
 To może mała powtórka? Term to wyrażenie poprawne w języku teorii typów (zawartym w Leanie).
 Poprawność wyrażenia, czyli jego "termowatość", poznajemy po tym, że (zgodnie z regułami
-składniowymi języka teorii typów) to wyrażenie ma jakiś typ, czyli, że jest typowalne (powtarzam się
+składniowymi języka teorii typów) to wyrażenie ma jakiś typ, czyli że jest typowalne (powtarzam się
 tak, żeby Ci było łatwiej). Każdy typ jest termem, a fakt, że term (dany przez wyrażenie)`X` jest
 typu (danego przez wyrażenie) `Y`, zapisujemy w postaci osądu (czyli "stwierdzenia, że" <w danym
 kontekście, określającym typy wszystkich zmiennych występujących w wyrażeniach `X` i `Y`>) `X : Y`.
