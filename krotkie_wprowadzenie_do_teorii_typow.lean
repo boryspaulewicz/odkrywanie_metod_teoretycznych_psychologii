@@ -433,14 +433,14 @@ typu) może być konsekwentnie podstawione.
 A zatem sam początek specyfikacji funkcji, to znaczy sam fragment `(fun (n : Nat) =>` (nie będący
 jeszcze termem), możemy czytać jako: term, który pojawi się po symbolu przekształcania `=>`, jest
 tylko częściowo określony, albo "nie całkiem konkretny", albo po prostu parametryczny czy
-abstrakcyjny, ponieważ zawiera zmienną `n` o typie `Nat`. No więc to jeden sposób, polegający na
-*uzmiennianiu* (inaczej *parametryzowaniu*, *abstrahowaniu* albo *robieniu z czegoś funkcji czegoś*
-<to wszystko jest to samo!>), w jakim będziemy używali nazywania. (zgadza się, to była częściowo
-powtórka)
+abstrakcyjny, ponieważ zawiera zmienną `n` o typie `Nat`. Mówiąc najkrócej, `fun` sygnalizuje
+początek *tekstu do używania przez podstawianie*.
 
-Drugi to *definiowanie nowych stałych*. Tak, używając słowa kluczowego `def`, *definiujemy stałą* o
-*nazwie* `trzy` (to definiendum), o *typie* `Nat`, i o *wartości* (a to definiens) będącej termem
-`3`:
+No więc to jeden sposób, polegający na *uzmiennianiu* (inaczej *parametryzowaniu*, *abstrahowaniu*
+albo *robieniu z czegoś funkcji czegoś* <to wszystko jest to samo!>), w jaki będziemy używali
+nazywania (zgadza się, to była częściowo powtórka). Drugi to *definiowanie nowych stałych*. Tak,
+używając słowa kluczowego `def`, *definiujemy stałą* o *nazwie* `trzy` (to definiendum), o *typie*
+`Nat`, i o *wartości* (a to definiens) będącej termem `3`:
 -/
 
 def trzy : Nat := 3
