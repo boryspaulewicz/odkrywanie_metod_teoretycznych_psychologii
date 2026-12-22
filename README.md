@@ -21,8 +21,8 @@ A to nie jest skrypt: [(de)motywator](./(de)motywator.md)
 
 [Krótkie wprowadzenie do teorii typów](./krotkie_wprowadzenie_do_teorii_typow.lean)
 
-[TEN SKRYPT NIEBAWEM ULEGNIE ZMIANIE: Implikacja jako typ funkcji](./w5_implikacja_jako_typ_funkcji.lean) <br>
-[{·}](./implikacja_jako_typ_funkcji_skrot.lean)
+[Wprowadzenie do logiki konstruktywnej](./wprowadzenie_do_logiki_konstruktywnej.lean) <br>
+[TODO {·}]
 
 [Implikacja, koniunkcja i prawda](./w6_implikacja_koniunkcja_i_prawda.lean) <br>
 [{·}](./implikacja_koniunkcja_i_prawda_skrot.lean)
