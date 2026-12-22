@@ -545,7 +545,7 @@ example (n : Nat) : Nat := n + 1
 #check @nast  -->  `nast : Nat → Nat`
 
 -- Mówimy, że `idnat` jest funkcją z `Nat`-ów do `Nat`-ów, lub że jest funkcją posyłającą `Nat`-y w
--- `Nat`-y, albo jest endofunkcją na typie `Nat`, albo jest mapowaniem `Nat`-ów w `Nat`-y.
+-- `Nat`-y albo jest endofunkcją na typie `Nat`, albo jest mapowaniem `Nat`-ów w `Nat`-y.
 
 ----------------------------------------------------------------------------------------------------
 -- UOGÓLNIONA IDENTYCZNOŚĆ I CURRY
