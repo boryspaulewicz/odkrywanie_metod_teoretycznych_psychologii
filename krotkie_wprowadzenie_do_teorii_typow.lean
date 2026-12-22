@@ -292,7 +292,7 @@ Wszystko, co będzie dla nas robił Lean, będzie polegało na:
 - *typowaniu*, czyli na ustalaniu typów wyrażeń typowalnych albo na ustalaniu faktu, że jakieś
   wyrażenia nie są typowalne, czyli są błędne, czyli, że nie są termami,
 
-- i uwzględnianiu naszych *wyborów językowych* czyli definicji.
+- i uwzględnianiu naszych *wyborów językowych*, czyli definicji.
 
 Na przykład, to wyrażenie jest błędne, a wobec tego nie jest termem, bo nie ma typu, ponieważ Lean
 nie wie, jak ma zastosować dodawanie do liczby `2` i *fragmentu tekstu*, którym jest term (określony
