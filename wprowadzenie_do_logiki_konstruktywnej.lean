@@ -200,14 +200,14 @@ To znaczy, że w tym momencie pozostaje nam uzyskać w jakiś sposób `q` z zał
 Co będzie proste, skoro jest tylko jeden, oczywisty sposób, żeby to zrobić, polegający na
 zastosowaniu `ie0` do argumentów-założeń `p → q` i `p`:
 
-`p → q`, `¬q`, `p` -(`kw0` `p → q` `p`)-> `q` -(`kw0` `q` `¬q`)-> `q ∧ ¬q`
+`p → q`, `¬q`, `p` -(`ie0` `p → q` `p`)-> `q` -(`kw0` `q` `¬q`)-> `q ∧ ¬q`
 
 Nie ma już żadnej dziury, zostaje więc tylko "sprzątanie", czy raczej "finalizowanie" de facto już
 *osiągniętych celów*, w kolejności *od końca*:
 
 Na mocy `nw0` możemy zastąpić ostatni fragment dowodu:
 
-`p` -(`kw0` `p → q` `p`)-> `q` -(`kw0` `q` `¬q`)-> `q ∧ ¬q`
+`p` -(`ie0` `p → q` `p`)-> `q` -(`kw0` `q` `¬q`)-> `q ∧ ¬q`
 
 przez `¬p`:
 
