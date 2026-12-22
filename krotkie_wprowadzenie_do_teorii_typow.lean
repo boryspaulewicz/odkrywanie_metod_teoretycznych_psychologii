@@ -114,7 +114,7 @@ samodzielnym powtarzaniu chodzi przede wszystkim o *odkrywanie*, czego się dobr
 Charakteru czy stopnia *nie*rozumienia czegoś *nie da się zobaczyć*, jeśli się nie podejmuje prób
 *mówienia o tym* (a jeszcze lepiej pisania <najlepiej całymi zdaniami>).
 
-(Nawiasem mówiąc, niedwano trafiłem na ten urokliwy i pożyteczny klip, dotyczący znaczenia
+(Nawiasem mówiąc, niedawano trafiłem na ten urokliwy i pożyteczny klip, dotyczący znaczenia
 zapamiętywania w erze internetu: https://youtu.be/mOIO_pmKdmU?si=H7qTIBk4R3GECXey.)
 
 No to zaczynamy (tak, wiem, że pisze się "tę kartkę" <i coś do pisania ⟦w sensie, żebyś może już
@@ -454,8 +454,9 @@ def trzy : Nat := 3
 
 #eval trzy --> `3`
 
--- A w taki sposób możemy nadać raz na zawsze unikalną nazwę naszej identyczności na `Nat`-ach
--- (symbol `→` uzyskasz w Leanie pisząc `\to`):
+-- A w taki sposób możemy nadać raz na zawsze unikalną nazwę naszej *anonimowej* (bo tak nazywamy
+-- termy o postaci `(fun ...)`) funkcji, będącej identycznością na `Nat`-ach (symbol `→` uzyskasz w
+-- Leanie pisząc `\to`):
 
 def idnat : Nat → Nat := fun (n : Nat) => n
 
