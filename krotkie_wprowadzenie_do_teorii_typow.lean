@@ -355,7 +355,7 @@ Każdy z tych otworów ma określony "kształt" (czyli typ), co sprawia, że nie
 na wejściach czegokolwiek. Na przykład, nie wsadzimy, nie uszadzając jej przy tym, (standardowej
 dorosłej) kury do otworu wejściowego w kształcie (standardowego dorosłego) chomika. *Od środka* te
 otwory są oznaczone nazwami, które mogą też występować w "przepisie" (czyli w ciele funkcji). Ten
-przepis czyta taki niewysoki wąsaty i szczupły facecik (czyli Lean <ten sam w każdej funkcji!>),
+przepis czyta taki niewysoki, wąsaty i szczupły facecik (czyli Lean <ten sam w każdej funkcji!>),
 który go (to znaczy ten przepis) stosuje, kiedy go (to znaczy Leana) o to ładnie poprosimy.
 -/
 
