@@ -21,7 +21,7 @@ techniczne.
 Sugestia na temat sposobu czytania: Przyda się kartka, coś do pisania i minutnik ustawiony na 30
 minut. Najpóźniej po 30 minutach lepiej zrobić co najmniej 5-minutową przerwę. Notatki nie muszą być
 ani mądre, ani eleganckie; liczy się przede wszystkim metarefleksja dotycząca tego, co i jak
-zanotować, jak również potężny wpływ pisania (lub rysowania!), zwłaszcza ręcznego, na
+zanotować, jak również potężny wpływ pisania (albo rysowania!), zwłaszcza ręcznego, na
 zapamiętywanie.
 
 W logice, której będziemy się teraz uczyć:
