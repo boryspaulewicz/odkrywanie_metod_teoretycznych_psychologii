@@ -40,7 +40,7 @@ przekształcający uporządkowane pary zdań (takie jak wcześniej para `p` i `q
 (takie jak `p → q`).
 
 Zapowiedź przyszłych objawień: Czy widzisz związek reguły 2, dotyczącej użycia implikacji, z
-*aplikacją funkcji*?:
+*aplikacją funkcji* w teorii typów?:
 
 Jeżeli `X : A → B` i `Y : A`, to `X Y : B`.
 
@@ -55,13 +55,12 @@ regułą odrywania, albo modus ponens (łac. "modus" znaczy "sposób", a "ponens
 albo modus ponendo ponens, co tłumaczymy na polski jako "sposób potwierdzający potwierdzeniem".
 
 Syntaktyczność: Zwracam uwagę, że to są reguły *syntaktyczne*, ponieważ mówią *tylko* o
-dopuszczalnych sposobach i warunkach *dopisywania wyrażeń*. Akurat reguła 2 mówi, co możemy
-*dopisać* do dowodu, w którym już wcześniej *zapisaliśmy* (również zgodnie z regułami
-syntaktycznymi) jakieś formalne zdania o *postaci ogólnej* (ogólnej, bo `p` i `q` to tutaj *zmienne
-zdaniowe*) `p → q` i `p`.
+dopuszczalnych sposobach i warunkach *dopisywania wyrażeń*. Akurat reguła 2 mówi, co można *dopisać*
+do dowodu, w którym wcześniej *zapisaliśmy* (również zgodnie z regułami syntaktycznymi) jakieś
+formalne zdania o *postaci ogólnej* (bo `p` i `q` to *zmienne zdaniowe*) `p → q` i `p`.
 
 Oddalenie: *Dedukcją naturalną* nazywamy *rachunek dowodzenia*, będący właśnie zestawem tego rodzaju
-reguł syntaktycznych. Nazywamy je dedukcją *naturalną* tylko dlatego, że zdaniem jej dwóch
+reguł syntaktycznych. Nazywamy te reguły dedukcją *naturalną* tylko dlatego, że zdaniem jej dwóch
 niezależnych odkrywców, to znaczy Stanisława Jaśkowskiego, który ją odkrył w latach dwudziestych, i
 Gerharda Gentzena, który ją odkrył w latach trzydziestych dwudziestego wieku, te reguły miały
 odpowiadać w jakiś sposób "naturalnemu" sposobowi rozumowania.
@@ -73,19 +72,19 @@ czyli "i", zapisywanej jako `\and`), alternatywy (`∨` czyli "lub", zapisywanej
 `A` i `B`, to można dopisać wyrażenie o postaci `C`. Kiedy pojawia się elipsa — `A` ... `B` —
 czytamy ją jako "z `A` można wyprowadzić `B`".
 
-Dwa rodzaje syntaktycznych reguł dowodzenia: Mamy tu dwa rodzaje reguł: te nazywane regułami
+Dwa rodzaje syntaktycznych reguł dowodzenia: Mamy tu dwa rodzaje reguł, te nazywane regułami
 *wprowadzania* i mówiące o tym, kiedy możemy *dopisać* jakieś zdanie do dowodu, i te nazywane
-regułami *eliminacji*, mówiące o tym, w jaki sposób zdania o danej strukturze możemy w dowodzie
+regułami *eliminacji*, mówiące o tym, w jaki sposób zdań o danej strukturze możemy w dowodzie
 *użyć*, co tutaj sprowadza się do określenia, co możemy dopisać, jeżeli już wcześniej mamy zapisane
-dane zdanie. Na przykład, podana ostatnio regula 2 dotyczy tego, jak możemy użyć implikacji w
-dowodzie do udowodnienia jakiegoś zdania, czyli na dopisanie czego pozwala nam zapisanie jakiejś
-implikacji, a reguła 3 dotyczy tego, kiedy możemy dopisać implikację.
+pewne zdanie lub zdania. Na przykład, podana ostatnio regula 2 dotyczy tego, jak możemy użyć
+implikacji w dowodzie do udowodnienia jakiegoś zdania, czyli na dopisanie czego pozwala nam
+zapisanie jakiejś implikacji, a reguła 3 dotyczy tego, kiedy możemy dopisać implikację.
 
 Nazwy skrótowe: Ponieważ będziemy z nich później korzystać, nadałem tym regułom krótkie nazwy. Na
-przykład, `kw0` to reguła dla *k*oniunkcji, dotycząca *w*prowadzania, i to jest jedyna taka reguła,
+przykład `kw0` to reguła dla *k*oniunkcji, dotycząca *w*prowadzania, i to jest jedyna taka reguła,
 dlatego pojawia się tam indeks `0`, a nie `1` lub `2`.
 
-Sugerowana postawa: Nie przejmuj się, jeżeli na tym etapie niektórych z tych reguł nie rozumiesz,
+Sugerowana postawa: Nie przejmuj się, jeżeli na tym etapie niektórych z tych reguł nie rozumiesz
 albo wydają Ci się niepokojąco skomplikowane, lub jest ich po prostu za dużo; będziemy jeszcze wiele
 razy do nich wracać:
 
@@ -102,15 +101,19 @@ razy do nich wracać:
 Wstępne objaśnienie: Reguła eliminacji dla alternatywy jest taka skomplikowana dlatego, że
 zakładając `p ∨ q` jeszcze nie rozstrzygamy, czy prawdziwe jest zdanie `p`, czy zdanie `q`, czy oba
 te zdania. A wobec tego żeby jakieś zdanie (tu oznaczone zmienną `r`) wynikało ze zdania `p ∨ q`,
-musi wynikać z *dwóch* możliwości, to znaczy z *samego* zdania `p` *i* z *samego* zdania `q`:
+musi wynikać z *dwóch* możliwości, to znaczy z *samego* zdania (oznaczonego jako) `p` *i* z *samego*
+zdania `q`:
 
 (`ae0`) Eliminacja alternatywy:     `p ∨ q`, `p → r`, `q → r` / `r`.
 
 Wstępne objaśnienie: Reguły dla negacji biorą się stąd, że negacja działa jak *implikacja do fałszu*
-(o czym coś powiem kiedy indziej), a w tej logice *z fałszu* (i równoważnie ze sprzeczności) *wynika
-wszystko* (o czym też powiem kiedy indziej):
+(o czym coś powiem kiedy indziej), a w tej logice *z fałszu* (i ze sprzeczności) *wynika wszystko*
+(o czym też powiem kiedy indziej):
 
 (`nw0`) Wprowadzenie negacji:       `p` ... `q ∧ ¬q` / `¬p`.
+
+Wstępne objaśnienie: Reguła `ne0` mówi, że para sprzecznych założeń pozwala na dopisanie do dowodu
+dowolnego zdania (łac. ex contradictione quodlibet).
 
 (`ne0`) Eliminacja negacji:         `p`, `¬p` / `q`.
 
@@ -121,19 +124,19 @@ Dopiszę tu jeszcze w tym samym stylu reguły dla implikacji:
 (`ie0`) Eliminacja implikacji:      `p → q`, `p` / `q`.
 
 Pocieszenie: I to by było w zasadzie na tyle, jeżeli chodzi o dedukcję naturalną, bo równoważność,
-którą zapisujemy jako `p ↔ q` (ten symbol uzyskasz pisząc `\iff`) to z definicji koniunkcja dwóch
-implikacji `(p → q) ∧ (q → p)`.
+którą zapisujemy jako `p ↔ q` (`↔` uzyskasz pisząc `\iff`), to z definicji koniunkcja dwóch
+implikacji — `(p → q) ∧ (q → p)`.
 
 Oddalenie: Te dziesięć reguł to również w pewnym sensie cały tak zwany *klasyczny rachunek zdań*,
 oznaczany zwykle skrótem "KRZ". W logice traktujemy je *aksjomatycznie*, co znaczy, że nie są to
 *założenia*, tylko *wybory* (językowe), wyrażające w postaci mechanicznie stosowalnych reguł pewną —
 uniwersalnie użyteczną w matematyce — interpretację spójników zdaniowych. Na przykład, reguły `k**`
 odpowiadają pewnemu bardzo ograniczonemu, bo dającemu się wyrazić za pomocą małego zbioru
-jednoznacznych formalnych reguł, rozumieniu spójnika "i".
+jednoznacznych formalnych reguł, rozumieniu spójnika "i", gdy ten łączy dwa zdania.
 
 Zadanie 1: Wydaje mi się, że na tym etapie jedyna reguła eliminacji alternatywy (`ae0`) i obie
 reguły dla negacji (`nw0` i `ne0`) mogą być dla Ciebie trudniejsze do zrozumienia i zapamiętania,
-dlatego proponuję, żebyś spróbowała sobie objasnić po swojemu przede wszystkim te pozostałe reguły.
+dlatego proponuję, żebyś spróbowała sobie objaśnić po swojemu przede wszystkim te pozostałe reguły.
 Może na przykład odczytaj je na głos, zastępując warunki stosowania (podane przed ukośnikiem) przez
 wypowiedź dotyczącą tego, że jakieś zdania zostały już zapisane zgodnie z regułami dowodzenia w
 jakimś dowodzie, a opis dopuszczalnego przekształcenia (albo "rozwinięcia") dowodu (podany po
@@ -144,12 +147,12 @@ powtórkę tylko raz.
 Zapowiedź przyszłych objawień: Czy widzisz pewne podobieństwo albo coś w rodzaju analogii między
 regułami dla koniunkcji i alternatywy? A między regułami dla implikacji i negacji?
 
-A oto przebieg kontstruowania zgodnego z tymi regułami dowodu *twierdzenia o kontrapozycji*:
+A oto przebieg konstruowania zgodnego z tymi regułami dowodu *twierdzenia o kontrapozycji*:
 
 Sugerowana postawa: Spróbuj się na początku skupić na samych poszczególnych formalnych
 przekształceniach, jakby to była jakaś niezobowiązująca gra (którą zresztą jest). Na tym etapie nie
-próbuj za wszelkąc cenę zrozumieć ich sensu, postaraj się zachować pewien spokój, i przede wszystkim
-*nie spiesz się*.
+próbuj za wszelkąc cenę zrozumieć ich sensu, postaraj się zachować pewien spokój, a przede wszystkim
+*nie spiesz się* i może rozglądaj się czasem po okolicy (tego tekstu).
 
 Zdanie-cel do udowodnienia to `(p → q) → (¬q → ¬p)`.
 
@@ -159,8 +162,8 @@ polegają na strategii poszukiwania środków ze względu na (pod)cele.
 
 No więc będziemy ten dowód (re)konstruować od końca, czyli od celu: Najogólniejsza, czyli jakby
 końcowa struktura tego zdania to `A → B`, gdzie `A` to implikacja `(p → q)`, a `B` to implikacja do
-tamtej przeciwstawna `(¬q → ¬p)`. Żeby udowodnić, czyli wprowadzić do dowodu, zdanie typu `A → B`,
-musimy użyć reguły `iw0`, ponieważ nie ma innego sposobu wprowadzenia implikacji:
+tamtej przeciwstawna `(¬q → ¬p)`. Żeby udowodnić, czyli wprowadzić do dowodu, jakąkolwiek
+implikację, musimy użyć reguły `iw0`, ponieważ nie ma innego sposobu wprowadzenia implikacji:
 
 (`iw0`) `A` ... `B` / `A → B`
 
@@ -177,13 +180,13 @@ kroków:
 
 Ten wielokropek przesunąłem, a nie dopisałem nowy, bo załatanie tej ostatniej dziury jest równoważne
 załataniu tej poprzedniej (co może Ci się <słusznie> kojarzyć z przestawialnością głównego
-dwukropka!).
+dwukropka).
 
 Nasz cel stał się jeszcze prostszy, bo mamy teraz udowodnić zdanie `¬p`, być może korzystając w
 jakiś sposób z wcześniejszych założeń `p → q` i `¬q`. I znowu uzupełniamy, czy może raczej
 wypełniamy dowód od końca: Patrzymy na listę reguł dedukcji naturalnej i widzimy, że jest tylko
 jeden sposób wprowadzenia negacji (`nw0`), który polega na tym, że zakładając negowane zdanie
-wyprowadzamy *jakąś* sprzeczność (w regule `nw0` `q` jest *lokalną* zmienną):
+wyprowadzamy *jakąś* sprzeczność (w regule `nw0` `q` jest lokalną zmienną):
 
 `p → q`, `¬q`, `p` ... `A ∧ ¬A`
 
@@ -223,7 +226,9 @@ Na mocy `iw0` możemy zastąpić fragment będący teraz ostatnim, to znaczy `¬
 
 `p → q`, `¬q → ¬p`
 
-Na koniec jeszcze raz stosujemy `iw0`, i osiągamy nasz początkowy cel: `(p → q) → (¬q → ¬p)`. QED.
+Na koniec jeszcze raz stosujemy `iw0` i osiągamy w ten sposób wyjściowy cel: `(p → q) → (¬q → ¬p)`.
+
+QED
 
 Pocieszenie i zapowiedź przyszłych objawień: Jeżeli jeszcze nie masz w tym wprawy, to chociaż
 poszczególne kroki tego dowodu mogą Ci się wydawać względnie zrozumiałe i proste, to jednak całość,
@@ -239,18 +244,13 @@ więc tylko "oderwać" *trzy* założenia — `p → q`, `¬q` i `p` — i uzysk
 `p → q` i `p`.
 
 Rozdzielność formy i treści: Formalny dowód twierdzenia to jedno, a jego sens to co innego. Co w
-takim razie może nam *powiedzieć* to raz na zawsze udowodnione formalne zdanie? Jeżeli z `p` wynika
-`q`, to jeżeli `¬q`, to `p` nie może być prawdziwe, bo to byłoby sprzeczne z założeniem `p → q`, a
-zatem z `p → q` wynika implikacja przeciwstawna `¬q → ¬p`. Można powiedzieć, że twierdzenie o
-kontrapozycji wyraża częściowo konsekwencje implikacji dotyczące *granic spójności zbioru zdań*:
+takim razie może nam *powiedzieć* to raz na zawsze udowodnione formalne zdanie? Można powiedzieć, że
+twierdzenie o kontrapozycji wyraża częściowo konsekwencje implikacji dotyczące *granic spójności*
+*zbioru* zdań:
 
 Ze zdania `p → q` wynika, że *nie może* (to jest ta *normatywna graniczność* albo "granicowość") być
 *jednocześnie* (a tutaj widać, że chodzi o *zbiór* zdań) tak, że zdanie `p` jest prawdziwe, a zdanie
 `q` jest fałszywe.
-
-Alternatywne odczytanie twierdzenia o kontrapozycji: Jeżeli więc `p → q`, to jeśli zdanie `q` jest
-fałszywe, co zapisujemy formalnie jako `¬q`, to zdanie `p` też musi być fałszywe (`¬p`), bo tego w
-kontekście `¬q` "domaga się" założenie `p → q`.
 -/
 
 ----------------------------------------------------------------------------------------------------
