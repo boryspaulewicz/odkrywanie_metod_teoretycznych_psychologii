@@ -226,25 +226,30 @@ przechodzisz przez niego z nosem w podłodze, ponieważ brakuje Ci względnie ja
 otaczającego kontekstu. To naturalny etap, po którym stopniowo będziesz coraz częściej widziała
 coraz bardziej złożone struktury i procesy z coraz większej "mentalnej wysokości".
 
-Rozdzielność formy i treści: Formalny dowód twierdzenia to jedno, a jego sens to co innego. Co w
-takim razie znaczy to raz na zawsze udowodnione zdanie? Jeżeli z `p` wynika `q`, to jeżeli `¬q`, to
-`p` nie może być prawdziwe, bo to byłoby sprzeczne z założeniem `p → q`, a zatem z `p → q` wynika
-implikacja przeciwstawna `¬q → ¬p`.
+Oddalenie przez zmniejszenie: Żeby udowodnić implikację, trzeba udowodnić następnik zakładając
+poprzednik. Najważniejsze tutaj jest zauważenie, że zdanie `(p → q) → (¬q → ¬p)` to implikacja do
+implikacji do implikacji, bo udowodnienie negacji polega na udowodnieniu pewnej implikacji. Trzeba
+więc tylko "oderwać" *trzy* założenia — `p → q`, `¬q` i `p` — i uzyskać sprzeczność z `¬q` i z pary
+`p → q` i `p`.
 
-Zapowiedź interpretacji, która będzie kiedyś ważna: Można również powiedzieć, że twierdzenie o
-kontrapozycji wyraża częściowo implikacje implikacji dotyczące *granic spójności zbioru zdań*:
+Rozdzielność formy i treści: Formalny dowód twierdzenia to jedno, a jego sens to co innego. Co w
+takim razie może nam *powiedzieć* to raz na zawsze udowodnione formalne zdanie? Jeżeli z `p` wynika
+`q`, to jeżeli `¬q`, to `p` nie może być prawdziwe, bo to byłoby sprzeczne z założeniem `p → q`, a
+zatem z `p → q` wynika implikacja przeciwstawna `¬q → ¬p`. Można powiedzieć, że twierdzenie o
+kontrapozycji wyraża częściowo konsekwencje implikacji dotyczące *granic spójności zbioru zdań*:
 
 Ze zdania `p → q` wynika, że *nie może* (to jest ta *normatywna graniczność* albo "granicowość") być
 *jednocześnie* (a tutaj widać, że chodzi o *zbiór* zdań) tak, że zdanie `p` jest prawdziwe, a zdanie
 `q` jest fałszywe.
 
-Alternatywne objaśnienie twierdzenia o kontrapozycji: Jeżeli więc `p → q`, to jeśli zdanie `q` jest
+Alternatywne odczytanie twierdzenia o kontrapozycji: Jeżeli więc `p → q`, to jeśli zdanie `q` jest
 fałszywe, co zapisujemy formalnie jako `¬q`, to zdanie `p` też musi być fałszywe (`¬p`), bo tego w
 kontekście `¬q` "domaga się" założenie `p → q`.
 -/
 
 ----------------------------------------------------------------------------------------------------
--- ALTERNATYWNA INTERPRETACJA SYNTAKTYCZNYCH REGUŁ DEDUKCJI W KATEGORIACH ISTNIENIA JAKIŚ DOWODÓW
+-- ALTERNATYWNA INTERPRETACJA SYNTAKTYCZNYCH REGUŁ DEDUKCJI W KATEGORIACH ISTNIENIA LUB MOŻLIWOŚCI
+-- SKONSTRUOWANIA DOWODÓW
 
 /-
 To teraz wróćmy do zapisanych podobnie jak na początku reguł dla implikacji:
