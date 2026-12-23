@@ -573,12 +573,6 @@ example (p q : Prop) : (¬p → q) → (p ∨ q) := by
    exact h np
 
 /-
-Ten dowód wymaga zasady wyłączonego środka, ponieważ poprzednik `¬p → q` rozstrzyga tylko o
-*zależności* między dowodami zdań `¬p` i `q`, a wniosek można udowodnić tylko albo podając jakiś
-dowód `p`, albo podając jakiś dowód `q`. Aksjomat `em` zastosowany do `p` — `p ∨ ¬p` - pozwala
-udowodnić następnik, ponieważ ten następnik wynika w jakiś sposób z każdego z członów `p ∨ ¬p` z
-osobna.
-
 A to jest ten sam dowód zrobiony bez korzystania z trybu interaktywnego. To tylko ilustracja; na tym
 etapie nie oczekuję, że go zrozumiesz!
 -/
@@ -589,6 +583,38 @@ example (p q : Prop) : (¬p → q) → (p ∨ q) :=
       (fun np => Or.inr (h np))) -- `¬p` -(`aw2` -(`ie0` `¬p → q` `¬p`)-> `q`)-> `p ∨ q`
 
 /-
+A to jest ten sam dowód zrobiony (od końca) za pomocą dedukcji naturalnej:
+
+Cel to implikacja, ...
+
+`(¬p → q) → (p ∨ q)`
+
+... którą można udowodnić tylko za pomocą `iw0`:
+
+`¬p → q` ... `p ∨ q`
+
+Domyśliwszy się, że inaczej się nie uda, korzystamy z `em p`, żeby dopisać założenie `p ∨ ¬p`:
+
+`¬p → q`, `p ∨ ¬p` ... `p ∨ q`
+
+Żeby użyć `p ∨ ¬p`, musimy skorzystać z `ae0`, a to wymaga wykazania, że *w kontekście `¬p → q`*
+zdanie `p ∨ q` wynika z każdego z dwóch możliwych powodów prawdziwości zakładanej alternatywy, to
+znaczy z samego `p` i z samego `¬p`.
+
+Zdanie `p → (p ∨ q)` to implikacja, którą udowadniamy zakładając `p` i stosując `aw1`.
+
+Zdanie `¬p → (p ∨ q)` to też implikacja, którą udowadniamy zakładając `¬p`, stosując `ie0` do
+założeń `¬p → q` i `¬p`, co daje `q`, i uzyskując `p ∨ q` za pomocą `aw2` ze względu na `q`.
+
+W kontekście założenia `¬p → q` zdanie `p ∨ q` wynika zarówno z `p` jak i z `¬p`, a zatem wynika z z
+założenia `¬p → q` i z obowiązującego w logice klasycznej aksjomatycznie zdania `p ∨ ¬p`.
+
+Ten dowód, który zrobiliśmy już na trzy sposoby, wymaga zasady wyłączonego środka, ponieważ
+poprzednik `¬p → q` rozstrzyga tylko o *zależności* między dowodami zdań `¬p` i `q`, a wniosek można
+udowodnić tylko albo podając jakiś dowód `p`, albo podając jakiś dowód `q`. Aksjomat `em`
+zastosowany do `p` — `p ∨ ¬p` - pozwala udowodnić następnik, ponieważ w kontekście `¬p → q` ten
+następnik wynika w jakiś sposób z każdego z członów `p ∨ ¬p` z osobna.
+
 Termy typu `Prop` to w naszej teorii typy (niemal) jak każde inne. A więc nie tylko `Prop` to term
 *oznaczający* typ (tutaj akurat typ zdań), ale również *termy typu* `Prop` to *typy*. A co jest
 termem typu zdaniowego `p`? Jest nim każdy *dowód* `p`.
