@@ -511,7 +511,7 @@ To już może I=Will See-My-Self-Out 😘
 -/
 
 ----------------------------------------------------------------------------------------------------
--- BTW, QED. (FR, chyba, że znajdziesz kontrargument)
+-- BTW, QED (FR, chyba, że znajdziesz kontrargument)
 
 /-
 Zadanie 3: Tym razem zamiast *udowadniać*, że jakieś *zdanie* jest *prawdziwe* lub *fałszywe*,
