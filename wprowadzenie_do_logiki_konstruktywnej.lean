@@ -2,8 +2,8 @@
 -- TYP Prop, ZDANIA JAKO TYPY, DOWODY ZDAŃ JAKO TERMY TYPÓW ZDANIOWYCH, IMPLIKACJA JAKO TYP FUNKCJI
 
 /-
-Z lotu ptaka: Jak myślisz, czy to przypadek, że najważniejszym rodzajem struktury w matematyce i
-programowaniu jest funkcja, najważniejszym spójnikiem w logice jest implikacja, najważniejszym
+Widok z lotu ptaka: Jak myślisz, czy to przypadek, że najważniejszym rodzajem struktury w matematyce
+i programowaniu jest funkcja, najważniejszym spójnikiem w logice jest implikacja, najważniejszym
 ogólnym rodzajem relacji między zdarzeniami w naukach empirycznych jest wpływ, najważniejszą taką
 relacją w psychologii eksperymentalnej jest — zależna od kontekstu — relacja między bodźcami i
 reakcjami, którą nazywamy też sposobem reagowania, a najważniejszą — z perspektywy psychologii —
@@ -17,6 +17,12 @@ na pewno będą wynikały albo z moich błędów i nieznajomości Twojej perspek
 trudności pojawią się głównie dlatego, że nie utrwaliły Ci się jeszcze w głowie wprowadzone
 wcześniej (gdzie "wcześniej" może oznaczać nawet *poprzednie zdanie*) pojęcia albo terminy
 techniczne.
+
+Sugestia na temat sposobu czytania: Przyda się kartka, coś do pisania i minutnik ustawiony na 30
+minut. Najpóźniej po 30 minutach lepiej zrobić co najmniej 5-minutową przerwę. Notatki nie muszą być
+ani mądre, ani eleganckie; liczy się przede wszystkim metarefleksja dotycząca tego, co i jak
+zanotować, jak również potężny wpływ pisania (lub rysowania!), zwłaszcza ręcznego, na
+zapamiętywanie.
 
 W logice, której będziemy się teraz uczyć:
 
@@ -535,11 +541,52 @@ klasycznej obowiązuje uniwersalnie *zasada wyłączonego środka*, ...
 zdanie prawdziwe da się w matematyce udowodnić (sic!). Ale o tym może kiedy indziej. Dlatego logika
 konstruktywna jest *słabsza*, w znaczeniu mniej "arogancka".
 
-Jeżeli tylko mamy ochotę, możemy skorzystać z aksjomatu wyłączonego środka, wprowadzając go
-wcześniej na przykład tak (o czym opowiem Ci kiedy indziej):
+Jeżeli tylko chcemy, możemy skorzystać z aksjomatu wyłączonego środka, wprowadzając go na przykład
+jako (parametryczny) aksjomat (o aksjomatach powiem więcej później):
 -/
 
-axiom em (p : Prop) : p ∨ ¬p -- `em` to skrót od angielskiego "excluded middle"
+axiom em (z : Prop) : z ∨ ¬z -- `em` to skrót od angielskiego "excluded middle"
+
+/-
+A to jest przykładowe twierdzenie, które wymaga skorzystania z zasady wyłączonego środka. Jeżeli nie
+uczyłaś się wcześniej logiki, ten dowód może być dla Ciebie jeszcze w tym momencie zbyt
+zaawansowany. Używam tu *trybu interaktywnego* (`by`) i tak zwanych (działających w trybie
+interaktywnym) *taktyk* `intro`, `apply` i `exact`, które nie są elementami języka teorii typów i o
+których opowiem Ci kiedy indziej. Na razie wyjaśnię tylko, że wyrażenie `apply Or.elim (em p)` mówi
+Leanowi, że chcemy zrealizować aktualny cel używając (stąd `Or.elim` jak w "Or.elimintation")
+aksjomatu wyłączonego środka dla zdania `p` (`em p : p ∨ ¬p`). Funkcje `Or.inl` i `Or.inr` są
+dostępnymi w Leanie konstruktorami dowodów alternatyw, wymagającymi dowodów odpowiednio lewego i
+prawego członu danej alternatywy.
+-/
+
+example (p q : Prop) : (¬p → q) → (p ∨ q) := by
+   intro h                   -- Czytamy to: załóżmy, że `h : ¬p → q`.
+   apply Or.elim (em p)      -- Żeby użyć `em p : p ∨ ¬p` do udowodnienia `p ∨ q`, trzeba w tym
+                             -- kontekście wykazać, że `p ∨ q` wynika zarówno z `p`, co jest
+                             -- trywialne, jak i z `¬p`, co jest może nieco mniej trywialne, ale od
+                             -- razu widać, że `¬p` i `¬p → q` pozwalają uzyskać `q`, co wystarcza
+                             -- do udowodnienia celu `p ∨ q`.
+   intro hp
+   exact Or.inl hp           -- `exact` ... czytamy jako: cel można skonstruować dokładnie tak.
+   intro np
+   apply Or.inr
+   exact h np
+
+/-
+Ten dowód wymaga zasady wyłączonego środka, ponieważ poprzednik `¬p → q` rozstrzyga tylko o
+*zależności* między dowodami zdań `¬p` i `q`, a wniosek można udowodnić tylko albo podając jakiś
+dowód `p`, albo podając jakiś dowód `q`. Aksjomat `em` zastosowany do `p` — `p ∨ ¬p` - pozwala
+udowodnić następnik, ponieważ ten następnik wynika w jakiś sposób z każdego z członów `p ∨ ¬p` z
+osobna.
+
+A to jest ten sam dowód zrobiony bez korzystania z trybu interaktywnego. To tylko ilustracja; na tym
+etapie nie oczekuję, że go zrozumiesz!
+-/
+
+example (p q : Prop) : (¬p → q) → (p ∨ q) :=
+   (fun h => Or.elim (em p)
+      (fun hp => Or.inl hp)      -- `hp : p`  -(`ai1` `hp`  )-> `p ∨ q`
+      (fun np => Or.inr (h np))) -- `np : ¬p` -(`ai2` `h np : q`)-> `p ∨ q`
 
 /-
 Termy typu `Prop` to w naszej teorii typy (niemal) jak każde inne. A więc nie tylko `Prop` to term
