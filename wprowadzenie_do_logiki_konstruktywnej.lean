@@ -585,7 +585,7 @@ etapie nie oczekuję, że go zrozumiesz!
 
 example (p q : Prop) : (¬p → q) → (p ∨ q) :=
    (fun h => Or.elim (em p)
-      (fun hp => Or.inl hp)      -- `hp : p`  -(`aw1` `hp`  )-> `p ∨ q`
+      (fun hp => Or.inl hp)      -- `hp : p`  -(`aw1` `hp : p`  )-> `p ∨ q`
       (fun np => Or.inr (h np))) -- `np : ¬p` -(`aw2` `h np : q`)-> `p ∨ q`
 
 /-
