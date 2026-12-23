@@ -386,9 +386,10 @@ będzie chodziło o to, że w dowodzie tego zdania co prawda pojawia się, jako 
 bliżej nieokreślony dowód zdania `q`, ale z dowodu `q` w dowodzie zdania `p → (q → p)` nie
 korzystamy.
 
-Podpowiedź: Żeby to zdanie było ... zdaniem, trzeba w jakiś sposób założyć, na przykład zapisując w
-kontekście / przed głównym dwukropkiem, że `p` i `q` to jakieś zdania. A term typu `A → (B → C)`,
-gdzie `A`, `B` i `C` to jakiekolwiek typy, jest funkcją, która zwraca funkcję.
+Podpowiedź: Żeby to zdanie było ... zdaniem, trzeba w jakiś sposób zdecydować, na przykład zapisując
+to w kontekście / przed głównym dwukropkiem, że symbole `p` i `q` mają oznaczać jakieś zdania. A
+term typu `A → (B → C)`, gdzie `A`, `B` i `C` to jakiekolwiek typy, jest funkcją, która zwraca
+funkcję.
 -/
 
 ----------------------------------------------------------------------------------------------------
@@ -469,10 +470,10 @@ tu:
 Jeżeli `p` to zdanie, to jeżeli założymy `p`, to spełniamy warunek `p` ... `q` w `iw0`, przyjmując,
 że `q` oznacza również `p`, a "dziura" jest pusta. A wobec tego `p → p`.
 
-Zalety pełnej formalizacji: Konstrukcja (4) zawiera, jako swoją "część" lub "aspekt", udowodownione
-(tutaj parametryczne) zdanie, jak również dowód tego zdania. W dodatku struktura tego *jednego*
-dowodu / stwierdzenia właściwego pozwala zrekonstruować *wszystkie* etapy jego konstrukcji. Osąd (4)
-to zatem *jednocześnie* pewne jednoznacznie zapisane zdanie i jego pełny dowód.
+Zalety pełnej formalizacji: Konstrukcja (4) zawiera, jako swoją część, udowodownione (tutaj
+parametryczne) zdanie, jak również dowód tego zdania. W dodatku struktura tego *jednego* dowodu /
+stwierdzenia właściwego pozwala zrekonstruować *wszystkie* etapy jego konstrukcji. Osąd (4) to zatem
+*jednocześnie* pewne jednoznacznie zapisane zdanie i jego pełny dowód.
 
 Lean automatycznie sprawdza wyprowadzalność teoriotypową: Jak wiesz, w języku Lean możemy osąd (3)
 zapisać tak ...
