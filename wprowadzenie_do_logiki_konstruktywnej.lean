@@ -585,8 +585,8 @@ etapie nie oczekuję, że go zrozumiesz!
 
 example (p q : Prop) : (¬p → q) → (p ∨ q) :=
    (fun h => Or.elim (em p)
-      (fun hp => Or.inl hp)      -- `hp : p`  -(`aw1` `hp : p`  )-> `p ∨ q`
-      (fun np => Or.inr (h np))) -- `np : ¬p` -(`aw2` `h np : q`)-> `p ∨ q`
+      (fun hp => Or.inl hp)      -- `p` -(`aw1` `p`)-> `p ∨ q`
+      (fun np => Or.inr (h np))) -- `¬p` -(`aw2` -(`ie0` `¬p → q` `¬p`)-> `q`)-> `p ∨ q`
 
 /-
 Termy typu `Prop` to w naszej teorii typy (niemal) jak każde inne. A więc nie tylko `Prop` to term
