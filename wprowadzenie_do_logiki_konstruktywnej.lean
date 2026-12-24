@@ -642,7 +642,7 @@ example (p q : Prop) : (¬p → q) → (p ∨ q) :=
       (fun np => Or.inr (h np))) -- `¬p` -(`aw2` -(`ie0` `¬p → q` `¬p`)-> `q`)-> `p ∨ q`
 
 /-
-A to jest ten sam dowód zrobiony (od końca) używając reguł dedukcji naturalnej:
+A to jest ten sam dowód, zrobiony (od końca) używając reguł dedukcji naturalnej:
 
 Cel to implikacja, ...
 
