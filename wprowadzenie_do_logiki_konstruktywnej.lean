@@ -1,5 +1,6 @@
 ----------------------------------------------------------------------------------------------------
--- TYP Prop, ZDANIA JAKO TYPY, DOWODY ZDAŃ JAKO TERMY TYPÓW ZDANIOWYCH, IMPLIKACJA JAKO TYP FUNKCJI
+-- TYP `Prop`, ZDANIA JAKO TYPY, DOWODY ZDAŃ JAKO TERMY TYPÓW ZDANIOWYCH, IMPLIKACJA JAKO TYP
+-- FUNKCJI
 
 /-
 Widok z lotu ptaka: Jak myślisz, czy to przypadek, że najważniejszym rodzajem struktury w matematyce
