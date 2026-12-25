@@ -28,7 +28,7 @@ Można tego rodzaju tekst również rozumieć w zasadzie najpłycej, jak tylko s
 pewnych wyrażeń, być może ze względu na inne, wcześniejsze wyrażenia. Sedno tego sposobu czytania
 prozy matematycznej można zilustrować tak:
 
-Interpretacja syntaktyczna fragmentu prozy matematycznej: Jeżeli padnie zdanie "Niech `x` będzie
+Syntaktyczna interpretacja fragmentu prozy matematycznej: Jeżeli padnie zdanie "Niech `x` będzie
 jakąś liczbą", to w kontekście tego zdania można użyć wyrażenia "`kwadrat x`", które będzie wtedy
 oznaczało liczbę, co znaczy, że będzie można je w tym kontekście zapisywać wszędzie tam, gdzie może
 się pojawić jakaś liczba. Poza tym to wyrażenie zawsze można zamienić na wyrażenie "`x * x`"".
