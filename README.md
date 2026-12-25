@@ -20,6 +20,7 @@ A to nie jest skrypt: [(de)motywator](./(de)motywator.md)
 <hr>
 
 [Krótkie wprowadzenie do teorii typów](./krotkie_wprowadzenie_do_teorii_typow.lean)
+[{·}](./krotkie_wprowadzenie_do_teorii_typow_skrot.lean)
 
 [Wprowadzenie do logiki konstruktywnej](./wprowadzenie_do_logiki_konstruktywnej.lean) <br>
 [TODO {·}]
