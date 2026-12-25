@@ -6,8 +6,8 @@
 -/
 
 ----------------------------------------------------------------------------------------------------
--- TERMY, TYPY, OSĄDY, ZMIENNE, KONTEKST, FUNKCJE, PARAMETRY, APLIKACJE, ARGUMENTY, SPRAWDZANIE
--- TYPU, EWALUACJA I DEFINIOWANIE
+-- TERMY, TYPY, OSĄDY, ZMIENNE, KONTEKSTY, FUNKCJE, PARAMETRY, APLIKACJE, ARGUMENTY, SPRAWDZANIE
+-- TYPU, REDUKCJA APLIKACJI, ROZWIJANIE DEFINICJI I DEFINIOWANIE
 
 /-
 Czemu tak: Zanim zaczniemy się domyślać, o co właściwie chodzi tworzącym publikacje "naukowe"
